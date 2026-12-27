@@ -1,0 +1,3227 @@
+{
+ "updated": "2026-12-25",
+ "channel": {
+  "name": "정시한입",
+  "handle": "@jeongsihanip",
+  "url": "https://www.youtube.com/@jeongsihanip"
+ },
+ "universities": [
+  {
+   "id": "konkuk",
+   "name": "건국대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 1,330명 (총 1,472명 · 수시 이월 전)",
+   "schedule": "2027. 1. 5.(화) ~ 1. 7.(목) 17:00",
+   "summary": "인문·자연·자유전공 수능 100% | A/B형 반영 | 2027 군 이동",
+   "noticeUrl": "https://admission.konkuk.ac.kr/bbs/admission/6282/1204956/artclView.do",
+   "pdfUrl": "https://admission.konkuk.ac.kr/bbs/admission/6282/1224860/download.do",
+   "shortsUrl": "https://youtube.com/shorts/OEZeBpUk8yc",
+   "region": "서울"
+  },
+  {
+   "id": "snu",
+   "name": "서울대학교",
+   "campus": "관악캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정원 내 1,374명 (지균 153 · 일반 1,221 · 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 6.(수) 18:00",
+   "summary": "지균 수능60+교과40 | 일반 수능100%→80+20 | 국100·수120·탐80",
+   "noticeUrl": "https://admission.snu.ac.kr/undergraduate/regular/guide",
+   "pdfUrl": "https://admission.snu.ac.kr/webdata/admission/files/2027jungsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/p5DjyAgTPG0",
+   "region": "서울"
+  },
+  {
+   "id": "yonsei",
+   "name": "연세대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정원 내 1,483명 (가군 1,363 · 나군 120, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 6.(수) 17:00",
+   "summary": "일반계열 수능 950+학생부 50 | 영어 1등급 100점 | 인공지능융합대학 3개 학과 분리",
+   "noticeUrl": "https://admission.yonsei.ac.kr/seoul/admission/html/counsel/dataView.asp?BBS_NO=3519",
+   "pdfUrl": "https://www2.yonsei.ac.kr/entrance/2027/jungsi/docu/2027_jungsi_plan(260901).pdf",
+   "shortsUrl": "https://youtube.com/shorts/CEXIYJlHe40",
+   "region": "서울"
+  },
+  {
+   "id": "korea",
+   "name": "고려대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 1,875명 (일반 1,030 · 교과우수 595 · 농어촌 120 · 사회배려 69 · 특수교육 36 · 특성화고 25, 계약학과 62 포함 · 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 6.(수) 18:00",
+   "summary": "일반 수능 100% | 교과우수 수능 80+학생부 20 | 자연 국200·수240·탐200 | 신설 계약학과 3곳",
+   "noticeUrl": "https://oku.korea.ac.kr/oku/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1806&BOARD_SEQ=5&CONTENTS_NO=1&MENU_ID=750&SITE_NO=2",
+   "pdfUrl": "https://oku.korea.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&SITE_GROUP_NO=2&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1806&FILE_SEQ=2",
+   "shortsUrl": "https://youtube.com/shorts/kaPeaNozlAQ",
+   "region": "서울"
+  },
+  {
+   "id": "kaist",
+   "name": "KAIST",
+   "campus": "대전 본원",
+   "group": [
+    "군외"
+   ],
+   "quota": "정원 내 15명 내외 (수능우수자전형 · 새내기과정학부 무학과)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%·면접 없음 | 수학 미적분·기하만(확통 불가) · 과탐 다른 교과 2과목(Ⅱ 5% 가산) | 군외모집 — 가·나·다군과 별개",
+   "noticeUrl": "https://admission.kaist.ac.kr/undergraduate/notice/sub02",
+   "pdfUrl": "https://admission.kaist.ac.kr/wz/api/board/48/2222/download/0",
+   "shortsUrl": "https://youtube.com/shorts/rSndw3LGEPo",
+   "region": "지방"
+  },
+  {
+   "id": "postech",
+   "name": "POSTECH",
+   "campus": "포항 본원",
+   "group": [],
+   "quota": "2027 정시모집 미실시 — 수시 정원 내 320명",
+   "schedule": "",
+   "summary": "수시 학생부종합 단일계열(일반Ⅰ 220·일반Ⅱ 70·기회균형 40·반도체 40)로만 선발",
+   "noticeUrl": "https://adm-u.postech.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "sogang",
+   "name": "서강대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "수능(일반) 623명 · 나군 513 · 다군 110 (정원 내 613 + 시스템반도체 10 정원 외)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100% | 국·수 A/B형 중 높은 점수 반영 | 다군 110명 전부 자유전공 3개 학부",
+   "noticeUrl": "http://admission.sogang.ac.kr/enter/html/regular/guide.asp",
+   "pdfUrl": "http://admission.sogang.ac.kr/upload/GUIDES/20260901173417S24UKF.pdf",
+   "shortsUrl": "https://youtube.com/shorts/VkD-XGPpDlM",
+   "region": "서울"
+  },
+  {
+   "id": "skku",
+   "name": "성균관대학교",
+   "campus": "서울·수원",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 1,463명 (가 615 · 나 673 · 다 175, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%(총점 1,000) | 2027 모집군별 반영비율 구분 적용 — 가·다군 표준점수, 나군 백분위 | 사범대 정시 다군 신설 서류 100% 40명",
+   "noticeUrl": "https://admission.skku.edu/admission/html/regular/noticeView.html?idx=59515",
+   "pdfUrl": "https://admission.skku.edu/common/download.php?fpath=board/20261119152917U4YHW9.pdf&fname=2027_jeongsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/DdLgMZTDmxk",
+   "region": "서울"
+  },
+  {
+   "id": "hanyang",
+   "name": "한양대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 1,289명 (가 541 + 실기 87 · 나 611 · 다 50) + 반도체공학과 8명 정원 외, 수시 이월 전",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 90% + 학생부종합평가 10%(총점 1,000) | 자연 수학 40%·인문 국어 35%·상경 국·수 35%씩 | 다군은 한양인터칼리지학부 50명 · 의예과 44명",
+   "noticeUrl": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=21868&m_type=&nPage=1",
+   "pdfUrl": "https://go.hanyang.ac.kr/resources/upload_data/mojib/20260901085840709_.pdf",
+   "shortsUrl": "https://youtube.com/shorts/rJaG_ILOg7o",
+   "region": "서울"
+  },
+  {
+   "id": "hanyang-erica",
+   "name": "한양대학교 ERICA",
+   "campus": "경기 안산(ERICA)캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 833명 = 가 514(일반 404 · 디자인 80 · 스포츠 30) · 나 319(LIONS자율전공 94 포함) (수시 이월 전) · 정원 외 123명 포함 956명",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%(1,000점) · 수능최저 미적용 | 자연·상경 국25·수35·영15·탐25, 인문 국·수 30, LIONS자율전공 영10 | 2027 영어 9등급 환산 85→0점 · 서류 전면 온라인",
+   "noticeUrl": "https://goerica.hanyang.ac.kr/admission/html/counsel/all_notice_view.asp?idx=2343",
+   "pdfUrl": "https://goerica.hanyang.ac.kr/common/download.File.asp?strRealFileName=/upload/BBS0004/20260831170431DN3KET.PDF&strFileName=%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+ERICA+2027%ED%95%99%EB%85%84%EB%8F%84+%EC%A0%95%EC%8B%9C+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%2Epdf",
+   "shortsUrl": "https://youtube.com/shorts/ka9HDEFdZIA",
+   "region": "경기",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "cau",
+   "name": "중앙대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "수능(일반) 정원 내 1,718명 · 가 601·나 670·다 447 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 90% + 비교과(출결) 10% | 수능최저 없음 | 체육교육과 수능 80+서류 20 | 2027 계약정원(산업보안 7명) 신설",
+   "noticeUrl": "https://admission.cau.ac.kr/detail.do?board_seq=3317&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1",
+   "pdfUrl": "https://admission.cau.ac.kr/file/download.do?sfn=20260901061328177_fb7557ffa6f148b1a0c3ac0a8f8c2744.pdf&ofn=2027_jungsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/ZHU2ymHQEMs",
+   "region": "서울"
+  },
+  {
+   "id": "khu",
+   "name": "경희대학교",
+   "campus": "서울·국제",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "수능위주 일반 1,972명 · 가 1,204·나 768 (정시 전체 2,427명, 수시 이월 전)",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%·600점·수능최저 없음 | 국제학과 나군→가군 이동, 환경조경디자인 정시 실기 미선발 | 자연계열 과탐 과목당 +4점",
+   "noticeUrl": "https://iphak.khu.ac.kr/detail.do?board_seq=19434&categoryid=2&menuurl=rOjsbGuR5i0fqsax24xcPQ%3D%3D&pageNo=1",
+   "pdfUrl": "https://iphak.khu.ac.kr/file/download.do?sfn=20260901092038766_2027+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ec%a0%95%ec%8b%9c+%ec%8b%a0%ec%9e%85%ec%83%9d+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95_20260901_fv.pdf&ofn=2027_khu_jeongsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/T0PAJUde6Yw",
+   "region": "서울"
+  },
+  {
+   "id": "hufs",
+   "name": "한국외국어대학교",
+   "campus": "서울·글로벌·송도캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "일반전형 1,277명 (가 197 · 나 648 · 다 432, 수시 이월 전) · 정원 외 특별전형 101명",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 17:00",
+   "summary": "수능 100%(총점 1,000) | 인문A 30·30·20·20 / 인문B 30·35·15·20 / 자연 20·35·15·30 | 서울 547 · 글로벌 710 · 송도 20(2027 개교)",
+   "noticeUrl": "https://adms.hufs.ac.kr/cms/FrCon/index.do?MENU_ID=180",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=Y&fileId=00000000000000257113&fileSn=1&menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000192",
+   "shortsUrl": "https://youtube.com/shorts/G8OCmoTH2G4",
+   "region": "서울"
+  },
+  {
+   "id": "uos",
+   "name": "서울시립대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정원 내 785명 = 가군 219(수능 154·실기 65) + 나군 566(수능 544·실기 22) · 정원 외 102 포함 정시 887명",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 6.(수) 18:00",
+   "summary": "수능 100%(총점 1,000) | 인문Ⅰ 국·수 35·영·탐 15 / 인문Ⅱ 수 25·영·탐 20 / 자연 수 40·탐 20 | 2027 다군 폐지·자연계열 반영비율 단일화",
+   "noticeUrl": "https://admission.uos.ac.kr/admissionNew/html/jungsi/info.do?menuid=2002002001000000000",
+   "pdfUrl": "https://file.uos.ac.kr/upload/admission/2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+   "shortsUrl": "https://youtube.com/shorts/3pHg7OyFk3A",
+   "region": "서울"
+  },
+  {
+   "id": "ewha",
+   "name": "이화여자대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "수능전형 정원 내 815명(가 126 · 나 587 · 다 102) · 정원 내 1,183명 · 정원 외 189명 포함 정시 1,372명",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 6.(수) 17:00",
+   "summary": "수능 100%(1,000점)·수능최저 미적용 | 계열별 통합선발 323명(인문 174·자연 149) | 인문 국·수 30·영 20·탐 20 / 자연 수 30·탐 25·영 20, 과탐 과목당 6% 가산 | 2027 약학부 나군→가군",
+   "noticeUrl": "https://admission.ewha.ac.kr/admission/html/regular/guide.asp",
+   "pdfUrl": "https://admission.ewha.ac.kr/upload/GUIDES/20260901162227VPFXS9.pdf",
+   "shortsUrl": "https://youtube.com/shorts/PSoS75hlTPQ",
+   "region": "서울"
+  },
+  {
+   "id": "dongguk",
+   "name": "동국대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 1,166명 (가 439 · 나 418 · 다 309) · 정원 외 163명 포함 1,329명",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 17:00",
+   "summary": "수능 100%(가·나) | 다군 수능 90+학생부평가 10 | 다군 309명 = 무전공 242 · 사범대 67 | 인문 국35·수25·영15·탐25 / 자연 수35·탐25",
+   "noticeUrl": "https://ipsi.dongguk.edu/admission/html/regular/guide.asp",
+   "pdfUrl": "https://ipsi.dongguk.edu/upload/file/202609141951066QP8V2.PDF",
+   "shortsUrl": "https://youtube.com/shorts/p43zabgaBx8",
+   "region": "서울"
+  },
+  {
+   "id": "hongik",
+   "name": "홍익대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "수능우수자 정원 내 850명 = 나군 미술 80 + 다군 770 (서울캠퍼스 정시 924명, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "다군 수능 100% | 나군 미술은 1단계 수능 100%(3배수) → 2단계 60+서류 40 | 수능최저 미적용 | 자연 수학(미적·기하)·과탐 3% 가산",
+   "noticeUrl": "https://www.hongik.ac.kr/kr/admission/recruitment-regular.do?mode=view&articleNo=155914",
+   "pdfUrl": "https://www.hongik.ac.kr/kr/admission/recruitment-regular.do?mode=download&articleNo=155914&attachNo=94256",
+   "shortsUrl": "https://youtube.com/shorts/gw0V0EQQMHg",
+   "region": "서울"
+  },
+  {
+   "id": "sookmyung",
+   "name": "숙명여자대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정원 내 1,056명 (수능 959 · 실기 97) · 가군 648 · 나군 408",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 17:00",
+   "summary": "수능 100%·수능최저 미적용 | 자유전공 264·첨단공학 68·약학부 56 나군 | 인문 국어 35·자연 수학 35 | 다군 미실시",
+   "noticeUrl": "https://admission.sookmyung.ac.kr/admission/html/regular/guide.asp",
+   "pdfUrl": "https://admission.sookmyung.ac.kr/upload/BBS0021/20260917112125PB7VLW.PDF",
+   "shortsUrl": "https://youtube.com/shorts/M3M6wHsq9cs",
+   "region": "서울"
+  },
+  {
+   "id": "kookmin",
+   "name": "국민대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 1,175명 (가 510 · 나 481 · 다 184) · 수시 이월 반영 전",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%·수능최저 미적용 | 인문 국어 40·수학 30·영어 10·탐구 20 / 자연 수학 40·국어 30 | 자연 수학(기하·미적)·과탐 1과목당 5% 가산 | 자유전공·미래융합 628명",
+   "noticeUrl": "https://admission.kookmin.ac.kr/onschedule/application.php",
+   "pdfUrl": "https://admission.kookmin.ac.kr/datafiles/contents/2027%ED%95%99%EB%85%84%EB%8F%84_%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90_%EC%A0%95%EC%8B%9C_%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EC%B5%9C%EC%A2%85%EB%B3%B8.pdf",
+   "shortsUrl": "https://youtube.com/shorts/8rmHcjH9p6A",
+   "region": "서울"
+  },
+  {
+   "id": "ssu",
+   "name": "숭실대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 1,420명 — 정원 내 1,221명(수능 1,160 · 실기 61) + 정원 외 199 · 가 507 · 나 337 · 다 532 · 재직자 44",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 (서류 1. 8. 17:00)",
+   "summary": "수능 100%·수능최저 미적용 | 인문 국어 35 · 경상·자연 수학 35 | 한국사 가산→감점, 탐구 가산 6% | 2027 지능전자공학부 신설(나군 104명)",
+   "noticeUrl": "https://admission.ssu.ac.kr/mojip/req.asp?flag=2&page_no=1_3_2",
+   "pdfUrl": "https://admission.ssu.ac.kr/upload/SSU(1)_261012134914.pdf",
+   "shortsUrl": "https://youtube.com/shorts/3lQnP53OZn4",
+   "region": "서울"
+  },
+  {
+   "id": "sejong",
+   "name": "세종대학교",
+   "campus": "서울캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 940명 (수능 일반 가 294 · 나 362 · 다 214 + 실기우수자 70) · 정원 외 179 포함 정시 1,119명",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 최초합격 2. 5.(금) 17:00",
+   "summary": "수능 100%·수능최저 미적용 | 인문 국·수 30, 영·탐 20 / 자연 수학 35·탐구 25 | 다군 자유전공학부 40명 | 2027 실기우수자 신설 70명(회화·패션)",
+   "noticeUrl": "https://ipsi.sejong.ac.kr/ipsi/assistant/notice.do?articleNo=2779&mode=view",
+   "pdfUrl": "https://ipsi.sejong.ac.kr/ipsi/assistant/notice.do?mode=download&articleNo=2779&attachNo=2887",
+   "shortsUrl": "https://youtube.com/shorts/y8yeil2o2qc",
+   "region": "서울",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "dankook",
+   "name": "단국대학교",
+   "campus": "죽전·천안캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 1,777명 (죽전 866 · 천안 911) · 수능위주 1,560 · 실기 217 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 6.(수) 18:00",
+   "summary": "수능 100%(1,000점)·수능최저 미적용 | 죽전 인문 국어 35·공과 수학 35 | 천안 인문 35·20·20·25 / 자연 20·35·20·25 | 2027 AI건축융합학과 신설(정시 다군 8명)·의예과 다군 16명",
+   "noticeUrl": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&bltn_seq=51567&camp_type=&ctg_cd=&keyword=&mode=view&page=1&skey=",
+   "pdfUrl": "https://ipsi.dankook.ac.kr/bbs/filedown.php?bbsid=juk_info&file_seq=6904",
+   "shortsUrl": "https://youtube.com/shorts/ABt84F1C2K4",
+   "region": "수도권"
+  },
+  {
+   "id": "ajou",
+   "name": "아주대학교",
+   "campus": "수원",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정원 내 616명 (나 131 · 다 485) · 정원 외 118 포함 정시 734명 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 서류 1. 12.(화) 18:00",
+   "summary": "수능 100%·수능최저 미적용 | 자연1 국20·수35·탐30 / 인문2 국35·수25 | 2027 첨단학과 개편(첨단스마트산업·첨단에코에너지·AI컴퓨터)",
+   "noticeUrl": "https://www.iajou.ac.kr/notice/view.php?bn=78759&m_type=JEONGSI",
+   "pdfUrl": "https://www.iajou.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=4631",
+   "shortsUrl": "https://youtube.com/shorts/zwCQ75CIdyI",
+   "region": "수도권",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "inha",
+   "name": "인하대학교",
+   "campus": "인천",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 1,320명 = 수능(일반) 1,163(가 415·나 537·다 211) + 실기·실적 105 + 특성화고 52 · 정원 내 1,268 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 서류 1. 13.(수) 17:00 · 수능 합격자 발표 1. 26.(화)",
+   "summary": "수능 100%·수능최저 미적용 | 인문 국35·탐25·영15 / 자연 수35·탐30·영10 | 자연 수학(미적·기하) 3%·탐구 3% 가산 | 광역화 543명(자유전공 255·융합학부 288)",
+   "noticeUrl": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=120",
+   "pdfUrl": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?CONTENTS_NO=2&GBN=X12&MENU_NO=120&SITE_NO=2&TYPE_CODE=C0601",
+   "shortsUrl": "https://youtube.com/shorts/6A6sVFy35F4",
+   "region": "수도권",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "gist",
+   "name": "GIST",
+   "campus": "광주캠퍼스",
+   "region": "지방",
+   "group": [
+    "군외"
+   ],
+   "quota": "",
+   "schedule": "",
+   "summary": "과학기술원 군외 모집 | 2027학년도 입학전형 안내(모집요강)에서 전형별 인원·반영비율 확인",
+   "noticeUrl": "https://www.gist.ac.kr/uadm/html/sub02/0205.html",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "dgist",
+   "name": "DGIST",
+   "campus": "대구캠퍼스",
+   "region": "지방",
+   "group": [
+    "군외"
+   ],
+   "quota": "정시 수능우수자 8명 (기초학부 5 · 반도체공학과 3)",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100% + 미인정 출결 감점 | 국·수 표준점수 + 과탐 2과목 변환표준점수 | 군외 모집",
+   "noticeUrl": "https://www.dgist.ac.kr/adm/index.do",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "unist",
+   "name": "UNIST",
+   "campus": "울산캠퍼스",
+   "region": "지방",
+   "group": [
+    "군외"
+   ],
+   "quota": "",
+   "schedule": "",
+   "summary": "과학기술원 군외 모집 | 수능우수자전형 — 인원·반영비율은 입학처 정시 안내 확인",
+   "noticeUrl": "https://adm-u.unist.ac.kr/admission/guide/regular-recruitment.do",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "pusan",
+   "name": "부산대학교",
+   "campus": "부산 금정(장전)캠퍼스 · 양산 · 밀양",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 1,552명 = 가 797(수능 749 · 지역인재 48) · 나 685(수능 615 · 지역인재 70) · 다 70 (수시 이월 전) · 자유전공학부 40명 가군 · 정원 외는 수시 미충원 시",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 12:00 · 최초합격 2. 4.(목) 16:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) 일괄선발·수능최저는 의예·치의예만 | 인문 국300·수250·탐250·영200 / 자연 국200·수300·탐300·영200 | 과탐 2과목 5% 가산(자연계열 전체·도시공학과 제외) | 2027 응용생명융합 가→나 · AI컴퓨팅 나→다 · X-모빌리티·스마트가전 다군 신설",
+   "noticeUrl": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=50445&m=read&nPage=1",
+   "pdfUrl": "https://go.pusan.ac.kr/college_2016/_common/new_download_file.asp?menu=boardfile&file_no=4436",
+   "shortsUrl": "https://youtube.com/shorts/ehJ4FEJlU68",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "knu",
+   "name": "경북대학교",
+   "campus": "대구 북구(산격) · 상주캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 1,040명 = 가 485(일반 454 · 지역인재 31) · 나 555 (수시 이월 전) · 자율전공학부 81명(나군) · 정원 외는 수시 미충원 시",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 서류 1. 7.(목) 18:00 · 최초합격 2. 5.(금) 16:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) 일괄합산 | 인문 국300·수200·탐200·영100 / 자연 국200·수300·탐200·영100 / 자율전공·과학기술·생태환경 국250·수250 | 자연계열 과탐 1과목당 5% 가산 · 수능최저는 모바일AI공학전공만 3합 3 | 2027 자율학부1 가→나 · 디자인학과 수능60+실기40 · 의예 지역의사선발전형 신설",
+   "noticeUrl": "https://ipsi1.knu.ac.kr/mojib/?m_type=JEONGSI",
+   "pdfUrl": "https://ipsi1.knu.ac.kr/_common/new_download_file.php?menu=mojib&m_no=43&field=m_pdf",
+   "shortsUrl": "https://youtube.com/shorts/BJhbTtIVva0",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "jnu",
+   "name": "전남대학교",
+   "campus": "광주 북구(용봉)캠퍼스 · 여수캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 916명 = 가 532(일반 495 · 지역인재 28 · 지역의사 광역권 9) · 나 327(일반 304 · 지역인재 9 · 예능 14) · 다 57 (수시 이월 전) · 광주 815 · 여수 89 · 치의학전문대학원 학·석사통합 12",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 최초합격 1. 28.(목) 15:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국어 320·수학 240·탐구 120+120·영어 200 / 자연 국어 240·수학 320 | 디자인·음악·국악·미술 수능 30+실기 70 · 음악교육 80+20 | 2027 의학과 지역의사 광역권 9명 신설 · 인공지능학부 확률과통계 허용 · 수산해양대학 다군→가군",
+   "noticeUrl": "https://admission.jnu.ac.kr/",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000257032&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000023&searchSyr=2027",
+   "shortsUrl": "https://youtube.com/shorts/BB4Yw3k706Q",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "jbnu",
+   "name": "전북대학교",
+   "campus": "전주(덕진)캠퍼스 · 익산 특성화캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 정원 내 958명 = 가 412(일반 407 · 지역인재 5) · 나 546(일반 492 · 지역인재 21 · 실기 33) (수시 이월 전) · 다군 미운영",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00 · 최초합격 2. 5.(금) 14:00",
+   "summary": "수능 100%(전형총점 500점) · 수능최저 미적용 | 인문 국40·수30·탐30 / 자연 국30·수40·탐30 (과탐 10% 가산) | 다군 미운영 · 2027 AI대학 신설 · 예술대학 학생부교과+실기 · 의예과 지역의사선발 신설",
+   "noticeUrl": "https://enter.jbnu.ac.kr/submenu.do?menuurl=miPMzZuRMGxzpDoeA1nFTg%3D%3D",
+   "pdfUrl": "https://enter.jbnu.ac.kr/file/download.do?sfn=20261030021240145_1.%2B2027%ED%95%99%EB%85%84%EB%8F%84%2B%EC%A0%95%EC%8B%9C%2B%EA%B0%80%C2%B7%EB%82%98%EA%B5%B0%2B%EB%8C%80%ED%95%99%2B%EC%8B%A0%EC%9E%85%EC%83%9D%2B%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+   "shortsUrl": "https://youtube.com/shorts/-y9bhXfrklI",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "cnu",
+   "name": "충남대학교",
+   "campus": "대전 유성(대학로)캠퍼스 · 의예과 대덕 · 세종공동캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 정원 내 810명 = 가 397(일반 356 · 지역인재 38 · 국가안보 3) · 나 413(일반 388 · 실기 25) (수시 이월 전) · 다군 미운영 · 정원 외는 수시 미충원 시",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 18:00 · 최초합격 2. 4.(목) 15:00 · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 100%(300점) 일괄합산 · 체육교육 2단계 실기 26.8% | 인문 국135·수75·탐45+45 / 자연 국75·수135·탐45+45 / 자율전공융합 105·105 | 영어 9등급 -26 · 한국사 최대 -2 | 자연계 과탐 표준점수 10% 가산 · 수능최저는 해양안보학전공만 3개 영역 11등급 | 2027 농생명 학과별 모집 · AI대학 신설 · 810명(788→)",
+   "noticeUrl": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2026419&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0201&post_dvs_cd=02",
+   "pdfUrl": "https://ipsi.cnu.ac.kr/Upl/uadm/yokang/0203_A_0_1796015718.pdf",
+   "shortsUrl": "https://youtube.com/shorts/FqEB7rjD-7E",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "cbnu",
+   "name": "충북대학교",
+   "campus": "충북 청주(개신)캠퍼스 · 의예과·약학 오송 · 수의학과 세종",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 561명 = 가 192(일반 188 · 지역인재 4) · 나 325(일반 282 · 지역인재 30 · 지역의사 13 · 실기 4) · 다 40(인문사회자율 10 · 자연과학자율 30) (수시 이월 전) · 정원 외 4 포함 총 565명",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00 · 서류 1. 13.(수) 18:00 · 체육 실기 1. 14. · 미술 실기 1. 21. · 최초합격 2. 5.(금) 17:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국어 30·수학 20·영어 20·탐구 30 / 자연 국어 20·수학 30·영어 20·탐구 30 / 예체능 국어 40·영어 20·탐구 40 | 체육교육과 수능 650+실기 350 · 미술·디자인 500+500 | 2027 가·나군 모집군 대이동 · 의예과 지역의사 4개 전형 13명 신설 · 미술학과 수시 이월 · 정시 682명→565명",
+   "noticeUrl": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000013/lst.do",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000242856&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000030&searchSyr=2027",
+   "shortsUrl": "https://youtube.com/shorts/kk-hK6QxZWY",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "kangwon",
+   "name": "강원대학교",
+   "campus": "춘천캠퍼스 · 삼척(도계)캠퍼스 · 강릉·원주 별도 요강",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 799명 = 가 347(춘천 319 · 삼척 28) · 나 415(춘천 331 · 삼척 84) · 다 31(삼척) (수시 이월 전) · 전형기간 자율화 6 포함 · 춘천 656 · 삼척(도계) 143",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 20:00 · 서류 1. 8.(금) 12:00 · 최초합격 2. 1.(월) 15:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(춘천 500점 · 삼척 200점) 일괄합산 · 수능최저 미적용 | 인문 국·영 30 · 수 20 · 탐 20 / 자연 수·탐 30 · 국·영 20 | 인문 사탐·자연 미적분 10% 가산 | 2027 의예과 지역의사선발전형 신설 · 가군 지역인재 8→11",
+   "noticeUrl": "https://admission.kangwon.ac.kr/admission/bbs/1148/detail.do?pstSn=2167&searchCl1=2",
+   "pdfUrl": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=20260831042029821.pdf&path=/bbs/20260504144625",
+   "shortsUrl": "https://youtube.com/shorts/PocEt7x1-4Q",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "jeju",
+   "name": "제주대학교",
+   "campus": "제주(아라)캠퍼스 · 사라캠퍼스(교육대학)",
+   "region": "지방",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 641명 = 나 298(일반 281 · 지역인재 9 · 지역의사 8) · 다 343 (수시 이월 전) · 2026학년도 650명 → 9명 감소",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 합격 2. 5.(금) 10:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국·탐 30 · 수 20 / 자연 수·탐 30 | 2027 지역의사 3개 전형 신설 · 체육교육과 실기 3종목",
+   "noticeUrl": "https://ibsi.jejunu.ac.kr/10000048?bbs_seq=46162&mode=view",
+   "pdfUrl": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202609/a0158400dfcb5389952292883730f39f.pdf",
+   "shortsUrl": "https://youtube.com/shorts/D9OzkccUIDA",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "gnu",
+   "name": "경상국립대학교",
+   "campus": "진주(가좌)·칠암·통영캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 915명 = 가 191(일반 155 · 지역인재 36) · 나 539 · 다 185 (수시 이월 전) · 2026학년도 866명 → 49명 증가",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 18:00 · 합격 2. 5.(금) 16:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국30·수25·영20·탐25 / 자연 국25·수30·영20·탐25 / 예체능 국40·영30·탐30 | 2027 다군 정시 신설 185명 · AI대학 신설 · 의예과 지역의사선발전형 신설 · 실기고사 폐지",
+   "noticeUrl": "https://www.gnu.ac.kr/new/na/ntt/selectNttInfo.do?bbsId=1944&mi=4948&nttSn=8321449",
+   "pdfUrl": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=c75deb7f96a22e1466af8d3b00c67d19",
+   "shortsUrl": "https://youtube.com/shorts/sVsuXIDn6AQ"
+  },
+  {
+   "id": "pknu",
+   "name": "국립부경대학교",
+   "campus": "부산캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 549명 (가 270 · 나 242 · 다 37)",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100% | 수시 이월 반영 전 인원 | 가·나·다군 모집",
+   "noticeUrl": "https://iphak.pknu.ac.kr/pknu/plan/paper.htm?ctg_cd=ra",
+   "pdfUrl": "https://iphak.pknu.ac.kr/bbs/filedown.php?bbsid=pdf_paper&file_seq=1613",
+   "shortsUrl": ""
+  },
+  {
+   "id": "kmou",
+   "name": "국립한국해양대학교",
+   "campus": "부산캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "수능위주 일반 264명 (가 133 · 다 131)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
+   "summary": "수능 100% 중심 | 가·다군 모집 | 해양·해사 특성화 모집단위",
+   "noticeUrl": "https://www.kmou.ac.kr/ipsi/",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "seoultech",
+   "name": "서울과학기술대학교",
+   "campus": "서울 노원 (공릉동 · 단일 캠퍼스)",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 768명 = 가군 304 · 나군 403(수능 277 + 실기 126) · 다군 61 (수시 이월 전) · 입학정원 2,269명 + 정원 외 246명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00~1. 7.(목) 18:00 · 등기 서류 1. 11.(월) 18:00 · 1단계(실기) 1. 13.(수) · 실기 1. 21.(목) · 최초합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12. 14:00 · 충원 1차 2. 12.~5차 2. 17.",
+   "summary": "수능 100%(1,000점) | 자연 국 20·수 35·영 20·탐 25 / 인문 국 30·수 25·영 20·탐 25 | 표준점수를 전국 최고점 대비 비율로 환산, 영어는 등급 가상표준점수·한국사 감산 | 조형대학·스포츠과학은 실기전형 병행(1단계 600%) | 2027 양자융합물리학과 신설 · ST자유전공학부 자연/인문 분리",
+   "noticeUrl": "https://admission.seoultech.ac.kr/cms/FR_BBS_CON/BoardView.do?SITE_NO=2&MENU_ID=380&BOARD_SEQ=3&CONTENTS_NO=5&BBS_SEQ=534",
+   "pdfUrl": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=210&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "shortsUrl": "https://youtube.com/shorts/98jzO9hR7EE",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "kw",
+   "name": "광운대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 779명 = 수능 일반 678(가 164·나 111·다 403) + 스포츠융합 22 + 기회균형 79 (가 215·나 139·다 425, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 17:00 · 서류 1. 8.(금) 소인 · 최초합격 2. 5.(금) 15:00",
+   "summary": "수능 100%·수능최저 미적용 | 다군 425명 = 자율전공학부 403 + 스포츠융합 22 | 자연 국20·수35·영20·탐25 / 인문 30·25·20·25 | 가산 미적·기하 3%·과탐 3% | 2027 808→779명",
+   "noticeUrl": "https://iphak.kw.ac.kr/mojib/mojib.php?m_type=JEONGSI",
+   "pdfUrl": "https://iphak.jcoresystem.kr/_common/new_download_file.php?menu=mojib&m_no=173&field=m_pdf",
+   "shortsUrl": "https://youtube.com/shorts/MvbZWR1Q1-k",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "mju",
+   "name": "명지대학교",
+   "campus": "인문(서울)·자연(용인)캠퍼스",
+   "region": "서울·경기",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 879명 = 수능 일반 790(가 390·나 244·다 156) + 수능 실기 82 + 실기우수 7 · 인문 444·자연 435 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 17:00 · 서류 1. 8.(금) 소인 · 최초합격 2. 5.(금) 15:00",
+   "summary": "수능 100%(1,000점)·수능최저 미적용 | 백분위·탐구 상위 1과목 | 인문 국35·수25 / 경영대 30·30 / 자연 수35·국25 | 가군 390 전부 광역 | 2027 자율전공(자연) 74명·뮤지컬 나군 이동",
+   "noticeUrl": "https://iphak.mju.ac.kr/pages/?b=B_1_1&bn=30405&f=ALL&m=read&nPage=1&p=30",
+   "pdfUrl": "https://iphak.mju.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=10963",
+   "shortsUrl": "https://youtube.com/shorts/0DmB4pfHrzw",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "smu",
+   "name": "상명대학교",
+   "campus": "서울(종로)·천안캠퍼스",
+   "region": "서울·충남",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 정원 내 979명 = 서울 489(나군 수능전형) · 천안 490(가 6·나 수능 354·나 실기 130) / 정원 외 서울 72 · 천안은 수시 이월 시 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 서울 1. 11.(월) 14:00·천안 1. 8.(금) 17:00 · 최초합격 2. 5.(금) 10:00",
+   "summary": "수능 100%(1,000점)·수능최저 미적용 | 서울 나군 단일, 인문 국35·수25 / 자연 수35·국25 / 예체능 택2 각 40 | 천안 인문 잘한 2개 영역 각 40·자연 25·35·20·20 | 2027 천안 자연 4개 영역 반영",
+   "noticeUrl": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&bltn_seq=62349&ctg_cd=jungsi&keyword=&mode=view&page=1&skey=",
+   "pdfUrl": "https://admission.smu.ac.kr/bbs/filedown.php?bbsid=seoul_notice&file_seq=8636",
+   "shortsUrl": "https://youtube.com/shorts/SSoewLy6eHE",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "gachon",
+   "name": "가천대학교",
+   "campus": "성남 글로벌캠퍼스 · 인천 메디컬캠퍼스",
+   "region": "수도권",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 1,307명 = 가 428(일반전형1 347 · 일반전형2 75 · 실기 6) · 나 428(346 · 82) · 다 451(378 · 73) (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 13:00 · 수능위주 합격 1. 22.(금) · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(일반전형1·2) · 수능최저 미적용 | 일반1 국·수 우수 40·30 + 영·탐 우수 20·10 | 의예·약학 국25·수30·영20·과탐25 | 2027 영어 비중 축소(35→20%) · 일반2 표준점수→등급",
+   "noticeUrl": "https://admission.gachon.ac.kr/admission/html/regular/guide.asp",
+   "pdfUrl": "https://admission.gachon.ac.kr/upload/BBS0021/20261113172843MBT5BA.PDF",
+   "shortsUrl": "https://youtube.com/shorts/MBzzOyE093k",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "kyonggi",
+   "name": "경기대학교",
+   "campus": "수원캠퍼스 · 서울캠퍼스",
+   "region": "수도권",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 952명 = 가 114(수능Ⅰ 104·실기 10) · 나 210(수능Ⅰ 164·일반Ⅱ 31·실기 15) · 다 628(수능Ⅰ 622·실기 6) (수시 이월 전) · 정원 외 25명 포함 977명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 17:00 · 서류 1. 8.(금) 17:00 · 최초합격 2. 5.(금) · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 100%(100점)·수능최저 미적용 | 인문 국35·수30·영20·탐15 / 자연 국30·수35·영20·탐15, 탐구는 상위 1과목만 | 영어 1·2등급 100~9등급 0점 | 2027 자유전공학부 수능 95+학생부 5 신설 · 체육학과 다군 이동",
+   "noticeUrl": "https://enter.kyonggi.ac.kr/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=2&CONFIG_CD=C1403&CONFIG_SEQ=2&SUB_SEQ=10&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=4376",
+   "pdfUrl": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=1&SITE_NO=2&BBS_SEQ=4376&FILE_SEQ=8",
+   "shortsUrl": "https://youtube.com/shorts/qZaru7WPkM0",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "sungshin",
+   "name": "성신여자대학교",
+   "campus": "서울 수정·운정그린캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 721명 = 가 411(전공 227·자유전공 184) · 나 274(전공 203·첨단분야전공 71) · 다 36(디자인과) (수시 이월 전) · 정원 외 113명 포함 정시 834명",
+   "schedule": "2027. 1. 4.(월) 11:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 18:00 · 합격 2. 5.(금) 10:00 · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 100%·수능최저 미적용 | 자유전공 국·수 30·30 / 첨단·자연 20·30·20·30 / AI융합 10·35·30·25 | 영어 100~0·과탐 10% 가산 | 2027 실기위주 전형 신설·정원 내 620→721명",
+   "noticeUrl": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=dataroom&bltn_seq=36370&ctg_cd=all&keyword=&mode=view&page=1&skey=",
+   "pdfUrl": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2951",
+   "shortsUrl": "https://youtube.com/shorts/FsQU0G62UN8",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "swu",
+   "name": "서울여자대학교",
+   "campus": "서울(노원)캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 728명 = 수능 100% 655 + 수능60·실기40 73 (가 277 · 나 190 · 다 261, 수시 이월 전) · 2026학년도 687명에서 41명 증가",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 13.(수) 10:00 · 최초합격 2. 5.(금) 18:00",
+   "summary": "수능 100%·수능최저 미적용 | 국·수·영·탐(상위 1과목) 우수 영역 순 35·30·20·15(400점) | 실기 5개 모집단위는 상위 3개 40·40·20 + 실기 40 | 2027 인공지능전공 신설·자유전공학부 개편",
+   "noticeUrl": "https://admission.swu.ac.kr/bbs/board.php?bo_table=flashpaper&wr_id=27980",
+   "pdfUrl": "https://admission.swu.ac.kr/data_new/file/flashpaper/3530441950_vimZJ93T_b7bd7713570c40d663da7d481355ea8dee5dc6ab.pdf",
+   "shortsUrl": "https://youtube.com/shorts/UuRY_Y7_DoQ",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "duksung",
+   "name": "덕성여자대학교",
+   "campus": "서울 도봉(쌍문)캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 484명 = 가 159(과학기술 84 · 약학 30 · 미래인재 45) · 나 225(글로벌융합 179 · 미술 23 · 체육 23) · 다 100(자유전공학부 신설) · 2026학년도 500명에서 16명 감소 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 13.(수) 소인 · 최초합격 2. 5.(금) 17:00",
+   "summary": "수능우수Ⅰ 수능 100% · 수능최저 미적용 | 국·수·영·탐(상위 1과목) 우수 영역 순 30·25·25·20 | 약학과만 국25·수30·영20·탐(2과목 평균)25 + 과탐 2과목 최대 5점 가산 | 2027 다군 자유전공학부 100명 신설(수능 90+교과 10) · 미술실기 38→23명",
+   "noticeUrl": "https://enter.duksung.ac.kr/mojib/?m_type=JEONGSI&m_year=2027",
+   "pdfUrl": "https://enter.duksung.ac.kr/upload_data/mojib/20260901130207_80.pdf",
+   "shortsUrl": "https://youtube.com/shorts/0GNbwSX9Uls",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "dongduk",
+   "name": "동덕여자대학교",
+   "campus": "서울 성북(하월곡)캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 476명 = 가 160(자율전공학부 93 · 데이터사이언스 30 · 약학 20 · 큐레이터 12 · 앙트러프러너십 5) · 나 223(수능 168 · 실기 55) · 다 93(실기 8개 모집단위) · 정원 외 83명 포함 정시 559명 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 11:00 ~ 1. 7.(목) 18:00 · 서류 1. 11.(월) 18:00 소인 · 최초합격 2. 5.(금) 17:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능우수자 수능 100%·수능최저 미적용 | 국·수 우수 35·25 + 영어 20 + 탐구 1과목 20 | 약학과만 국25·수35(미적·기하 필수)·탐 2과목 20 | 2027 학교폭력 감점 10~400점·자연계열 수학 가산점 폐지·평생학습자 전형 폐지",
+   "noticeUrl": "https://ipsi.dongduk.ac.kr/ipsi/main/index.do",
+   "pdfUrl": "https://ipsi.dongduk.ac.kr/afile/fileDownloadById/26110244376OTAFV.do",
+   "shortsUrl": "https://youtube.com/shorts/IPa6IDpeTGU",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "catholic",
+   "name": "가톨릭대학교",
+   "campus": "성심(부천)·성신(서울)·성의(서울)캠퍼스",
+   "region": "수도권",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 634명 = 수능 일반Ⅰ·Ⅱ 584 + 의예과 37 + 신학과 3 + 음악과 10 (가 305 · 나 198 · 다 131, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 11.(월) 소인 · 최초합격 2. 5.(금) 16:00",
+   "summary": "수능 100%·수능최저 미적용 | 의예과만 수능 95+인·적성면접 5 | 국·수 우수 영역 35·25, 영어 20, 탐구 20 | 무전공·계열 선발 484명(76%)",
+   "noticeUrl": "https://ipsi.catholic.ac.kr/detail.do?menuurl=fpotGuatDnhsqjCnl16KOw%3D%3D&board_seq=38232&pageNo=1&categoryid=2",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=Y&fileId=00000000000000245156&fileSn=1&menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000046",
+   "shortsUrl": "https://youtube.com/shorts/6Q1DQFEsGQQ",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "kau",
+   "name": "한국항공대학교",
+   "campus": "경기 고양 덕양구",
+   "region": "수도권",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 221명 = 가 99 · 나 67 · 다 55 (수시 이월 전) · 정원 외 45명 포함 266명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 · 서류 1. 11.(월) 12:00 · 최초합격 2. 5.(금) · 등록 2. 10.~2. 12. 14:00",
+   "summary": "수능 100%·수능최저 미적용 | 공과·AI융합 국20·수35·영20·탐25 + 과탐 5% 가산 | 항공·경영·항공운항은 국25·수30 또는 국30·수25 중 상위 반영 | 항공운항은 신체검사 3배수·적합만 합격 | 2027 무전공 입학·복수전공 의무, 항공운항 다군→나군",
+   "noticeUrl": "https://ibhak.kau.ac.kr/admission/html/regular/guide.asp",
+   "pdfUrl": "https://ibhak.kau.ac.kr/upload/GUIDES/20261012160340001.pdf",
+   "shortsUrl": "https://youtube.com/shorts/44SBZKWlGG4",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "inu",
+   "name": "인천대학교",
+   "campus": "인천 송도캠퍼스",
+   "region": "수도권",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 754명 = 가 405(일반 404+1) · 나 64(자유전공학부 인문 26·자연 38) · 다 285(수능 277·실기 8) (수시 이월 전) · 정원 외 138명 포함 892명",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 11.(월) 17:00 · 합격 2. 5.(금) · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) · 수능최저 미적용 | 인문 국35·수30·탐25·영10 / 자연 국25·수35·탐30·영10 | 2027 인공지능대학 신설 · 스포츠과학부 실기 2종목",
+   "noticeUrl": "https://admission.inu.ac.kr/submenu.do?menuurl=69HsiUDd88Yz%2f6q8AbV4%2bA%3d%3d",
+   "pdfUrl": "https://admission.inu.ac.kr/file/download.do?sfn=20260930091050295_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%9D%B8%EC%B2%9C%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95(%EC%B5%9C%EC%A2%85).pdf&ofn=2027_inu_jeongsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/OSoHt8TNbmQ",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "hansung",
+   "name": "한성대학교",
+   "campus": "서울 성북(삼선교)캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 507명 = 가 247(IT공과대학 147 · 크리에이티브인문 41 · 미래융합사회과학 40 · AI패션 15 · AI융합디자인 4) · 나 75(AI응용 30 · 융합보안 20 · 미래모빌리티 15 · AI기계로봇 10 신설) · 다 185(수능 173 · 실기 12) (수시 이월 전) · 2026학년도 521명에서 14명 감소",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 17:00 · 최초합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점)·수능최저 미적용 | 인문·사회·디자인 국35·수25 / 공학 수35·국25 / 상상력인재 40·30·20·10 / 야간 상위 2개 영역 40씩+영어 20 / 예술학부 국·수 택1 40 | 2027 AI학부 개편·야간 4개 학부 폐지·상상력인재 나군→다군",
+   "noticeUrl": "https://enter.hansung.ac.kr/?m1=menu07%25&m2=board_detail%25&id=231942%25&name=sub04%25&board=entrance_helper%2Fnotice%25",
+   "pdfUrl": "https://enter.hansung.ac.kr/api/file/get?path=board%2F%2F42e79388-eb55-44db-9d8c-51180061a18c.pdf&ignoreDestFilename=1",
+   "shortsUrl": "https://youtube.com/shorts/-W_BUyxTOxk",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "skuniv",
+   "name": "서경대학교",
+   "campus": "서울 성북(정릉)캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 256명 = 가 89(수능 16 · 실기 73) · 나 70(수능 60 · 실기 10) · 다 97(수능 60 · 실기 37) (수시 이월 전, 입학정원 1,269명) · 수능우수 136 · 실기우수 120",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 16:00 · 최초합격 2. 5.(금) 17:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점)·수능최저 미적용 | 국·수·탐(2과목 평균) 중 상위 2개 영역 40%씩 + 영어 20%·백분위 | 수능우수 136명 = 자유전공 16·미래융합 60씩 | 2027 아트앤테크놀로지 수능 100% 전환·자유전공 84·군사학과 30",
+   "noticeUrl": "https://go.skuniv.ac.kr/index.php?mid=notice&category=183&document_srl=228830",
+   "pdfUrl": "https://go.skuniv.ac.kr/?module=file&act=procFileDownload&file_srl=233266&sid=f4ae6c36abd94f47a80e3ee4258cfcb4&module_srl=210030",
+   "shortsUrl": "https://youtube.com/shorts/R4SvICrjYhI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "syu",
+   "name": "삼육대학교",
+   "campus": "서울 노원(공릉)캠퍼스",
+   "region": "서울",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 272명 = 가 120 · 나 85 · 다 67 (수시 이월 전) · 자유전공학부 118명(창의융합 45 · 미래융합 73)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 11.(월) 17:00 · 최초합격 2. 4.(목) 14:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(일반학과 1,000점)·수능최저 미적용 | 국·수·영·탐(1과목) 잘 본 영역 순 35·25·25·15 | 자연계열 기하·미적 3% 가산 · 약학과 국25·수30·영25·탐20 | 2027 아트앤디자인 수능20·실기80 전환 · 특성화고졸재직자 신설",
+   "noticeUrl": "https://ipsi.syu.ac.kr/2016_syu/pages/index.asp?p=12&mj=02",
+   "pdfUrl": "https://ipsi.syu.ac.kr/upload_data/mojib/RF(0)_26090117733.pdf",
+   "shortsUrl": "https://youtube.com/shorts/PMM2sKtKBTE",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "knue",
+   "name": "한국교원대학교",
+   "campus": "청주캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 정원 내 185명 (수능성적우수 138 · 예술체육실기 47)",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%(400점) | 초등교육 33명 | 예술체육 실기 47명",
+   "noticeUrl": "https://www.knue.ac.kr/ipsi/contents.do?key=1824",
+   "pdfUrl": "https://www.knue.ac.kr/downloadContentsFile.do?key=1824&fileNo=1701",
+   "shortsUrl": ""
+  },
+  {
+   "id": "yu",
+   "name": "영남대학교",
+   "campus": "경산캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "수능위주 일반 707명 (가 55 · 나 250 · 다 402)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
+   "summary": "수능 100% 중심 | 다군 402명으로 비중 큼 | 의예·약학 계열 별도",
+   "noticeUrl": "https://enter.yu.ac.kr/main.do",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "kmu",
+   "name": "계명대학교",
+   "campus": "대구캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 533명",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00",
+   "summary": "수능 100% 중심 | 가·나·다군 모집 | 의예·약학부 별도 일정",
+   "noticeUrl": "https://www.gokmu.ac.kr/guide/paper.htm?ctg_cd=jungsi",
+   "pdfUrl": "https://www.gokmu.ac.kr/bbs/filedown.php?bbsid=paper&file_seq=4181&save_file_nm=paper_20261007173549_6772.pdf",
+   "shortsUrl": ""
+  },
+  {
+   "id": "ulsan",
+   "name": "울산대학교",
+   "campus": "울산캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "수능위주 일반 104명 (가 44 · 가/나 3 · 나 41 · 다 16)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
+   "summary": "수능 100% 중심 | 가·나·다군 모집 | 의예과 별도 기준",
+   "noticeUrl": "https://iphak.ulsan.ac.kr/main/9",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "donga",
+   "name": "동아대학교",
+   "campus": "부산캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "수능위주 일반 461명 (가 214 · 나 160 · 다 87)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
+   "summary": "수능 100% 중심 | 가 214·나 160·다 87 | 의예·간호 계열 별도",
+   "noticeUrl": "https://ent.donga.ac.kr/admission/html/main/intro.asp",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "chosun",
+   "name": "조선대학교",
+   "campus": "광주캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군"
+   ],
+   "quota": "",
+   "schedule": "",
+   "summary": "수능 100% 중심 | 정시모집요강 수정 공고(2026.11.11) | 전형별 인원은 요강 확인",
+   "noticeUrl": "https://i.chosun.ac.kr/main/menu?bwrite_id=VU1kbW1XM8HJ&do=view&gc=1069DIBH",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "wku",
+   "name": "원광대학교",
+   "campus": "익산캠퍼스",
+   "region": "지방",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "수능위주 일반 119명 (가 46 · 나 71 · 다 2)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
+   "summary": "수능 100% 중심 | 가·나·다군 모집 | 의예·치의예 계열 별도",
+   "noticeUrl": "https://ipsi.wku.ac.kr/main.do",
+   "pdfUrl": "",
+   "shortsUrl": ""
+  },
+  {
+   "id": "kongju",
+   "name": "국립공주대학교",
+   "campus": "공주·천안·예산캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 188명 · 2027학년도 총 3,254명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
+   "summary": "가군 수능 일반 116 · 나군 자율전공 72 · 성인학습자Ⅱ 40(정원외) | 예체능은 수능+실기 병합(실기 30~50%)",
+   "noticeUrl": "https://ipsi.kongju.ac.kr/kor/57/pdfViewer/CAT074",
+   "pdfUrl": "https://ipsi.kongju.ac.kr/attach/ae9e148b537c9d206be6035c869e451d/9a9db098b587ee18b321c826f3707a49",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kunsan",
+   "name": "국립군산대학교",
+   "campus": "군산캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 59명 · 2027학년도 총 1,875명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 20:00",
+   "summary": "수능위주 일반 42명(정원내) + 정원외 17명 | 수시 이월 인원은 12월 최종요강 반영",
+   "noticeUrl": "https://www.kunsan.ac.kr/iphak/index.kunsan?menuCd=DOM_000001213002000000",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kumoh",
+   "name": "국립금오공과대학교",
+   "campus": "구미캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 243명 · 2027학년도 총 1,368명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00",
+   "summary": "컴퓨터공학부(나군) 15 · 인공지능공학전공(가군) 5 · AX융합학과(다군) 10 | 수능 100%, 미적분·기하 15% 가산",
+   "noticeUrl": "https://iphak.kumoh.ac.kr/ipsi/sub0201.do",
+   "pdfUrl": "https://iphak.kumoh.ac.kr/cms/fileOpen.do?path=%2F_res%2Fipsi%2Fetc%2F2027jungsi_mozip.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "mokpo",
+   "name": "국립목포대학교",
+   "campus": "목포캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 68명 · 2027학년도 총 1,560명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 20:00",
+   "summary": "수능위주 일반 64 · 지역인재 3 | 약학과 수학·과탐 필수, 수시 미충원은 정시로 이월",
+   "noticeUrl": "https://www.mokpo.ac.kr/ipsi/798/subview.do",
+   "pdfUrl": "https://www.mokpo.ac.kr/sites/ipsi/atchmnfl/ipsiPdfView/25/temp_1789116425265100.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "mmu",
+   "name": "국립목포해양대학교",
+   "campus": "목포캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 60명 · 2027학년도 총 782명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 중심 | 해사대학 계열별 수능최저 2개 영역 합 9~10등급",
+   "noticeUrl": "https://www.mmu.ac.kr/admission/contents/lastRegular",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "sunchon",
+   "name": "국립순천대학교",
+   "campus": "순천캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 38명 · 2027학년도 총 1,718명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 38명(정원내) + 전형기간 자율모집 18명 | 수시 이월 반영 전",
+   "noticeUrl": "https://www.scnu.ac.kr/iphak/na/ntt/selectNttInfo.do?nttSn=281319433",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "gyeongguk",
+   "name": "국립경국대학교",
+   "campus": "안동캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 20명 · 2027학년도 총 1,665명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 21:00",
+   "summary": "가·나·다군 수능위주 | 수시 이월 인원은 12.31 공지",
+   "noticeUrl": "https://ipsi.gknu.ac.kr/addon/pdfjs/web/viewer.html?file=/data/mojib/202609011002026a96240a094c5.pdf",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "changwon",
+   "name": "국립창원대학교",
+   "campus": "창원캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 232명 · 2027학년도 총 1,922명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 214명(정원내) + 정원외 17명 | 수시 이월 반영 전",
+   "noticeUrl": "https://www.changwon.ac.kr/ipsi/cm/cntnts/cntntsView.do?mi=4171&cntntsId=7184",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hanbat",
+   "name": "국립한밭대학교",
+   "campus": "대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 99명 · 2027학년도 총 2,105명 중",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능위주 99명 | 수시 이월 인원 반영 전",
+   "noticeUrl": "https://www.hanbat.ac.kr/bbs/BBSMSTR_000000000138/list.do?mno=sub02_03&kind=notice2",
+   "pdfUrl": "https://www.hanbat.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000199564Pi8&fileSn=0",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "knut",
+   "name": "국립한국교통대학교",
+   "campus": "충주·증평캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 175명 · 2027학년도 총 2,161명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "가군·다군 분할모집(수능위주 일반) | 2027학년도 입학생부터 등록금 전액 지원 (입학처 사이트 접속 불가 → 대입정보포털 링크)",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000034",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "gwnu",
+   "name": "국립강릉원주대학교",
+   "campus": "강릉·원주캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 92명 · 2027학년도 총 1,829명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 중심(강릉·원주 캠퍼스) | 수시 이월 반영 전",
+   "noticeUrl": "https://dor.gwnu.ac.kr/iphak/7603/subview.do",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hknu",
+   "name": "한경국립대학교",
+   "campus": "경기 안성캠퍼스 · 평택캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 정원 내 279명 (다군 단독, 수시 이월 전) = 일반 226(학과별 157 · HK자율전공학부Ⅰ 47 · 유형2 단과대학 22) · 디자인 43(시각미디어 40 · 제품공간 3) · 스포츠 10 · 특수교육대상자·음악특기자·정원 외 5개 전형은 수시 미충원 인원만",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 · 서류 1. 13.(수) 18:00(소인) · 실기·면접 1. 25.(월)·디자인 1. 26.(화) · 합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 100%(일반전형)·수능최저 미적용 | 국·수·영 중 성적우수 2개 영역 각 40% + 탐구 1과목 20% 모두 반영 | 영어 1등급 100~9등급 20점 | 가산점 공과·AI융합 미적분·기하 20%·과탐Ⅱ 15%, 생명자원과학·HK자율전공 15% | 스포츠과학 수능 60+실기 40 · 디자인 수능 40+실기 60 | 한국사 응시 필수, 직업탐구 미반영 | 2027 6개 단과대학·42개 학과 체제, 인공지능학과 통합, HK자율전공학부(평택) 신설",
+   "noticeUrl": "https://ipsi.hknu.ac.kr/help/notice_view.php?bn=5453&nPage=1",
+   "pdfUrl": "https://ipsi.hknu.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=1202",
+   "shortsUrl": "https://youtube.com/shorts/zqMyl9ZPxv0",
+   "region": "수도권",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "koreatech",
+   "name": "한국기술교육대학교",
+   "campus": "천안캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 150명 · 2027학년도 총 936명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 150명 | 정시 모집요강 2026.8.31 공지",
+   "noticeUrl": "https://www.koreatech.ac.kr/board.es?bid=0036&cg_code=0500000000&mid=a40601000000",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kentech",
+   "name": "한국에너지공과대학교",
+   "campus": "나주캠퍼스",
+   "group": [],
+   "quota": "학부 모집인원은 입학처 모집안내 참조 (2027 시행계획 미수록)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "이공계 특수목적대학(나주) | 2027학년도 학부 모집안내·모집요강 공개",
+   "noticeUrl": "https://admission.kentech.ac.kr/ipsi",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "tue",
+   "name": "한국공학대학교",
+   "campus": "경기 시흥 (정왕동)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 449명 = 가군 66(전부 자율전공) · 나군 226 · 다군 157 (수시 이월 전) · 정원 외 농어촌 55명 포함 504명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 합격 2. 5.(금) 이전 · 등록 2. 10.(수) ~ 2. 12.(금) 16:00",
+   "summary": "수능 100% 일괄합산 500점·수능최저 미적용 | 일반학생1 국25·수35·영20·탐20, 경영학부 30·30·20·20 | 일반학생2 수학 필수 상위 3개 영역 45·35·20 | 수학 미적분·기하 백분위 10% 가산 | 2027 일반학생1 280명(+4)·일반학생2 169명(-5)",
+   "noticeUrl": "https://iphak.tukorea.ac.kr/jungsi/guide.htm?bbsid=guide&ctg_cd=jungsi&page=1&mode=view&bltn_seq=13693",
+   "pdfUrl": "https://iphak.tukorea.ac.kr/bbs/fileview.php?bbsid=guide&file_seq=2041&save_file_nm=guide_20261029152250_4347.pdf",
+   "shortsUrl": "https://youtube.com/shorts/1rPR5odZmGQ",
+   "region": "수도권",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "knsu",
+   "name": "한국체육대학교",
+   "campus": "서울 송파 (오륜동 · 단일 캠퍼스) · 국립",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 정원 내 251명 = 가군 단일 · 체육특기자 71(개인 67 · 단체 4) + 경기입상실적우수자 14 + 일반학생 152 + 수능성적우수자 14 · 정원 외 51 포함 302명 (수시 이월 전)",
+   "schedule": "원서 2027. 1. 5.(화) 09:00 ~ 1. 7.(목) 16:00 · 서류 1. 11.(월) 18:00 · 면접(특수체육교육과) 1. 12.(화) · 실기 1. 12.~1. 15. 중 배정일 · 최초합격 2. 5.(금) · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 + 학생부 + 실기 합산 1,000점 | 일반학생 수능 45~70% + 학생부 10~30% + 실기 15~30% | 수능 국·수·영 중 상위 2과목 35%씩 + 탐구 1과목 30% · 한국사 필수 | 수능최저 미적용 | 2027 공연예술학과는 수시 미충원 시 이월 선발",
+   "noticeUrl": "https://www.knsu.ac.kr/ipsi/regular/application.do?article.offset=0&articleLimit=10&articleNo=56782&mode=view",
+   "pdfUrl": "https://www.knsu.ac.kr/ipsi/regular/application.do?mode=download&articleNo=56782&attachNo=123496",
+   "shortsUrl": "https://youtube.com/shorts/5Ii1Q7iosP8",
+   "region": "서울",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "karts",
+   "name": "한국예술종합학교",
+   "campus": "서울 석관동",
+   "group": [],
+   "quota": "예술사과정 정원내·정원외 별도 공고 (2027 시행계획 미수록)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수시·정시 구분 없이 연중 전형 | 예술사과정 실기 중심, 2027 요강 2026.4.7 공지",
+   "noticeUrl": "https://karts.ac.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000007&ctgryId=BBSCTG_0001020200000&noticeAt=Y&nttNo=69907",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "서울"
+  },
+  {
+   "id": "snue",
+   "name": "서울교육대학교",
+   "campus": "서울 서초 (서초동 · 단일 캠퍼스) · 국립",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 나군 정원 내 108명 = 초등교육과 단일 (2025학년도 정시 이월 1명 포함) · 정원 외는 수시 미충원 이월 · 전체 모집 353명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00~1. 7.(목) 18:00 · 서류 1. 4.~1. 8.(금) 소인 · 1단계 합격 1. 15.(금) 10:00 · 면접 1. 23.(토) · 최초합격 2. 5.(금) 10:00 · 등록 2. 10.~2. 12. 16:00 · 충원 2. 13.~2. 17. 18:00",
+   "summary": "1단계 수능 800(1.5배수) + 2단계 면접 200 = 1,000점 | 국·수·탐 2과목 각 33.3% 표준점수 | 영어·한국사는 점수 미반영, 수능최저만 (영어 3등급·한국사 4등급) | 심화과정 13개는 전형 뒤 배정 | 2027 정시 160명→108명, 수시 195명→245명",
+   "noticeUrl": "https://admission.snue.ac.kr/admission/na/ntt/selectNttList.do?bbsId=3069&mi=3367",
+   "pdfUrl": "https://enter.snue.ac.kr/common/nttFileDownload.do?bbsId=3069&fileKey=ecba7027dbb4cc0156445ba3007cd7f6",
+   "shortsUrl": "https://youtube.com/shorts/qVJHaV2Jc3w",
+   "region": "서울",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "ginue",
+   "name": "경인교육대학교",
+   "campus": "인천 계양캠퍼스 · 경기 안양캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 정원 내 172명 (수능(일반학생) · 수시 이월 전) · 정원 외 10명 포함 182명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 최초합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) · 국·수·영·탐 각 25% · 미적·기하 3% 가산 | 수능최저 영어 3등급·한국사 4등급 | 초등교육과 단일 모집단위 · 2027 172명(-1)",
+   "noticeUrl": "https://ipsi.ginue.ac.kr/ipsi/CMS/Board/Board.do?board_seq=47239&mCode=MN023&mgr_seq=138&mode=view",
+   "pdfUrl": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzgyMTQsWQ==",
+   "shortsUrl": "https://youtube.com/shorts/IZDJ2vVvTZc",
+   "region": "수도권",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "gjue",
+   "name": "공주교육대학교",
+   "campus": "공주캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 159명 · 2027학년도 총 341명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "1단계 수능 100%(2배수) → 수능 500+면접 100 | 농어촌·기회균형·장애인은 수시 미충원 시 선발",
+   "noticeUrl": "https://www.gjue.ac.kr/ipsi/216/pdfViewer/CAT241",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "gjnue",
+   "name": "광주교육대학교",
+   "campus": "광주캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 53명 · 2027학년도 총 335명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능위주 일반전형 53명(정원내) | 수능 100%(1,000점), 한국사 가산",
+   "noticeUrl": "https://www.gnue.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "dnue",
+   "name": "대구교육대학교",
+   "campus": "대구캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 62명 · 2027학년도 총 402명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 62명 + 자율화 30명 | 정시 모집요강 입학안내 게시",
+   "noticeUrl": "http://admission.dnue.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN023",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "bnue",
+   "name": "부산교육대학교",
+   "campus": "부산캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 122명 · 2027학년도 총 344명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 122명 | 정시 모집요강 입학 홈페이지 게시",
+   "noticeUrl": "https://enter.bnue.ac.kr/menu/jungsi",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "jnue",
+   "name": "전주교육대학교",
+   "campus": "전주캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 79명 · 2027학년도 총 274명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 17:00",
+   "summary": "일반학생 79명 | 1단계 수능 100%(200%) → 수능 90+면접 10, 수능최저 미적용",
+   "noticeUrl": "https://www.jnue.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "cue",
+   "name": "진주교육대학교",
+   "campus": "진주캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 102명 · 2027학년도 총 330명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%(800점), 면접 없음 | 국·수·영·탐 각 25%",
+   "noticeUrl": "https://www.cue.ac.kr/enter/CMS/Contents/Contents.do?mCode=MN018",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "cjue",
+   "name": "청주교육대학교",
+   "campus": "청주캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 68명 · 2027학년도 총 277명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 68명 | 정시 모집요강 입학 홈페이지 게시",
+   "noticeUrl": "https://www.cje.ac.kr/ipsi/web/board/brdList.do?menu_cd=000049",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "cnue",
+   "name": "춘천교육대학교",
+   "campus": "춘천캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 120명 · 2027학년도 총 304명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 120명 | 2027학년도 정시 모집요강 2026.8.28 공고",
+   "noticeUrl": "https://www.cnue.ac.kr/enter/communication/notice.do?articleNo=41715&mode=view",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hallym",
+   "name": "한림대학교",
+   "campus": "춘천캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 351명 · 2027학년도 총 1,953명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 351명 | 2027 정시 모집요강 배포용 게시",
+   "noticeUrl": "https://www.hallym.ac.kr/admission/6047/subview.do",
+   "pdfUrl": "https://www.hallym.ac.kr/pdfView/admission/18/144/fileDownload.do",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "sch",
+   "name": "순천향대학교",
+   "campus": "아산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 563명 · 2027학년도 총 2,794명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "정시 563명 규모 · 수능 509 · 기타 54 / 수시 이월 인원 반영 전",
+   "noticeUrl": "https://www.sch.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hoseo",
+   "name": "호서대학교",
+   "campus": "아산·천안캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 293명 · 2027학년도 총 3,136명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능위주 293명 | 아산·천안캠퍼스",
+   "noticeUrl": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=69HsiUDd88Yz%2F6q8AbV4%2BA%3D%3D",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "baekseok",
+   "name": "백석대학교",
+   "campus": "천안캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 165명 · 2027학년도 총 3,096명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 165명 | 천안캠퍼스, 2027 모집요강 게시",
+   "noticeUrl": "https://ipsi.bu.ac.kr/10000015",
+   "pdfUrl": "https://ipsi.bu.ac.kr/files/ipsi/content/202606/43de97b68b19e771a457ac79b17242ae.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "sunmoon",
+   "name": "선문대학교",
+   "campus": "아산캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 88명 · 2027학년도 총 2,299명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 88명 | 2027 정시 모집요강 11월 중순 탑재",
+   "noticeUrl": "https://ilove.sunmoon.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "nsu",
+   "name": "남서울대학교",
+   "campus": "천안캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 161명 · 2027학년도 총 2,338명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 161명 | 천안캠퍼스",
+   "noticeUrl": "https://www.namseoul.net/submenu.do?menuurl=pNIJTWxI%2b8B8m%2bUBBAchHA%3d%3d&",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "cju",
+   "name": "청주대학교",
+   "campus": "청주캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 260명 · 2027학년도 총 2,818명 중",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 21:00",
+   "summary": "수능위주 260명 | 2027 정시모집요강(2026.09) 게시",
+   "noticeUrl": "https://www.cju.ac.kr/ipsi/contents.do?key=792",
+   "pdfUrl": "https://www.cju.ac.kr/DATA/download/ipsi/cts793_file_y2027_1102.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hannam",
+   "name": "한남대학교",
+   "campus": "대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 145명 · 2027학년도 총 2,931명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 145명 + 자율화 10명 | 2027 정시 모집요강 페이지",
+   "noticeUrl": "https://www.hannam.ac.kr/2609-jungsi/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "pcu",
+   "name": "배재대학교",
+   "campus": "대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 25명 · 2027학년도 총 1,957명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 25명(정원내) + 자율화 84명 | 대전캠퍼스",
+   "noticeUrl": "https://www.pcu.ac.kr/enter/18/pdfViewer/CAT006",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "mokwon",
+   "name": "목원대학교",
+   "campus": "대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 13명 · 2027학년도 총 1,993명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 13명(정원내) + 자율화 | 2027 정시 모집요강 안내(2026.8.31)",
+   "noticeUrl": "https://enter.mokwon.ac.kr/enter/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "dju",
+   "name": "대전대학교",
+   "campus": "대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 46명 · 2027학년도 총 1,916명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 46명 | 2027 정시 모집요강 입학처 게시",
+   "noticeUrl": "https://ipsi.dju.ac.kr/enter/html/main/intro.asp",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "wsu",
+   "name": "우송대학교",
+   "campus": "대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 41명 · 2027학년도 총 2,148명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 41명 | 2027 정시 모집요강 PDF(팝업) 제공",
+   "noticeUrl": "https://ent.wsu.ac.kr/site/ent/popup/2027jungsi.pdf",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "konyang",
+   "name": "건양대학교",
+   "campus": "논산·대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 121명 · 2027학년도 총 1,776명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 121명(본교·제2캠퍼스 합) | 논산·대전캠퍼스 (입학처 사이트 접속 불가 → 대입정보포털 링크)",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000054",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "daegu",
+   "name": "대구대학교",
+   "campus": "경산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 75명 · 2027학년도 총 4,355명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 54명(정원내) + 자율화 115명 | 2027 정시 모집요강 게시",
+   "noticeUrl": "https://ipsi.daegu.ac.kr/kor/26/pdfViewer/CAT074",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "dcatholic",
+   "name": "대구가톨릭대학교",
+   "campus": "경산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 132명 · 2027학년도 총 2,923명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 120명(정원내) + 자율화 260명 | 경산캠퍼스",
+   "noticeUrl": "https://ibsi.cu.ac.kr/kor/jungsi/doctrine/view.do",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "handong",
+   "name": "한동대학교",
+   "campus": "포항캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 30명 · 2027학년도 총 760명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 30명 | 포항캠퍼스, 정시 공지 게시",
+   "noticeUrl": "https://admissions.handong.edu/regular/notice/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "deu",
+   "name": "동의대학교",
+   "campus": "부산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 48명 · 2027학년도 총 4,038명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 48명(정원내) + 자율화 170명 | 부산캠퍼스",
+   "noticeUrl": "https://ipsi.deu.ac.kr/ipsi/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "ks",
+   "name": "경성대학교",
+   "campus": "부산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 193명 · 2027학년도 총 2,923명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 193명 | 부산캠퍼스",
+   "noticeUrl": "https://www.ks.ac.kr/ipsi/CMS/Contents/Contents.do?mCode=MN025",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "bufs",
+   "name": "부산외국어대학교",
+   "campus": "부산캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 51명 · 2027학년도 총 1,589명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 51명(정원내) + 자율화 64명 | 부산캠퍼스",
+   "noticeUrl": "https://enter.bufs.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "silla",
+   "name": "신라대학교",
+   "campus": "부산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 41명 · 2027학년도 총 1,872명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 41명(정원내) + 자율화 142명 | 부산캠퍼스",
+   "noticeUrl": "https://ipsi.silla.ac.kr/ipsi/index.php?pCode=1779878804",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "inje",
+   "name": "인제대학교",
+   "campus": "김해캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 143명 · 2027학년도 총 1,806명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 143명 | 김해캠퍼스",
+   "noticeUrl": "https://magazine.inje.ac.kr/inje_jungsi/1",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kyungnam",
+   "name": "경남대학교",
+   "campus": "창원캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 14명 · 2027학년도 총 2,167명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 12명 + 자율화 120명 | 창원캠퍼스",
+   "noticeUrl": "https://ipsi.kyungnam.ac.kr/ipsi/6809/subview.do",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "jeonju",
+   "name": "전주대학교",
+   "campus": "전주캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 89명 · 2027학년도 총 2,722명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능위주 89명(정원내) + 자율화 48명 | 전주캠퍼스",
+   "noticeUrl": "https://iphak.jj.ac.kr/iphak/regular/guidelines.do?mode=list&article.offset=0",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "suwon",
+   "name": "수원대학교",
+   "campus": "경기 화성(봉담)캠퍼스",
+   "region": "수도권",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 764명 = 나군 682(수능 550 · 실기 132) · 다군 82(실기) (수시 이월 전) · 정원 외는 2026. 12. 30. 공고",
+   "schedule": "원서 2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 14.(목) · 실기 나군 1. 18.~24. / 다군 1. 25.~31. · 최초합격 2. 5.(금) 17:00 이전",
+   "summary": "수능 100%(수능위주)·수능최저 미적용 | 전형1 인문 국어 30 + 상위 30·25·15 / 자연 수학 30 + 상위 30·25·15(미적분·기하 백분위 10% 가산) | 전형2 국·수·영·탐 중 상위 3영역 45·35·20 | 2027 소방재난공학과 자연계열 이동 · 건축학과/도시부동산학과 분리 · 국악과 정시 미선발",
+   "noticeUrl": "https://ipsi.suwon.ac.kr/guide/jungsi",
+   "pdfUrl": "https://ipsi.suwon.ac.kr/upload_data/guide/1794802767_9508.pdf",
+   "shortsUrl": "https://youtube.com/shorts/JEljWbJ5bnk",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "yongin",
+   "name": "용인대학교",
+   "campus": "경기 용인 (처인구)",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 정원 내 249명 = 일반학생 190 · 자율전공 56 · 경기실적·선수 3 (나군 단독, 수시 이월 전) · 정원 외 6명 포함 255명 · 2027 입학정원 1,262명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 15.(금) 15:00 · 전형 1. 20.(수)~1. 21.(목) · 최초합격 1. 28.(목) 15:00 · 등록 2. 10.(수)~2. 12.(금)",
+   "summary": "수능 100%(500점)·수능최저 미적용 | 인문 국어 40·영어 30·탐구 30 | 자연 수학 40·영어 30·탐구 30 | 경찰행정 국어 30·수학 20·영어 30·탐구 20 | 예체능 국·수·영 중 1과목 60+탐구 40 | 2027 AI시스템반도체학과 신설·회화학과 실기 도입",
+   "noticeUrl": "https://ipsi.yongin.ac.kr/jungsi/guide.do",
+   "pdfUrl": "https://ipsi.yongin.ac.kr/ipsi/guide/jungsi/mo_jungsi_20261118_1537.pdf",
+   "shortsUrl": "https://youtube.com/shorts/QoxfTCW78sg",
+   "region": "수도권",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "gangnam",
+   "name": "강남대학교",
+   "campus": "경기 용인 (기흥구 · 단일 캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 532명 = 가군 170 · 나군 124 · 다군 238 (수능 486 · 실기 46, 수시 이월 전) · 정원 내 입학정원 1,491명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 11.(월) 17:00 · 실기 1. 26.(화)~1. 27.(수) · 합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금) 16:00",
+   "summary": "수능 100% 일괄합산 1,000점·수능최저 미적용 | 인문사회 국 35·수 25·영 20·탐 20, 공학 수 35·미적분기하 7% 가산 | 자유전공학부 나군 48명 | 2027 체육학과 수능 20 + 실기 80으로 변경 · 종목에 사이드 스텝 추가",
+   "noticeUrl": "https://admission.kangnam.ac.kr/iphak/mojib.htm?bbsid=paper&bltn_seq=39644",
+   "pdfUrl": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=paper&file_seq=4237",
+   "shortsUrl": "https://youtube.com/shorts/08qb0LoNTFs",
+   "region": "수도권",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "anyang",
+   "name": "안양대학교",
+   "campus": "경기 안양 (만안구) · 인천 강화",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 171명 = 나군 75(수능 66·실기 9) · 다군 96(수능 88·실기 8) (수시 이월 전) · 수능 154 · 실기 17 · 입학정원 1,126명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 4.~1. 13.(수) 17:00 · 실기 1. 23./1. 27.~1. 30. · 합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금) 16:00",
+   "summary": "수능 100% 일괄합산·수능최저 미적용 | 인문 국어 40·영어 30·탐구 30, 자연 수학 40 | 미적분·기하 10% 가산 | 2027 AI학부 다군 신설 | 정원 내 171명 (수시 이월 전)",
+   "noticeUrl": "https://enter.anyang.ac.kr/10000017?bbs_seq=9202&mode=view",
+   "pdfUrl": "https://enter.anyang.ac.kr/files/enter/content/202609/acab0e3ca89db467c433a3ebdf1043ac.pdf",
+   "shortsUrl": "https://youtube.com/shorts/fyVV63E4cRo",
+   "region": "수도권",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "sungkyul",
+   "name": "성결대학교",
+   "campus": "경기 안양 (만안구 · 단일 캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 212명 = 가군 177 · 나군 30(체육교육과 20·연기예술 5·영화영상 5) · 다군 5(실용음악예술) (수능 197 · 실기 15, 수시 이월 전) · 입학정원 1,268명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 · 서류 1. 12.(화) 16:00 · 실기 1. 19.(화)·1. 26.(화) · 합격 2. 3.(수) 14:00 · 등록 2. 10.(수)~2. 12.(금) 16:00",
+   "summary": "수능 100%·수능최저 미적용 | 국·수·영 중 최고 2개 영역 70% + 탐구 1과목 30% | 체육교육과 수능 60 + 실기 40, 실기우수자 실기 80·70 | 2027 컴퓨터AI·ICT·화장품공학과 신설, 한국사 가산점 폐지",
+   "noticeUrl": "https://ipsi.sungkyul.ac.kr/10000011",
+   "pdfUrl": "https://ipsi.sungkyul.ac.kr/files/ipsi/menu/202610/ecaab85ba99f142a910b024c0a1da7ef.pdf",
+   "shortsUrl": "https://youtube.com/shorts/dW-KrzIrBgM",
+   "region": "수도권",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "hanse",
+   "name": "한세대학교",
+   "campus": "경기 군포 (당정동 · 단일 캠퍼스)",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 169명 = 가군 159(수능 110 · 디자인 45 · 공연예술 4) · 다군 10(음악) (수능 110 · 실기 59, 수시 이월 전) · 정원 외 7 포함 정시 176명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 12.(화) 17:00 · 실기 공연예술 1. 11.~15. · 디자인 1. 14. · 음악 1. 25.~29. · 합격 2. 5.(금) · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%·수능최저 미적용 | 국·수 우수 1과목 40% + 영어 30% + 탐구 30%, 미적분·기하 5% 가산·한국사 최대 10점 | 디자인 수능 30+실기 70, 공연예술·음악 수능 20+실기 80 | 2027 IT학부 → 첨단융합학부",
+   "noticeUrl": "https://ipsi.hansei.ac.kr/view.do?no=1077",
+   "pdfUrl": "https://ipsi.hansei.ac.kr/cmm/file/downFile.do?prgrmFileId=MBP_-L7a_AaD0hrhHRaJ1A&prgrmFileSn=0",
+   "shortsUrl": "https://youtube.com/shorts/12-hsddeDlI",
+   "region": "수도권",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "hyupsung",
+   "name": "협성대학교",
+   "campus": "경기 화성특례시 봉담 (단일 캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 309명 = 가 126 · 나 78 · 다 105 (수시 이월 전) · 수능 261 · 실기 48 · 입학정원 1,004명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 11.(월) 15:00 · 합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금)",
+   "summary": "수능 100% · 수능최저 미적용 | 국·수·영 상위 2과목 35+35 + 탐구 상위 1과목 30(백분위) | 2027 자율전공학부 2유형 신설",
+   "noticeUrl": "https://iphak.uhs.ac.kr/jungsi/mojip.do",
+   "pdfUrl": "https://iphak.uhs.ac.kr/file/pdfDown.pdf?ofn=%ED%98%91%EC%84%B1%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%82%B1%EC%9E%A5_%EC%B5%9C%EC%A2%85.pdf&sfn=20261117105344746_%ED%98%91%EC%84%B1%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%82%B1%EC%9E%A5_%EC%B5%9C%EC%A2%85.pdf",
+   "shortsUrl": "https://youtube.com/shorts/PB0xDWhCXCw",
+   "region": "수도권",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "pyeongtaek",
+   "name": "평택대학교",
+   "campus": "경기 평택 (용이동 · 단일 캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 95명 (수시 이월 전) = 가군 13 · 나군 40 · 다군 42 (수능 2 · 실기 40) · 입학정원 833명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 (유웨이어플라이) · 서류 1. 14.(목) 우편소인 · 실기 1. 26.(화) 09:00 · 합격 2. 5.(금) 17:00 이전 · 등록 2. 10.~2. 12. 16:00 · 충원 2. 13.~2. 17. 18:00",
+   "summary": "수능(등급) 100%(PTU수능) · 실기 100%(PTU실기) | 수능최저 미적용 · 학생부·면접 미반영 | 국·수·영·(탐구 1과목 또는 한국사) 중 상위 3개 영역 35·35·30 (1,000점 만점) | 등급 환산 상위1 350·상위2 350·상위3 300 ~ 9등급 0, 8등급 70 | 한국사 응시 필수(선택 반영) · 직업탐구 제외 · 가산점 미적용 | 실기 = 커뮤니케이션디자인 12 · 패션디자인 11 · 연기 8 · 실용음악 9 (음악학과 0) | 2027 IT공과대학→AI공과대학 · AI융합학부 신설 · 명칭변경 7건",
+   "noticeUrl": "https://www.ptu.ac.kr/bbs/entrance/255/33296/artclView.do",
+   "pdfUrl": "https://www.ptu.ac.kr/bbs/entrance/255/23477/download.do",
+   "shortsUrl": "https://youtube.com/shorts/IoJOmnTmpxg",
+   "region": "수도권",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "shinhan",
+   "name": "신한대학교",
+   "campus": "경기 의정부 (호암로 95) · 간호학과는 동두천 캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 243명 = 가군 46 · 나군 115 · 다군 82 (수능 207 · 실기 36, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 23:59 · 합격 2. 2.~2. 5. 예정",
+   "summary": "수능 100%(일반전형 Ⅰ·Ⅱ·Ⅲ) · 실기 80+수능 20(실기우수자) | 수능최저 미적용 · 영어·한국사 9등급도 68점 | 2027 AI융합대학·K-CULTURE대학 신설",
+   "noticeUrl": "https://ipsi.shinhan.ac.kr/adm/info.do?cateId=2&bbsId=BBSMSTR_000000000051&relateImagePath=svis_2",
+   "pdfUrl": "https://ipsi.shinhan.ac.kr/adm/FileDown.do?atchFileId=FILE_000000000000080&fileSn=1",
+   "shortsUrl": "https://youtube.com/shorts/-PjGX9E0pM0",
+   "region": "수도권",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "eulji",
+   "name": "을지대학교",
+   "campus": "경기 성남 · 의정부캠퍼스 · 대전캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 327명 = 가군 103(일반Ⅰ 51·Ⅱ 52) · 나군 199(일반Ⅰ 86·Ⅱ 113) · 다군 25(일반Ⅰ 10·Ⅱ 15) (수시 이월 전) · 일반전형Ⅰ 147 · 일반전형Ⅱ 180",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00 · 서류 1. 14.(목) 17:00 · 최초합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금)",
+   "summary": "수능 90+학생부 10(일반Ⅰ) · 수능 100(일반Ⅱ) | 자연 수학 40·영어 30·국어나 탐구 30 | 지역의사선발 신설",
+   "noticeUrl": "https://admission.eulji.ac.kr/index.html?menuno=2750",
+   "pdfUrl": "",
+   "shortsUrl": "https://youtube.com/shorts/rDwJJcBuU7Y",
+   "region": "수도권",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "cha",
+   "name": "차의과학대학교",
+   "campus": "경기 포천 (단일 캠퍼스)",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 185명 = 나군 약학 12 · 다군 간호 31 · 글로벌미래인재 142 (수능(일반전형), 수시 이월 전) · 입학정원 574명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 (유웨이어플라이) · 서류 1. 4.~1. 8. 소인 · 합격 2. 5. 16:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(100점) 일괄합산·면접 미실시·수능최저 미적용 | 나군 약학 12 · 다군 간호 31 · 글로벌미래인재 142 | 영어 1등급 100·5등급 60·한국사 필수 | 미적분·기하 5% 가산 | 글로벌미래인재대학 무전공 입학",
+   "noticeUrl": "https://admission.cha.ac.kr/?kboard_content_redirect=3421",
+   "pdfUrl": "https://admission.cha.ac.kr/wp-content/uploads/2026/11/%EA%B3%B5%EA%B0%9C-2027%ED%95%99%EB%85%84%EB%8F%84-%EC%B0%A8%EC%9D%98%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EA%B5%90-%EC%A0%95%EC%8B%9C-%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B8.pdf",
+   "shortsUrl": "https://youtube.com/shorts/s0-oE87M9io",
+   "region": "수도권",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "daejin",
+   "name": "대진대학교",
+   "campus": "경기 포천 (선단동 · 단일 캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 612명 = 가군 181 · 나군 320 · 다군 111 (수시 이월 전) · 정원 외는 수시 미충원 이월 인원만 모집 · 입학정원 1,739명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 13.(수) 17:00 · 실기 1. 28.~1. 30. · 합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12. 16:00 · 충원 2. 13.~2. 17. · 충원 등록마감 2. 18.(목)",
+   "summary": "수능 100%(1,000점) | 실기우수자(다군) 실기 80 + 수능 20 | 수능 2개 영역 반영 · 국·수·영 중 상위 1개 60% + 나머지 중 상위 1개 40%(백분위) | 영어·한국사 등급별 백분위 90~0 | 이공계열 수학 미적분·기하 10%·과학탐구 7% 가산 | 수능최저 미적용 | 2027 학과 개편(스마트건설환경 분리·실용음악학과 폐지)",
+   "noticeUrl": "https://admission.daejin.ac.kr/submenu.do?menuurl=PKKOds34LPbCHweK1YFndA%3D%3D",
+   "pdfUrl": "https://admission.daejin.ac.kr/file/pdfDown.pdf?sfn=20261208103625102_%eb%8c%80%ec%a7%84%eb%8c%80_2027+%ec%a0%95%ec%8b%9c%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95+1208.pdf",
+   "shortsUrl": "https://youtube.com/shorts/pmvzhX3Eb8w",
+   "region": "수도권",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "hwasung",
+   "name": "화성의과학대학교",
+   "campus": "경기 화성캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 42명 · 2027학년도 총 304명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 41 · 실기 1 | 다군",
+   "noticeUrl": "https://www.hsmu.ac.kr/admission/contents/AMS20100000.do",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "cku",
+   "name": "가톨릭관동대학교",
+   "campus": "강원 강릉 (단일 캠퍼스)",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 93명(수시 이월 전) = 수능 일반 47(의예 16·간호 20·임상병리 7·치위생 4) · 지역인재 3 · 실기 38(체육교육 18·스포츠레저 10·스포츠재활 10) · 운동선수출신(B) 5 · 입학정원 1,893명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 23:30 · 서류 1. 13.(수) 17:00 · 합격 2. 5.(금) 15:00 · 등록 2. 10.(수)~2. 12.(금) 16:00 · 충원 2. 12.~2. 17. 18:00 · 충원 등록 2. 18.(목) 16:00",
+   "summary": "수능 100%·수능최저 미적용·나군·다군 분할 | 의예 55명(지역의사선발 신설)·자율전공 300명 | 영어 1~9등급 100~78점·한국사 8~10점 가산 | 스포츠레저 실기 좌전굴 변경",
+   "noticeUrl": "https://www.cku.ac.kr/bbs/iphak/1059/367071/artclView.do",
+   "pdfUrl": "https://www.cku.ac.kr/bbs/iphak/1059/152659/download.do",
+   "shortsUrl": "https://youtube.com/shorts/cfjrWlLPIGg",
+   "region": "지방",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "kyungdong",
+   "name": "경동대학교",
+   "campus": "강원 원주·고성캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 37명 · 2027학년도 총 1,672명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 37 | 가군·나군·다군 분할모집",
+   "noticeUrl": "http://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN031",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "sangji",
+   "name": "상지대학교",
+   "campus": "강원 원주캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 99명 · 2027학년도 총 1,616명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 73 · 실기 23 · 기타 3 | 전형기간 자율모집 71명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://www.sangji.ac.kr/go/sub02_01.do;jsessionid=6BF79F456990559FF1F9AA300B98F472",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "halla",
+   "name": "한라대학교",
+   "campus": "강원 원주캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 6명 · 2027학년도 총 934명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 6 | 전형기간 자율모집 24명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://ipsi.halla.ac.kr/main/main.php",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "semyung",
+   "name": "세명대학교",
+   "campus": "충북 제천캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 98명 · 2027학년도 총 1,613명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 62 · 실기 36 | 전형기간 자율모집 60명 | 나군·다군 분할모집",
+   "noticeUrl": "http://www.semyung.ac.kr/ipsi/sub01_06.do",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "jungwon",
+   "name": "중원대학교",
+   "campus": "충북 괴산캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 21명 · 2027학년도 총 807명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 20 · 실기 1 | 전형기간 자율모집 32명 | 가군",
+   "noticeUrl": "http://ipsi.jwu.ac.kr/boards/pdf-viewer?category=regular",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "uwon",
+   "name": "유원대학교",
+   "campus": "충북 영동캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 40명 · 2027학년도 총 1,063명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
+   "summary": "수능 40 | 가군·다군 분할모집",
+   "noticeUrl": "http://ipsi.u1.ac.kr",
+   "pdfUrl": "http://ipsi.u1.ac.kr/_res/u1/ipsi/etc/u1_ipsi_jungsi_2027.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "keudong",
+   "name": "극동대학교",
+   "campus": "충북 음성캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 25명 · 2027학년도 총 807명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "실기 25 | 나군·다군 분할모집",
+   "noticeUrl": "https://www.kdu.ac.kr/ipsi/sub.do?mncd=1337&mode=view&no=535003178",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "seowon",
+   "name": "서원대학교",
+   "campus": "충북 청주캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 35명 · 2027학년도 총 1,831명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 10 · 실기 25 | 전형기간 자율모집 130명 | 나군·다군 분할모집",
+   "noticeUrl": "http://iphak.seowon.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "chungwoon",
+   "name": "청운대학교",
+   "campus": "충남 홍성캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 55명 · 2027학년도 총 1,075명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 40 · 실기 15 | 전형기간 자율모집 139명 | 가군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000284",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "joongbu",
+   "name": "중부대학교",
+   "campus": "충남 금산 (충청국제캠퍼스) · 경기 고양 (고양창의캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 60명 = 가군 30 · 나군 7 · 다군 23 (수능우수자 40 · 사범계 2 · 실기우수자 18, 수시 이월 전) · 충청국제 14 · 고양창의 46 · 입학정원 1,644명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 진학어플라이 · 서류 1. 8.(금) 17:00 (면접·실기 전형), 1. 18.(월) 17:00 (그 외) · 면접 1. 15.(금) · 실기 연극영화 1. 13.~15. / 실용음악 1. 26.~28. · 합격 2. 5.(금) 이내 · 등록 2. 10.~2. 12. · 충원 2. 13.~2. 18.",
+   "summary": "수능 100%(수능우수자) · 사범계 수능 80 + 면접 20 · 실기우수자 수능 20 + 실기 80 | 국·영·수 중 상위 2개 각 35% + 탐구·한국사 상위 1과목 30% (백분위) | 수능최저 미적용 | 2027 실기 80+20 확대 · 물리치료 가군→다군 · 사진영상 다군→가군 · 토목공학 모집중지",
+   "noticeUrl": "https://joongbu.ac.kr/board.es?mid=a60501000000&bid=0232&act=view&list_no=346204&nPage=1",
+   "pdfUrl": "https://joongbu.ac.kr/boardDownload.es?bid=0232&list_no=346204&seq=1",
+   "shortsUrl": "https://youtube.com/shorts/qSDBMSjoLnw",
+   "region": "지방",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "nazarene",
+   "name": "나사렛대학교",
+   "campus": "충남 천안캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 87명 · 2027학년도 총 1,308명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 57 · 실기 30 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000081",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hanseo",
+   "name": "한서대학교",
+   "campus": "충남 서산·태안캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 90명 · 2027학년도 총 1,618명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 65 · 실기 25 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://helper.hanseo.ac.kr/html/kr/sub2/sub2_0201.html",
+   "pdfUrl": "https://helper.hanseo.ac.kr/Upl/kr/hdbook/jungsi_admission.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "dhu",
+   "name": "대구한의대학교",
+   "campus": "경북 경산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 110명 · 2027학년도 총 1,498명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 86 · 교과 20 · 실기 4 | 전형기간 자율모집 449명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "http://ipsi.dhu.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kyungwoon",
+   "name": "경운대학교",
+   "campus": "경북 구미캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 21명 · 2027학년도 총 1,379명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 21 | 전형기간 자율모집 130명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "http://ipsi.ikw.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kiu",
+   "name": "경일대학교",
+   "campus": "경북 경산캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 69명 · 2027학년도 총 1,864명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 22 · 종합 40 · 실기 7 | 전형기간 자율모집 410명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000064",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "dongyang",
+   "name": "동양대학교",
+   "campus": "경북 영주캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 67명 · 2027학년도 총 1,062명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 32 · 실기 35 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://ipsi.dyu.ac.kr/susi/susi_01/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "gimcheon",
+   "name": "김천대학교",
+   "campus": "경북 김천캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 19명 · 2027학년도 총 683명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 19 | 전형기간 자율모집 75명 | 가군",
+   "noticeUrl": "http://ibhak.gimcheon.ac.kr/site/ibhak/html/sub2/0202.html",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "singyeongju",
+   "name": "신경주대학교",
+   "campus": "경북 경주캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 148명 · 2027학년도 총 970명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 148 | 전형기간 자율모집 212명 | 가군",
+   "noticeUrl": "https://sgu.ac.kr/admissions/notices/freshmen/2027%ED%95%99%EB%85%84%EB%8F%84-%EC%8B%A0%EC%9E%85%EC%83%9D-%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91-%EC%95%88%EB%82%B4-5fd7e33e",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "uideok",
+   "name": "위덕대학교",
+   "campus": "경북 경주캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 20명 · 2027학년도 총 592명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 14 · 교과 6 | 전형기간 자율모집 6명 | 나군·다군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000160",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "daeguarts",
+   "name": "대구예술대학교",
+   "campus": "대구 달성캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 40명 · 2027학년도 총 305명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "실기 40 | 전형기간 자율모집 30명 | 가군·나군 분할모집",
+   "noticeUrl": "http://ipsi.dgau.ac.kr/notice_reg",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "gaya",
+   "name": "가야대학교",
+   "campus": "경남 김해캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 27명 · 2027학년도 총 428명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 27 | 다군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0002748",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "changshin",
+   "name": "창신대학교",
+   "campus": "경남 창원캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 13명 · 2027학년도 총 557명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 13 | 전형기간 자율모집 55명 | 가군",
+   "noticeUrl": "http://admission.cs.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "tongmyong",
+   "name": "동명대학교",
+   "campus": "부산 남구캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 18명 · 2027학년도 총 1,535명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 15 · 실기 3 | 전형기간 자율모집 117명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://www.tu.ac.kr/iphak/sub02_01.do?mode=view&articleNo=425524&article.offset=0&articleLimit=10",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "dongseo",
+   "name": "동서대학교",
+   "campus": "부산 사상캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 68명 · 2027학년도 총 2,288명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
+   "summary": "수능 36 · 실기 32 | 전형기간 자율모집 190명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=js_curyear",
+   "pdfUrl": "https://ipsi.dongseo.ac.kr/_Data/PDFData/08858517601a4dd3b60f13342d1d7e8e.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kosin",
+   "name": "고신대학교",
+   "campus": "부산 영도캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 45명 · 2027학년도 총 806명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 39 · 실기 6 | 전형기간 자율모집 45명 | 나군·다군 분할모집",
+   "noticeUrl": "https://www.kosin.ac.kr/dream/index.php?pCode=MN7000031",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "pusan_catholic",
+   "name": "부산가톨릭대학교",
+   "campus": "부산 금정캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 23명 · 2027학년도 총 746명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 23 | 가군·나군·다군 분할모집",
+   "noticeUrl": "http://ipsi.cup.ac.kr/main/main.asp",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "dongshin",
+   "name": "동신대학교",
+   "campus": "전남 나주캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 80명 · 2027학년도 총 1,522명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 80 | 전형기간 자율모집 60명 | 가군·다군 분할모집",
+   "noticeUrl": "https://ipsi.dsu.ac.kr/ipsi/?pCode=otguide",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "chodang",
+   "name": "초당대학교",
+   "campus": "전남 무안캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 5명 · 2027학년도 총 756명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 5 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://ipsi.cdu.ac.kr/index.do",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "sehan",
+   "name": "세한대학교",
+   "campus": "전남 영암·당진캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 22명 · 2027학년도 총 941명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 7 · 실기 15 | 전형기간 자율모집 193명 | 가군·나군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000092",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "youngsan",
+   "name": "영산대학교",
+   "campus": "경남 양산·부산캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 39명 · 2027학년도 총 1,529명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 35 · 실기 4 | 전형기간 자율모집 140명 | 가군·다군 분할모집",
+   "noticeUrl": "https://ipsi.ysu.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "honam",
+   "name": "호남대학교",
+   "campus": "광주 광산캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 6명 · 2027학년도 총 1,584명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 6 | 나군",
+   "noticeUrl": "http://enter.honam.ac.kr/enterPlan",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "gwangjuwomen",
+   "name": "광주여자대학교",
+   "campus": "광주 광산캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 104명 · 2027학년도 총 949명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 104 | 전형기간 자율모집 100명 | 가군·나군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000076",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "nambu",
+   "name": "남부대학교",
+   "campus": "광주 광산캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 10명 · 2027학년도 총 660명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 10 | 전형기간 자율모집 10명 | 가군·나군 분할모집",
+   "noticeUrl": "https://www.nambu.ac.kr/content/view.do?menuCd=ipsi002003",
+   "pdfUrl": "https://www.nambu.ac.kr/upload/nambu/ipsi/jungsi_mojib_1.pdf",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "songwon",
+   "name": "송원대학교",
+   "campus": "광주 남구캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 7명 · 2027학년도 총 675명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 7 | 전형기간 자율모집 90명 | 가군·나군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000243",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "woosuk",
+   "name": "우석대학교",
+   "campus": "전북 완주·진천캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 43명 · 2027학년도 총 1,688명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 43 | 전형기간 자율모집 180명 | 나군·다군 분할모집",
+   "noticeUrl": "https://enter.woosuk.ac.kr/main/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "jejuintl",
+   "name": "제주국제대학교",
+   "campus": "제주 제주시캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 64명 · 2027학년도 총 425명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 64 | 가군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000248",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kkotdongne",
+   "name": "가톨릭꽃동네대학교",
+   "campus": "충북 청주캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 15명 · 2027학년도 총 118명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 15 | 전형기간 자율모집 2명 | 나군",
+   "noticeUrl": "http://www.kkot.ac.kr/ipsi/board/read?boardManagementNo=1143&boardNo=26359",
+   "pdfUrl": "http://www.kkot.ac.kr/download/BOARD_ATTACH?storageNo=23987",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "methodist",
+   "name": "감리교신학대학교",
+   "campus": "서울 서대문 (냉천동 · 단일 캠퍼스)",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 나군 정원 내 22명 = 신학부 단일 (수시 이월 전) · 정원 외 농어촌·기초생활수급권자 및 차상위는 수시 미충원 이월 인원만 · 재외국민·외국인 별도 모집요강",
+   "schedule": "원서 2027. 1. 4.(월) 10:00~1. 7.(목) 17:00 · 서류 1. 8.(금) 17:00 도착 · 면접 1. 19.(화) 14:00 신석구목사기념관 · 합격자 발표 1. 28.(목) 11:00 · 등록 2. 10.~2. 12. · 충원 합격자 발표 2. 17.(수) 18:00까지 · 충원 등록 마감 2. 18.(목) 22:00까지",
+   "summary": "수능 80%(800점) + 면접 20%(200점) = 1,000점 일괄합산 | 국어 40 · 영어 40 · 탐구(최고 1과목) 20 · 백분위, 수학 미반영 | 영어 1등급 95 → 9등급 15 · 한국사 응시 필수 | 수능최저 미적용 | 지원 자격: 고교 졸업(예정) + 기독교 세례 | 2027 정시 정원 내 71명→22명 · 정원 외는 수시 미충원 이월",
+   "noticeUrl": "https://www.mtu.ac.kr/mtu/contents/view.do?mId=180",
+   "pdfUrl": "https://www.mtu.ac.kr/mtu/file/2027_hakbuj_info.pdf",
+   "shortsUrl": "https://youtube.com/shorts/hRiPzSDAPuY",
+   "region": "서울",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "kangseo",
+   "name": "강서대학교",
+   "campus": "서울 강서구 까치산로 24길 47 (우 07661)",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 일반학생 28명 (수시 이월 전) = 나군 신학과 3 · 다군 경영 3·사회복지 3·상담심리 4·식품영양 4·간호 6 · 실기 실용음악 5 | 자유전공학부·정원 외(농어촌·기회균등·특수교육대상자)는 수시 결원 시에만 정시 이월 | 2027 입학정원 277명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 17:00 (진학어플라이) · 서류 1. 14.(목) 18:00까지 · 면접 [간호] 1. 25.(월) · 실기 [실용음악] 1. 26.(화) · 최초 합격 2. 5.(금) 14:00 · 등록 2. 10.(수)~2. 12.(금) 14:00 · 충원 1차 2. 12.(금) 20:00 · 2차 2. 15.(월) 20:00~ · 최종 2. 17.(수) 18:00 · 최종 등록 2. 18.(목) 14:00까지",
+   "summary": "신학·경영·사회복지·상담심리·식품영양·자유전공 = 수능 100%(1,000점) · 면접 미실시 | 간호 = 수능 80%(800)+면접 20%(200) · 면접 1. 25.(월) | 실용음악 = 실기 80+학생부 20 | 인문: 국어 40·수학 30·영어 가산점·탐구 30 / 자연: 국어 30·수학 40·영어 가산점·탐구 30 (백분위, 최고 1과목, 한국사 필수) | 영어 가산점 1등급 9→9등급 1 | 수능최저 미적용 | 2027: G2빅데이터경영학과→경영학과, 자유전공학부 45명 신설, 정시 정원 내 27→28명, 면접 간호학과만",
+   "noticeUrl": "https://entrance.gangseo.ac.kr/kcui/homeService?menuCode=MC0400",
+   "pdfUrl": "https://entrance.gangseo.ac.kr/template/2027jungsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/dwm_jqdHfnE",
+   "region": "서울",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "gjcatholic",
+   "name": "광주가톨릭대학교",
+   "campus": "전남 나주캠퍼스",
+   "group": [],
+   "quota": "정시 모집인원 0명 · 2027학년도 총 45명(수시 100% 선발)",
+   "schedule": "",
+   "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 이월·추가모집 인원은 대학 공지 확인",
+   "noticeUrl": "https://admission.gjc.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "gwangju",
+   "name": "광주대학교",
+   "campus": "광주 남구캠퍼스",
+   "group": [],
+   "quota": "정시 모집인원 0명 · 2027학년도 총 1,344명(수시 100% 선발)",
+   "schedule": "",
+   "summary": "2027학년도 정시 모집인원 0명(수시 100% 선발) — 대교협 전형시행계획 기준 | 정시 이월·추가모집은 대학 공지 확인",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000231",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "geumgang",
+   "name": "금강대학교",
+   "campus": "충남 논산캠퍼스",
+   "group": [],
+   "quota": "정시 모집인원 0명 · 2027학년도 총 112명(수시 100% 선발)",
+   "schedule": "",
+   "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 이월·추가모집 인원은 대학 공지 확인",
+   "noticeUrl": "http://www.ggu.ac.kr/ipsi",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "daeshin",
+   "name": "대신대학교",
+   "campus": "경북 경산캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 30명 · 2027학년도 총 150명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 26 · 실기 4 | 다군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000093",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "djcatholic",
+   "name": "대전가톨릭대학교",
+   "campus": "세종 전의캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 11명 · 2027학년도 총 41명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 11 | 전형기간 자율모집 1명 | 가군",
+   "noticeUrl": "http://www.dcatholic.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "djtheology",
+   "name": "대전신학대학교",
+   "campus": "대전 대덕캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 5명 · 2027학년도 총 37명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 5 | 전형기간 자율모집 9명 | 다군",
+   "noticeUrl": "http://www.daejeon.ac.kr/contents_new/contents_200.php",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "luther",
+   "name": "루터대학교",
+   "campus": "경기 용인캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 26명 · 2027학년도 총 95명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 26 | 전형기간 자율모집 16명 | 다군",
+   "noticeUrl": "http://ltu-admission.ac.kr/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "mpcatholic",
+   "name": "목포가톨릭대학교",
+   "campus": "전남 목포캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 4명 · 2027학년도 총 127명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 4 | 가군",
+   "noticeUrl": "http://www.mcu.ac.kr/ipsi/",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "bsjangsin",
+   "name": "부산장신대학교",
+   "campus": "경남 김해캠퍼스",
+   "group": [],
+   "quota": "정시 모집인원 0명 · 2027학년도 총 36명(수시 100% 선발)",
+   "schedule": "",
+   "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 이월·추가모집 인원은 대학 공지 확인",
+   "noticeUrl": "http://ipsi.bpu.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "seoulchristian",
+   "name": "서울기독대학교",
+   "campus": "서울 은평 (신사동 · 갈현로4길 26-2) · 단일 캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 14명 (수시 이월 전) = 나군 4 (기독교신학 2 · 사회복지 1 · 글로벌휴먼경영 1) + 다군 실기 10 (무용 4 · 음악 1 · 운동건강관리 5) · 상담심리(야)·뮤지컬은 이월 시 선발 · 정원 외 전형 모두 수시 이월 시 선발 · 2027 전체 모집인원 141명",
+   "schedule": "원서 2027. 1. 4.(월) ~ 1. 7.(목) · 서류 1. 4.~1. 15.(금) 소인 · 면접 1. 19.(화) 14:00 · 실기 1. 26.(화) · 최초합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금) · 1차 충원 2. 13.~2. 15. 15:00 · 2차 충원 2. 15.~2. 17. 10:00 · 3차 충원 2. 17.(수) 18:00까지 · 등록 2. 18.(목) 22:00",
+   "summary": "수능위주 일반 = 학생부 40% + 수능 60% (총점 500점, 면접 미실시) | 수능 영어 40 · 탐구 30 · 국어 30 (요강 p.9 표 기준, 계산식에는 국어 40 표기) · 탐구 최고 1과목 · 수학·한국사 미반영 · 수능최저 미적용 | 등급 환산 1등급 300 → 9등급 180 | 실기위주 = 실기 80 + 학생부 교과 20 | 교회추천·만학도 = 학생부 80 + 면접 20 | 2027 정원 내 32명→14명 · 일반전형 면접 폐지 · 정원 외 전형 모두 수시 이월",
+   "noticeUrl": "https://admission.scu.ac.kr/entrance/university/regular",
+   "pdfUrl": "https://admission.scu.ac.kr/api/file?path=entrance-guideline-files&filename=20261214_132926_498_9ae98a52.pdf",
+   "shortsUrl": "https://youtube.com/shorts/ollnyVc5rKs",
+   "region": "서울",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "seoultheology",
+   "name": "서울신학대학교",
+   "campus": "경기 부천캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 90명 · 2027학년도 총 540명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 61 · 실기 29 | 전형기간 자율모집 26명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://ipsi.stu.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "seouljangsin",
+   "name": "서울장신대학교",
+   "campus": "경기 광주캠퍼스",
+   "group": [],
+   "quota": "정시 모집인원 0명 · 2027학년도 총 97명(수시 100% 선발)",
+   "schedule": "",
+   "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 이월·추가모집 인원은 대학 공지 확인",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000127",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "hanyoung",
+   "name": "서울한영대학교",
+   "campus": "서울 구로 (개봉동 · 경인로 290-42 · 우 08274) · 단일 캠퍼스 · 1호선 개봉역(서울한영대학교) 2번출구 도보 10분",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 나군 정원 내 36명 (수시 이월 전) = 신학과 3 · 상담심리학과 9 · 아동보육학과 8 · 사회복지학과 9 · 재활복지학과 7 · 정원 외 농어촌·기초생활·한부모는 0명(수시 미충원 시 이월) · 2027 입학정원 180명 · 전체 207명(정원 외 포함)",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 (진학사) · 서류 1. 4.~1. 13.(수) 17:00 (소인 유효) · 합격자 발표 1. 28.(목) · 등록 2. 10.(수)~2. 12.(금) 16:00 (국민은행) · 충원 1차 2. 13.(토) 10:00 ~ 5차(최종) 2. 17.(수) 14:00~18:00 · 환불신청 2. 17.(수) 14:00까지",
+   "summary": "수능 60%(600점) + 학생부 40%(400점) = 1,000점 일괄합산 · 면접·실기·수능최저 미실시 | 수능 국어 30%(백분위) · 영어 30%(등급) · 탐구 20%(성적순 1과목, 백분위) · 한국사 20%(등급) · 수학·제2외국어 미반영 | 영어·한국사 1등급 100 → 9등급 0 | 학생부 교과 80 + 출결 20 (학년별 20·30·50) | 학교폭력 1호 5점 → 9호 50점 감점 | 2027: 모집인원·전형방법·반영비율 동일, 일정 이동(원서 1.4.~1.7.) · 충원 1차 2.13.~최종 2.17. · 등록계좌 국민은행",
+   "noticeUrl": "https://ipsi.shyu.ac.kr/fro_end/html/dep_05/5000.php?bbs_idx=3352&pagekind=c",
+   "pdfUrl": "https://ipsi.shyu.ac.kr/fro_end/html/dep_02/mozip/2027regular_admission_guideline(2026.9.1).pdf",
+   "shortsUrl": "https://youtube.com/shorts/2bmEjvF9z-U",
+   "region": "서울",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "skhu",
+   "name": "성공회대학교",
+   "campus": "서울 구로 (항동 · 단일 캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 75명 = 가군 19(자유전공학부) · 나군 25 · 다군 31 (수시 이월 전) · 특별전형은 수시 미충원 이월 후 확정 · 입학정원 500명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00~1. 7.(목) 18:00 · 서류 1. 5.~1. 13.(수) 17:00 · 합격 2. 4.(목) 16:00 · 등록 2. 10.~2. 12. 16:00 · 충원 2. 13.~2. 17. · 최종 충원 등록 2. 18.(목)",
+   "summary": "수능 100%(500점) | 특별전형(나·다군) 학생부교과 100% | 영어 33.3% + 국·수 중 1과목 33.4% + 탐구 1과목 33.3%(백분위) + 한국사 가산 | 미래융합·소프트웨어융합 수학 10% 가산 | 수능최저 미적용 | 6개 학부 + 자유전공(15개 전공) 광역 모집",
+   "noticeUrl": "https://enter.skhu.ac.kr/bbs/enter/89/60528/artclView.do",
+   "pdfUrl": "https://enter.skhu.ac.kr/bbs/enter/89/25177/download.do",
+   "shortsUrl": "https://youtube.com/shorts/iNusV7WI_Mw",
+   "region": "서울",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "swcatholic",
+   "name": "수원가톨릭대학교",
+   "campus": "경기 화성캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 15명 · 2027학년도 총 91명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 15 | 전형기간 자율모집 10명 | 가군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000139",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "asin",
+   "name": "아신대학교",
+   "campus": "경기 양평캠퍼스",
+   "group": [],
+   "quota": "정시 모집인원 0명 · 2027학년도 총 139명(수시 100% 선발)",
+   "schedule": "",
+   "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 대학이 2027 정시 모집요강을 별도 공지하고 있어 정시 이월·추가모집 여부는 대학 공지 확인 필요",
+   "noticeUrl": "http://admission.acts.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "yswbu",
+   "name": "영산선학대학교",
+   "campus": "전남 영광캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 25명 · 2027학년도 총 50명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 25 | 다군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000155",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "yesu",
+   "name": "예수대학교",
+   "campus": "전북 전주캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 17명 · 2027학년도 총 123명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 15 · 기타 2 | 다군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000228",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "icatholic",
+   "name": "인천가톨릭대학교",
+   "campus": "인천 강화캠퍼스",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 44명 · 2027학년도 총 184명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 24 · 실기 20 | 전형기간 자율모집 6명 | 나군·다군 분할모집",
+   "noticeUrl": "https://admission.iccu.ac.kr/default.php",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "puts",
+   "name": "장로회신학대학교",
+   "campus": "서울 광진 (광장동 · 광장로5길 25-1 · 우 04965) · 단일 캠퍼스 · 5호선 광나루역(장신대) 2번출구 도보 약 10분",
+   "group": [
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 15명 (수시 이월 전) = 나군 5 (자유전공 2 · 신학과 3 · 기독교교육과 0) + 다군 실기 10 (교회음악학과) · 정원 외 농어촌·특수교육·기회균형은 0명(수시 미충원 시 이월) · 2027 입학정원 150명 (수시 135 · 정시 15)",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 (유웨이어플라이) · 서류 1. 4. 10:00~1. 7. 18:00 · 나군 면접 1. 19.(화) · 다군 실기 1. 26.(화) · 합격자 발표 1. 29.(금) 10:00 · 등록 2. 10.(수)~2. 12.(금) 17:00 · 미등록 충원 2. 13.(토)~2. 17.(수) 18:00 · 충원 최종 등록 2. 18.(목) 22:00",
+   "summary": "나군 자유전공·신학과·기독교교육과 = 수능 300점(100%) + 면접 합·불 | 다군 교회음악학과 = 수능 200점(20%) + 실기 800점(80%), 면접 미실시 | 수능최저 미적용 · 군별 복수지원 가능 | 나군은 국·수·영·탐 중 우수 3개 영역(각 100점, 영어 등급 변환 1등급 100→9등급 20, 탐구 2과목 평균) / 다군은 국어 50·영어 50 | 세례 교인 + 담임목사 추천서(나군) · 세례교인 증명서(다군) | 2027: 자유전공 신설 · 교회음악학과 면접 미실시 · 정시 5명→15명",
+   "noticeUrl": "https://www.puts.ac.kr/ipsi/db/db_admission_v1/sub.asp?m1=2&m2=1&m3=1",
+   "pdfUrl": "https://www.puts.ac.kr/main/iphak_annae_db/yogang/2027_jeongsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/tmRFJQxRdC4",
+   "region": "서울",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "seungga",
+   "name": "중앙승가대학교",
+   "campus": "경기 김포캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 60명 · 2027학년도 총 120명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 60 | 전형기간 자율모집 14명 | 나군",
+   "noticeUrl": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "chongshin",
+   "name": "총신대학교",
+   "campus": "서울 동작 (사당동 · 사당로 143 · 우 06988) · 단일 캠퍼스(사당캠퍼스) · 7호선 남성역 3번출구 도보 12분",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 44명 (수시 이월 전) = 가군 수능위주 21 (신학과 10 · 아동학과 2 · 역사교육과 3 · 유아교육과 6) + 다군 실기위주 23 (교회음악과: 성악 남·여 4씩 · 피아노 6 · 오르간 3 · 작곡 2 · 지휘 3 · 관현악 1) · 2027 입학정원 307명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 (유웨이어플라이 · 인터넷 접수만) · 서류 1. 4.~1. 12.(화) 17:00 도착 · 가군 면접 1. 14.(목) · 다군 실기 1. 26.(화) · 최초합격 2. 5.(금) 15:00 · 등록 2. 10.(수)~2. 12.(금) 17:00 · 충원 발표 2. 17.(수) 18:00까지 · 충원 등록마감 2. 18.(목) 22:00",
+   "summary": "가군 수능 90%(900점) + 구술면접 10%(100점) · 다군 실기 80%(800점) + 수능 20%(200점) = 총점 1,000점 | 가군 국·수 우수 1영역 40 · 영어 30 · 탐구 30(2과목 평균) / 다군 국어 50 · 영어 50 | 영어 1등급 100 → 9등급 0 · 한국사 4등급 0.05 → 9등급 5 감점 | 수능최저 미적용 | 세례 교인 + 담임목사 추천서 필수 | 학교폭력 호수별 최고 90~최저 10점 감점 | 2027: 오르간 실기과제 ③ 오르간 2곡 신설 (2026 ①피아노 2곡·②피아노 1곡과 오르간 1곡)",
+   "noticeUrl": "https://admission.csu.ac.kr/?m1=page&menu_id=2849",
+   "pdfUrl": "https://www.csu.ac.kr//api/file/getPdf?path=board%2F202609%2F%2F63ce7d81-278f-40c8-a765-8433064449f2.pdf&destFilename=총신대학교%202027학년도%20정시모집요강(최종).pdf",
+   "shortsUrl": "https://youtube.com/shorts/BM5n8PsF2VY",
+   "region": "서울",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "chugye",
+   "name": "추계예술대학교",
+   "campus": "서울 서대문 (북아현동 · 단일 캠퍼스)",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 109명 = 가군 20 · 나군 64 · 다군 25 (수시 이월 전) · 정원 외 41명(국가보훈 2 · 농어촌 10 · 특성화고 3 · 장애인등 12 · 재직자 14) 포함 150명 · 성악과는 정원 내 0명(수시 이월 시 발생)",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 · 서류 1. 4.~1. 12.(화) 17:00 도착 · 실기 1. 11.(관현악)~1. 29.(미술) · 최초합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12. 16:00 · 충원 2. 15.~2. 17. 18:00",
+   "summary": "실기 중심 1,000점 | 성악·관현악·국악·피아노 수능 10 + 실기 90 · 문예창작 40 + 60 · 작곡·미술 30 + 70 | 콘텐츠창작학부는 실기 미실시 수능 100 | 수능은 국어·영어 백분위만 반영(작곡 70:30 · 문예 60:40, 나머지 50:50) · 한국사 응시필수 성적 미반영 | 수능최저 미적용 | 2027 재직자 전형 신설 14명 · 국가보훈은 관현악·작곡으로 이동 · 학교폭력 감점 신설",
+   "noticeUrl": "https://enter.chugye.ac.kr/BoardView.do?categorySeq=236&dataSeq=218&idx=1732891403&menuSeq=114",
+   "pdfUrl": "https://enter.chugye.ac.kr/file/fileDownLoad.do?seq=1803852153",
+   "shortsUrl": "https://youtube.com/shorts/N6BOX3ztyug",
+   "region": "서울",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "calvin",
+   "name": "칼빈대학교",
+   "campus": "경기 용인캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 12명 · 2027학년도 총 99명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 4 · 교과 8 | 전형기간 자율모집 6명 | 다군",
+   "noticeUrl": "http://www.calvin.ac.kr/iphak/index.do?brd_mgrno=0&menu_no=1075",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "kbible",
+   "name": "한국성서대학교",
+   "campus": "서울 노원 (상계동 · 동일로214길 32 · 우 01757) · 단일 캠퍼스 · 7호선 중계역 1번출구에서 1분 거리 · 4호선 노원역 2번출구에서 5분 거리",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 다군 정원 내 30명 (수시 이월 전) = 수능위주 28 (성서학과 8 · 사회복지학과 5 · AI융합학부 5 · 간호학과 10) + 학생부위주 2 (성서학과) · 영유아보육학과는 정시 0명 (수시 미충원 시 수능위주로 모집)",
+   "schedule": "원서 2027. 1. 4.(월) ~ 1. 7.(목) 18:00 (진학어플라이 인터넷 또는 본교 방문) · 서류 1. 4.~1. 14.(목) 17:00 (등기 소인 인정) · 면접 1. 25.(월) · 최초합격 2. 3.(수) 16:00 · 최초등록 2. 10.(수)~2. 12.(금) 16:00 · 추가합격 2. 12.(금) 21:00~2. 17.(수) 18:00 · 최종등록 2. 18.(목) 22:00",
+   "summary": "수능 70% + 면접 30% (학생부위주 성서학과만 학생부 70 + 면접 30) · 수능최저 미적용 | 성서학과·사회복지학과·영유아보육학과 국어 40 · 영어 30 · 탐구 30 (수학 미반영) / AI융합학부 수학 40 · 영어 30 · 탐구 30 (국어 미반영) / 간호학과 국어·수학·영어 30씩 · 탐구 10 | 영어 등급별 백분위 100~60 · 한국사 가산 3~1점 | 2027: 학교폭력 조치사항 감점 신설 (1호 -10 ~ 7호 -70, 8~9호 부적격) · 간호학과 10명·영유아보육학과 0명 | 성서학과만 담임교역자 추천서 (세례 요건 없음)",
+   "noticeUrl": "https://ipsi.bible.ac.kr/help/notice_view.aspx?seq=63",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=Y&fileId=00000000000000257441&fileSn=1&menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000191",
+   "shortsUrl": "https://youtube.com/shorts/eJYVaXGuMjQ",
+   "region": "서울",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "chimrye",
+   "name": "한국침례신학대학교",
+   "campus": "대전 유성캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 15명 · 2027학년도 총 232명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 4 · 실기 11 | 다군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000182",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hanshin",
+   "name": "한신대학교",
+   "campus": "경기 오산캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 120명 · 2027학년도 총 1,256명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 110 · 실기 10 | 가군·다군 분할모집",
+   "noticeUrl": "https://ent.hs.ac.kr/ipsi/main/main.asp",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "수도권"
+  },
+  {
+   "id": "hnth",
+   "name": "호남신학대학교",
+   "campus": "광주 남구캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 15명 · 2027학년도 총 104명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 5 · 실기 10 | 전형기간 자율모집 36명 | 가군",
+   "noticeUrl": "http://ipsi.htus.ac.kr",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "howon",
+   "name": "호원대학교",
+   "campus": "전북 군산캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 194명 · 2027학년도 총 1,047명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "수능 25 · 교과 17 · 실기 152 | 전형기간 자율모집 14명 | 가군·나군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000282",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "kwangshin",
+   "name": "광신대학교",
+   "campus": "광주 북구캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 26명 · 2027학년도 총 110명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 16 · 실기 8 · 기타 2 | 가군",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000073",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "ytus",
+   "name": "영남신학대학교",
+   "campus": "경북 경산캠퍼스",
+   "group": [
+    "가군"
+   ],
+   "quota": "정시 21명 · 2027학년도 총 123명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 21 | 전형기간 자율모집 9명 | 가군",
+   "noticeUrl": "https://entra.ytus.ac.kr/board/view/admissions_notice2/296",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "hanil",
+   "name": "한일장신대학교",
+   "campus": "전북 완주캠퍼스",
+   "group": [
+    "나군"
+   ],
+   "quota": "정시 7명 · 2027학년도 총 248명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "교과 6 · 실기 1 | 나군",
+   "noticeUrl": "https://www.hanil.ac.kr/portal/ipsi/main/main.do",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  },
+  {
+   "id": "yewon",
+   "name": "예원예술대학교",
+   "campus": "전북 임실·경기 양주캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 31명 · 2027학년도 총 316명 중",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
+   "summary": "실기 31 | 전형기간 자율모집 60명 | 가군·나군·다군 분할모집",
+   "noticeUrl": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000218",
+   "pdfUrl": "",
+   "shortsUrl": "",
+   "region": "지방"
+  }
+ ]
+}

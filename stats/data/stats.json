@@ -1,0 +1,3050 @@
+{
+  "updatedAt": "2026-12-25T09:00:00+09:00",
+  "updatedAtLabel": "2026-12-25 09:00 (KST)",
+  "source": {
+    "youtube": "YouTube 공개 채널·영상 페이지 직접 확인 (실측, 2026-12-25 08:33~08:38 KST)",
+    "website": "Google Analytics 4 탐색 보고서 직접 확인 (정시한입 G-MZ5B4J0HXY · 수시한입 G-S9MYLSQM1V, 11/21~12/24 조회 · 실측 11/21~12/24, 보고 시간대 GMT+9)"
+  },
+  "summary": {
+    "websiteVisitors": 438,
+    "pageviews": 974,
+    "websitePeriodLabel": "11/21~12/24",
+    "youtubeViews": 106709,
+    "subscribers": 26,
+    "videoCount": 150,
+    "likes": 152,
+    "status": {
+      "website": "live",
+      "youtube": "live"
+    },
+    "websiteNote": "GA4 실측 11/21~12/24(대한민국 시간) · 두 사이트 단순 합계라 같은 사람이 양쪽을 방문하면 두 번 집계됩니다. 12/25(당일)은 아직 집계 중이라 다음 갱신에 반영됩니다. 정시한입은 12/24에 21명·35회(전날 32명·51회)였고, 이 기간 AI 어시스턴트(ChatGPT·Gemini) 경유 유입이 227명·436조회(52%)로 가장 많습니다. 수시한입은 12/24에 2명·3회(전날 11명·11회)였습니다.",
+    "youtubeNote": "공개 영상 조회수 합계 기준입니다. YouTube Studio의 채널 총 조회수와는 다를 수 있습니다.",
+    "subscribersNote": "YouTube 공개 채널에 표시되는 구독자 수입니다(정시한입 15명 · 수시한입 11명)."
+  },
+  "jeongsihanip": {
+    "name": "정시한입",
+    "handle": "@jeongsihanip",
+    "theme": "mint-blue",
+    "site": {
+      "title": "2027 정시모집요강 모음",
+      "url": "https://ipsihanip.github.io/jeongsi/",
+      "universityCount": 196,
+      "status": "live",
+      "statusLabel": "GA4 실측",
+      "source": "GA4 G-MZ5B4J0HXY · 11/21~12/24",
+      "visitors": 387,
+      "pageviews": 836,
+      "periodLabel": "2026-11-21 ~ 2026-12-24 (KST)",
+      "latestDate": "12-24",
+      "pendingDate": "12-25",
+      "pendingNote": "12/25(당일)은 아직 집계가 진행 중이라 마지막 집계일(12/24)까지만 반영했습니다. 오늘 방문분은 다음 갱신에 반영됩니다.",
+      "daily": [
+        {
+          "date": "11-21",
+          "visitors": 9,
+          "pageviews": 22
+        },
+        {
+          "date": "11-22",
+          "visitors": 11,
+          "pageviews": 24
+        },
+        {
+          "date": "11-23",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "11-24",
+          "visitors": 1,
+          "pageviews": 2
+        },
+        {
+          "date": "11-25",
+          "visitors": 3,
+          "pageviews": 5
+        },
+        {
+          "date": "11-26",
+          "visitors": 5,
+          "pageviews": 11
+        },
+        {
+          "date": "11-27",
+          "visitors": 2,
+          "pageviews": 5
+        },
+        {
+          "date": "11-28",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "11-29",
+          "visitors": 3,
+          "pageviews": 5
+        },
+        {
+          "date": "11-30",
+          "visitors": 2,
+          "pageviews": 3
+        },
+        {
+          "date": "12-01",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "12-02",
+          "visitors": 2,
+          "pageviews": 3
+        },
+        {
+          "date": "12-03",
+          "visitors": 1,
+          "pageviews": 2
+        },
+        {
+          "date": "12-04",
+          "visitors": 1,
+          "pageviews": 4
+        },
+        {
+          "date": "12-05",
+          "visitors": 2,
+          "pageviews": 5
+        },
+        {
+          "date": "12-06",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "12-07",
+          "visitors": 49,
+          "pageviews": 52
+        },
+        {
+          "date": "12-08",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "12-09",
+          "visitors": 2,
+          "pageviews": 6
+        },
+        {
+          "date": "12-10",
+          "visitors": 5,
+          "pageviews": 12
+        },
+        {
+          "date": "12-11",
+          "visitors": 49,
+          "pageviews": 96
+        },
+        {
+          "date": "12-12",
+          "visitors": 29,
+          "pageviews": 92
+        },
+        {
+          "date": "12-13",
+          "visitors": 24,
+          "pageviews": 44
+        },
+        {
+          "date": "12-14",
+          "visitors": 28,
+          "pageviews": 69
+        },
+        {
+          "date": "12-15",
+          "visitors": 14,
+          "pageviews": 23
+        },
+        {
+          "date": "12-16",
+          "visitors": 20,
+          "pageviews": 37
+        },
+        {
+          "date": "12-17",
+          "visitors": 17,
+          "pageviews": 22
+        },
+        {
+          "date": "12-18",
+          "visitors": 31,
+          "pageviews": 62
+        },
+        {
+          "date": "12-19",
+          "visitors": 13,
+          "pageviews": 32
+        },
+        {
+          "date": "12-20",
+          "visitors": 22,
+          "pageviews": 28
+        },
+        {
+          "date": "12-21",
+          "visitors": 14,
+          "pageviews": 30
+        },
+        {
+          "date": "12-22",
+          "visitors": 14,
+          "pageviews": 36
+        },
+        {
+          "date": "12-23",
+          "visitors": 32,
+          "pageviews": 51
+        },
+        {
+          "date": "12-24",
+          "visitors": 21,
+          "pageviews": 35
+        }
+      ],
+      "trafficSources": [
+        {
+          "name": "AI 어시스턴트(AI Assistant)",
+          "users": 227,
+          "pageviews": 436,
+          "value": 52
+        },
+        {
+          "name": "직접 방문(Direct)",
+          "users": 145,
+          "pageviews": 326,
+          "value": 39
+        },
+        {
+          "name": "검색(Organic Search)",
+          "users": 8,
+          "pageviews": 34,
+          "value": 4
+        },
+        {
+          "name": "추천(Referral)",
+          "users": 6,
+          "pageviews": 10,
+          "value": 1
+        },
+        {
+          "name": "미분류(Unassigned)",
+          "users": 2,
+          "pageviews": 10,
+          "value": 1
+        },
+        {
+          "name": "SNS(Organic Social)",
+          "users": 1,
+          "pageviews": 1,
+          "value": 0
+        },
+        {
+          "name": "YouTube 영상(Organic Video)",
+          "users": 1,
+          "pageviews": 19,
+          "value": 2
+        }
+      ],
+      "topPages": [
+        {
+          "path": "/",
+          "users": 223,
+          "views": 434
+        },
+        {
+          "path": "/u/suwon.html",
+          "users": 22,
+          "views": 27
+        },
+        {
+          "path": "/u/inha.html",
+          "users": 11,
+          "views": 12
+        },
+        {
+          "path": "/u/knu.html",
+          "users": 9,
+          "views": 9
+        },
+        {
+          "path": "/u/pusan.html",
+          "users": 9,
+          "views": 9
+        },
+        {
+          "path": "/u/gnu.html",
+          "users": 8,
+          "views": 8
+        },
+        {
+          "path": "/u/pknu.html",
+          "users": 8,
+          "views": 8
+        },
+        {
+          "path": "/u/seoultech.html",
+          "users": 8,
+          "views": 8
+        },
+        {
+          "path": "/u/ssu.html",
+          "users": 8,
+          "views": 8
+        },
+        {
+          "path": "/u/ulsan.html",
+          "users": 7,
+          "views": 7
+        },
+        {
+          "path": "/u/changwon.html",
+          "users": 6,
+          "views": 6
+        },
+        {
+          "path": "/u/hknu.html",
+          "users": 6,
+          "views": 6
+        },
+        {
+          "path": "/u/kangwon.html",
+          "users": 6,
+          "views": 8
+        },
+        {
+          "path": "/u/kmu.html",
+          "users": 6,
+          "views": 21
+        },
+        {
+          "path": "/u/knut.html",
+          "users": 6,
+          "views": 14
+        },
+        {
+          "path": "/u/kyonggi.html",
+          "users": 6,
+          "views": 6
+        },
+        {
+          "path": "/u/tue.html",
+          "users": 6,
+          "views": 8
+        },
+        {
+          "path": "/u/cbnu.html",
+          "users": 5,
+          "views": 6
+        },
+        {
+          "path": "/u/catholic.html",
+          "users": 4,
+          "views": 6
+        },
+        {
+          "path": "/u/gangnam.html",
+          "users": 4,
+          "views": 6
+        },
+        {
+          "path": "/u/ginue.html",
+          "users": 4,
+          "views": 6
+        },
+        {
+          "path": "/u/hanshin.html",
+          "users": 4,
+          "views": 4
+        },
+        {
+          "path": "/u/hansung.html",
+          "users": 4,
+          "views": 4
+        },
+        {
+          "path": "/u/jnu.html",
+          "users": 4,
+          "views": 5
+        },
+        {
+          "path": "/u/kau.html",
+          "users": 4,
+          "views": 4
+        },
+        {
+          "path": "/u/kunsan.html",
+          "users": 4,
+          "views": 7
+        },
+        {
+          "path": "/u/mju.html",
+          "users": 4,
+          "views": 4
+        },
+        {
+          "path": "/u/shinhan.html",
+          "users": 4,
+          "views": 5
+        },
+        {
+          "path": "/u/sunchon.html",
+          "users": 4,
+          "views": 4
+        },
+        {
+          "path": "/u/ajou.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/anyang.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/cju.html",
+          "users": 3,
+          "views": 6
+        },
+        {
+          "path": "/u/dankook.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/dongguk.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/duksung.html",
+          "users": 3,
+          "views": 4
+        },
+        {
+          "path": "/u/gachon.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/hoseo.html",
+          "users": 3,
+          "views": 7
+        },
+        {
+          "path": "/u/hyupsung.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/jbnu.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/jungwon.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/konkuk.html",
+          "users": 3,
+          "views": 5
+        },
+        {
+          "path": "/u/skuniv.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/swu.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/syu.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/yongin.html",
+          "users": 3,
+          "views": 5
+        },
+        {
+          "path": "/u/chugye.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/daejin.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/dongduk.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/dongseo.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/ewha.html",
+          "users": 2,
+          "views": 3
+        },
+        {
+          "path": "/u/gjue.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/gyeongguk.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/hanbat.html",
+          "users": 2,
+          "views": 6
+        },
+        {
+          "path": "/u/hanyang-erica.html",
+          "users": 2,
+          "views": 3
+        },
+        {
+          "path": "/u/hwasung.html",
+          "users": 2,
+          "views": 3
+        },
+        {
+          "path": "/u/inu.html",
+          "users": 2,
+          "views": 3
+        },
+        {
+          "path": "/u/joongbu.html",
+          "users": 2,
+          "views": 5
+        },
+        {
+          "path": "/u/kangseo.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/khu.html",
+          "users": 2,
+          "views": 3
+        },
+        {
+          "path": "/u/knsu.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/kookmin.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/korea.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/ks.html",
+          "users": 2,
+          "views": 4
+        },
+        {
+          "path": "/u/kumoh.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/kyungwoon.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/nazarene.html",
+          "users": 2,
+          "views": 3
+        },
+        {
+          "path": "/u/pyeongtaek.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/sejong.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/skhu.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/sungkyul.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/sungshin.html",
+          "users": 2,
+          "views": 3
+        },
+        {
+          "path": "/jeongsihanip/",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cha.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/chongshin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/chosun.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cjue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cku.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cnu.html",
+          "users": 1,
+          "views": 2
+        },
+        {
+          "path": "/u/cnue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/daegu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dcatholic.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dhu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/eulji.html",
+          "users": 1,
+          "views": 3
+        },
+        {
+          "path": "/u/gist.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/gwnu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hanse.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hanseo.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hanyoung.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hongik.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/inje.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/jeju.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/jeonju.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/jnue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kiu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kw.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kyungnam.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/methodist.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/mokpo.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/puts.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/seoulchristian.html",
+          "users": 1,
+          "views": 2
+        },
+        {
+          "path": "/u/smu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/snu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/snue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sookmyung.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/uideok.html",
+          "users": 1,
+          "views": 4
+        },
+        {
+          "path": "/u/unist.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/uos.html",
+          "users": 1,
+          "views": 2
+        },
+        {
+          "path": "/u/wku.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/wsu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/yu.html",
+          "users": 1,
+          "views": 1
+        }
+      ],
+      "topUniversities": [],
+      "topUniversitiesNote": "select_content 이벤트가 아직 사이트에 심어지지 않아 집계 전입니다."
+    },
+    "youtube": {
+      "channelId": "UCUfpBD3chWMgcEVjq2rKpww",
+      "url": "https://www.youtube.com/@jeongsihanip",
+      "subscribers": 15,
+      "subscribersStatus": "public",
+      "totalViews": 58133,
+      "likes": 101,
+      "videoCount": 75,
+      "schedule": "매일 19:00 (하루 1편)",
+      "nextUp": "매일 19:00 · 하루 1편 업로드 중 (12-20 19:20 재개) · 다음 업로드 12-25 19:00 예정 (12-24 총신대 게시 완료)",
+      "checkedAt": "2026-12-25T08:40:00+09:00",
+      "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
+      "videos": [
+        {
+          "id": "BM5n8PsF2VY",
+          "title": "총신대 2027 정시 총정리 | 44명 · 가군 수능 90·면접 10 · 오르간 과제 변경",
+          "shortTitle": "총신대",
+          "publishedAt": "2026-12-24T19:15:42+09:00",
+          "publishedLabel": "12월 24일 19:15",
+          "url": "https://www.youtube.com/shorts/BM5n8PsF2VY",
+          "durationSec": 48,
+          "views": 14,
+          "likes": 0
+        },
+        {
+          "id": "tmRFJQxRdC4",
+          "title": "장로회신학대 2027 정시 총정리 | 15명 · 자유전공 신설 · 나군 수능 100% · 다군 실기 80%",
+          "shortTitle": "장로회신학대",
+          "publishedAt": "2026-12-23T18:48:00+09:00",
+          "publishedLabel": "12월 23일 18:48",
+          "url": "https://www.youtube.com/shorts/tmRFJQxRdC4",
+          "durationSec": 42,
+          "views": 42,
+          "likes": 0
+        },
+        {
+          "id": "2bmEjvF9z-U",
+          "title": "서울한영대 2027 정시 총정리 | 36명 · 수능 60·학생부 40 · 수학 미반영·일정 이동",
+          "shortTitle": "서울한영대",
+          "publishedAt": "2026-12-22T18:40:11+09:00",
+          "publishedLabel": "12월 22일 18:40",
+          "url": "https://www.youtube.com/shorts/2bmEjvF9z-U",
+          "durationSec": 45,
+          "views": 81,
+          "likes": 0
+        },
+        {
+          "id": "ollnyVc5rKs",
+          "title": "서울기독대 2027 정시 총정리 | 14명 · 수능 60+학생부 40 · 일반전형 면접 폐지",
+          "shortTitle": "서울기독대",
+          "publishedAt": "2026-12-21T18:47:45+09:00",
+          "publishedLabel": "12월 21일 18:47",
+          "url": "https://www.youtube.com/shorts/ollnyVc5rKs",
+          "durationSec": 42,
+          "views": 250,
+          "likes": 0
+        },
+        {
+          "id": "dwm_jqdHfnE",
+          "title": "강서대 2027 정시 총정리 | 28명 · 간호 외 면접 미실시 · 자유전공학부 신설",
+          "shortTitle": "강서대",
+          "publishedAt": "2026-12-16T18:55:25+09:00",
+          "publishedLabel": "12월 16일 18:55",
+          "url": "https://www.youtube.com/shorts/dwm_jqdHfnE",
+          "durationSec": 48,
+          "views": 91,
+          "likes": 0
+        },
+        {
+          "id": "hRiPzSDAPuY",
+          "title": "감리교신학대 2027 정시 총정리 | 22명 · 수능 80+면접 20 · 국어·영어 40%씩",
+          "shortTitle": "감리교신학대",
+          "publishedAt": "2026-12-16T14:43:16+09:00",
+          "publishedLabel": "12월 16일 14:43",
+          "url": "https://www.youtube.com/shorts/hRiPzSDAPuY",
+          "durationSec": 48,
+          "views": 109,
+          "likes": 0
+        },
+        {
+          "id": "qVJHaV2Jc3w",
+          "title": "서울교대 2027 정시 총정리 | 108명·수능 800+면접 200",
+          "shortTitle": "서울교대",
+          "publishedAt": "2026-12-15T21:41:36+09:00",
+          "publishedLabel": "12월 15일 21:41",
+          "url": "https://www.youtube.com/shorts/qVJHaV2Jc3w",
+          "durationSec": 46,
+          "views": 161,
+          "likes": 0
+        },
+        {
+          "id": "N6BOX3ztyug",
+          "title": "추계예술대 2027 정시 총정리 | 109명 · 실기 90% · 콘텐츠창작 수능 100%",
+          "shortTitle": "추계예술대",
+          "publishedAt": "2026-12-15T18:38:29+09:00",
+          "publishedLabel": "12월 15일 18:38",
+          "url": "https://www.youtube.com/shorts/N6BOX3ztyug",
+          "durationSec": 45,
+          "views": 134,
+          "likes": 0
+        },
+        {
+          "id": "iNusV7WI_Mw",
+          "title": "성공회대 2027 정시 총정리 | 75명 · 수능 100% · 자유전공 19명",
+          "shortTitle": "성공회대",
+          "publishedAt": "2026-12-15T14:45:57+09:00",
+          "publishedLabel": "12월 15일 14:45",
+          "url": "https://www.youtube.com/shorts/iNusV7WI_Mw",
+          "durationSec": 46,
+          "views": 128,
+          "likes": 0
+        },
+        {
+          "id": "pmvzhX3Eb8w",
+          "title": "대진대 2027 정시 총정리 | 612명 · 수능 100% · 학과 개편",
+          "shortTitle": "대진대",
+          "publishedAt": "2026-12-14T21:42:34+09:00",
+          "publishedLabel": "12월 14일 21:42",
+          "url": "https://www.youtube.com/shorts/pmvzhX3Eb8w",
+          "durationSec": 48,
+          "views": 336,
+          "likes": 0
+        },
+        {
+          "id": "5Ii1Q7iosP8",
+          "title": "한국체대 2027 정시 총정리 | 302명 · 수능+학생부+실기",
+          "shortTitle": "한국체대",
+          "publishedAt": "2026-12-14T18:52:23+09:00",
+          "publishedLabel": "12월 14일 18:52",
+          "url": "https://www.youtube.com/shorts/5Ii1Q7iosP8",
+          "durationSec": 47,
+          "views": 233,
+          "likes": 0
+        },
+        {
+          "id": "98jzO9hR7EE",
+          "title": "서울과기대 2027 정시 총정리 | 768명 · 수능 100% · 양자융합물리 신설",
+          "shortTitle": "서울과기대",
+          "publishedAt": "2026-12-14T14:42:25+09:00",
+          "publishedLabel": "12월 14일 14:42",
+          "url": "https://www.youtube.com/shorts/98jzO9hR7EE",
+          "durationSec": 47,
+          "views": 163,
+          "likes": 0
+        },
+        {
+          "id": "qSDBMSjoLnw",
+          "title": "중부대 2027 정시 총정리 | 60명 · 수능 100% · 실기 80%로 확대",
+          "shortTitle": "중부대",
+          "publishedAt": "2026-12-13T21:47:08+09:00",
+          "publishedLabel": "12월 13일 21:47",
+          "url": "https://www.youtube.com/shorts/qSDBMSjoLnw",
+          "durationSec": 47,
+          "views": 168,
+          "likes": 0
+        },
+        {
+          "id": "12-hsddeDlI",
+          "title": "한세대 2027 정시 총정리 | 169명 · 수능 100% · IT학부→첨단융합학부",
+          "shortTitle": "한세대",
+          "publishedAt": "2026-12-13T18:42:40+09:00",
+          "publishedLabel": "12월 13일 18:42",
+          "url": "https://www.youtube.com/shorts/12-hsddeDlI",
+          "durationSec": 48,
+          "views": 248,
+          "likes": 0
+        },
+        {
+          "id": "-PjGX9E0pM0",
+          "title": "신한대 2027 정시 총정리 | 243명 · 수능 100% · 영어 9등급도 68점",
+          "shortTitle": "신한대",
+          "publishedAt": "2026-12-13T14:36:25+09:00",
+          "publishedLabel": "12월 13일 14:36",
+          "url": "https://www.youtube.com/shorts/-PjGX9E0pM0",
+          "durationSec": 48,
+          "views": 836,
+          "likes": 2
+        },
+        {
+          "id": "IoJOmnTmpxg",
+          "title": "평택대 2027 정시 총정리 | 95명 · 수능 100% · 상위 3개 영역 35·35·30",
+          "shortTitle": "평택대",
+          "publishedAt": "2026-12-12T21:45:17+09:00",
+          "publishedLabel": "12월 12일 21:45",
+          "url": "https://www.youtube.com/shorts/IoJOmnTmpxg",
+          "durationSec": 48,
+          "views": 1103,
+          "likes": 3
+        },
+        {
+          "id": "dW-KrzIrBgM",
+          "title": "성결대 2027 정시 총정리 | 212명 · 수능 100% · 최고 2개 영역 70%",
+          "shortTitle": "성결대",
+          "publishedAt": "2026-12-12T18:41:32+09:00",
+          "publishedLabel": "12월 12일 18:41",
+          "url": "https://www.youtube.com/shorts/dW-KrzIrBgM",
+          "durationSec": 48,
+          "views": 357,
+          "likes": 0
+        },
+        {
+          "id": "08qb0LoNTFs",
+          "title": "강남대 2027 정시 총정리 | 532명 · 수능 100% · 체육 실기 80%",
+          "shortTitle": "강남대",
+          "publishedAt": "2026-12-12T14:38:08+09:00",
+          "publishedLabel": "12월 12일 14:38",
+          "url": "https://www.youtube.com/shorts/08qb0LoNTFs",
+          "durationSec": 47,
+          "views": 297,
+          "likes": 0
+        },
+        {
+          "id": "fyVV63E4cRo",
+          "title": "안양대 2027 정시 총정리 | 171명 · 수능 100% · AI학부 다군 신설",
+          "shortTitle": "안양대",
+          "publishedAt": "2026-12-11T21:46:13+09:00",
+          "publishedLabel": "12월 11일 21:46",
+          "url": "https://www.youtube.com/shorts/fyVV63E4cRo",
+          "durationSec": 47,
+          "views": 262,
+          "likes": 0
+        },
+        {
+          "id": "PB0xDWhCXCw",
+          "title": "협성대 2027 정시 총정리 | 309명 · 수능 100% · 자율전공 2유형 신설",
+          "shortTitle": "협성대",
+          "publishedAt": "2026-12-11T18:44:14+09:00",
+          "publishedLabel": "12월 11일 18:44",
+          "url": "https://www.youtube.com/shorts/PB0xDWhCXCw",
+          "durationSec": 46,
+          "views": 364,
+          "likes": 0
+        },
+        {
+          "id": "cfjrWlLPIGg",
+          "title": "가톨릭관동대 2027 정시 총정리 | 93명 · 수능 100% · 의예과 55명",
+          "shortTitle": "가톨릭관동대",
+          "publishedAt": "2026-12-11T14:37:03+09:00",
+          "publishedLabel": "12월 11일 14:37",
+          "url": "https://www.youtube.com/shorts/cfjrWlLPIGg",
+          "durationSec": 43,
+          "views": 234,
+          "likes": 1
+        },
+        {
+          "id": "s0-oE87M9io",
+          "title": "차의과학대 2027 정시 총정리 | 185명 · 수능 100% · 나군 약학·다군 간호",
+          "shortTitle": "차의과학대",
+          "publishedAt": "2026-12-10T21:49:08+09:00",
+          "publishedLabel": "12월 10일 21:49",
+          "url": "https://www.youtube.com/shorts/s0-oE87M9io",
+          "durationSec": 45,
+          "views": 210,
+          "likes": 0
+        },
+        {
+          "id": "rDwJJcBuU7Y",
+          "title": "을지대 2027 정시 총정리 | 327명 · 의정부·성남·대전 3캠퍼스 · 수능 90+학생부 10",
+          "shortTitle": "을지대",
+          "publishedAt": "2026-12-10T18:44:57+09:00",
+          "publishedLabel": "12월 10일 18:44",
+          "url": "https://www.youtube.com/shorts/rDwJJcBuU7Y",
+          "durationSec": 46,
+          "views": 367,
+          "likes": 0
+        },
+        {
+          "id": "QoxfTCW78sg",
+          "title": "용인대 2027 정시 총정리 | 255명 · 수능 100% · AI반도체학과 신설",
+          "shortTitle": "용인대",
+          "publishedAt": "2026-12-10T14:50:58+09:00",
+          "publishedLabel": "12월 10일 14:50",
+          "url": "https://www.youtube.com/shorts/QoxfTCW78sg",
+          "durationSec": 44,
+          "views": 309,
+          "likes": 0
+        },
+        {
+          "id": "IZDJ2vVvTZc",
+          "title": "경인교대 2027 정시 총정리 | 182명 · 수능 100% · 영어 3등급 필수",
+          "shortTitle": "경인교대",
+          "publishedAt": "2026-12-09T21:49:05+09:00",
+          "publishedLabel": "12월 9일 21:49",
+          "url": "https://www.youtube.com/shorts/IZDJ2vVvTZc",
+          "durationSec": 43,
+          "views": 1304,
+          "likes": 0
+        },
+        {
+          "id": "1rPR5odZmGQ",
+          "title": "한국공학대 2027 정시 총정리 | 504명 · 수능 100% · 가군은 자율전공",
+          "shortTitle": "한국공학대",
+          "publishedAt": "2026-12-09T18:39:11+09:00",
+          "publishedLabel": "12월 9일 18:39",
+          "url": "https://www.youtube.com/shorts/1rPR5odZmGQ",
+          "durationSec": 46,
+          "views": 1306,
+          "likes": 1
+        },
+        {
+          "id": "zqMyl9ZPxv0",
+          "title": "한경국립대 2027 정시 총정리 | 279명 · 다군 단독 · 국·수·영 중 2개만 반영",
+          "shortTitle": "한경국립대",
+          "publishedAt": "2026-12-09T14:46:45+09:00",
+          "publishedLabel": "12월 9일 14:46",
+          "url": "https://www.youtube.com/shorts/zqMyl9ZPxv0",
+          "durationSec": 47,
+          "views": 297,
+          "likes": 0
+        },
+        {
+          "id": "JEljWbJ5bnk",
+          "title": "수원대 2027 정시 총정리 | 764명·수능 100%·소방재난학과 자연계열",
+          "shortTitle": "수원대",
+          "publishedAt": "2026-12-08T22:14:12+09:00",
+          "publishedLabel": "12월 8일 22:14",
+          "url": "https://www.youtube.com/shorts/JEljWbJ5bnk",
+          "durationSec": 48,
+          "views": 385,
+          "likes": 0
+        },
+        {
+          "id": "44SBZKWlGG4",
+          "title": "한국항공대 2027 정시 총정리 | 266명·수능 100%·항공운항 나군 이동",
+          "shortTitle": "한국항공대",
+          "publishedAt": "2026-12-08T18:52:34+09:00",
+          "publishedLabel": "12월 8일 18:52",
+          "url": "https://www.youtube.com/shorts/44SBZKWlGG4",
+          "durationSec": 47,
+          "views": 143,
+          "likes": 0
+        },
+        {
+          "id": "qZaru7WPkM0",
+          "title": "경기대 2027 정시 총정리 | 952명·수능 100%·자유전공학부 전형 신설",
+          "shortTitle": "경기대",
+          "publishedAt": "2026-12-08T14:50:01+09:00",
+          "publishedLabel": "12월 8일 14:50",
+          "url": "https://www.youtube.com/shorts/qZaru7WPkM0",
+          "durationSec": 48,
+          "views": 376,
+          "likes": 0
+        },
+        {
+          "id": "OSoHt8TNbmQ",
+          "title": "인천대 2027 정시 총정리 | 754명·수능 100%·인공지능대학 신설",
+          "shortTitle": "인천대",
+          "publishedAt": "2026-12-07T21:50:43+09:00",
+          "publishedLabel": "12월 7일 21:50",
+          "url": "https://www.youtube.com/shorts/OSoHt8TNbmQ",
+          "durationSec": 47,
+          "views": 293,
+          "likes": 0
+        },
+        {
+          "id": "ka9HDEFdZIA",
+          "title": "한양대 ERICA 2027 정시 총정리 | 833명·수능 100%·영어 9등급 0점",
+          "shortTitle": "한양대 ERICA",
+          "publishedAt": "2026-12-07T18:51:02+09:00",
+          "publishedLabel": "12월 7일 18:51",
+          "url": "https://www.youtube.com/shorts/ka9HDEFdZIA",
+          "durationSec": 47,
+          "views": 441,
+          "likes": 0
+        },
+        {
+          "id": "MBzzOyE093k",
+          "title": "가천대 2027 정시 총정리 | 1,307명·수능 100%·영어 비중 축소",
+          "shortTitle": "가천대",
+          "publishedAt": "2026-12-07T15:07:17+09:00",
+          "publishedLabel": "12월 7일 15:07",
+          "url": "https://www.youtube.com/shorts/MBzzOyE093k",
+          "durationSec": 48,
+          "views": 818,
+          "likes": 0
+        },
+        {
+          "id": "D9OzkccUIDA",
+          "title": "제주대 2027 정시 총정리 | 641명·수능 100%·가군 미운영",
+          "shortTitle": "제주대",
+          "publishedAt": "2026-12-06T21:51:50+09:00",
+          "publishedLabel": "12월 6일 21:51",
+          "url": "https://www.youtube.com/shorts/D9OzkccUIDA",
+          "durationSec": 48,
+          "views": 188,
+          "likes": 1
+        },
+        {
+          "id": "sVsuXIDn6AQ",
+          "title": "경상국립대 2027 정시 총정리 | 915명·수능 100%·다군 185명 신설",
+          "shortTitle": "경상국립대",
+          "publishedAt": "2026-12-06T18:46:20+09:00",
+          "publishedLabel": "12월 6일 18:46",
+          "url": "https://www.youtube.com/shorts/sVsuXIDn6AQ",
+          "durationSec": 48,
+          "views": 417,
+          "likes": 2
+        },
+        {
+          "id": "PocEt7x1-4Q",
+          "title": "강원대 2027 정시 총정리 | 799명·수능 100%·지역의사선발 신설",
+          "shortTitle": "강원대",
+          "publishedAt": "2026-12-06T14:55:23+09:00",
+          "publishedLabel": "12월 6일 14:55",
+          "url": "https://www.youtube.com/shorts/PocEt7x1-4Q",
+          "durationSec": 46,
+          "views": 1096,
+          "likes": 1
+        },
+        {
+          "id": "-y9bhXfrklI",
+          "title": "전북대 2027 정시 총정리 | 958명·수능 100%·AI대학 신설",
+          "shortTitle": "전북대",
+          "publishedAt": "2026-12-05T21:46:01+09:00",
+          "publishedLabel": "12월 5일 21:46",
+          "url": "https://www.youtube.com/shorts/-y9bhXfrklI",
+          "durationSec": 48,
+          "views": 391,
+          "likes": 0
+        },
+        {
+          "id": "kk-hK6QxZWY",
+          "title": "충북대 2027 정시 총정리 | 561명·수능 100%·모집군 대이동",
+          "shortTitle": "충북대",
+          "publishedAt": "2026-12-05T18:50:55+09:00",
+          "publishedLabel": "12월 5일 18:50",
+          "url": "https://www.youtube.com/shorts/kk-hK6QxZWY",
+          "durationSec": 47,
+          "views": 1209,
+          "likes": 2
+        },
+        {
+          "id": "BB4Yw3k706Q",
+          "title": "전남대 2027 정시 총정리 | 916명·수능 100%·광역권 9명 신설",
+          "shortTitle": "전남대",
+          "publishedAt": "2026-12-05T15:12:14+09:00",
+          "publishedLabel": "12월 5일 15:12",
+          "url": "https://www.youtube.com/shorts/BB4Yw3k706Q",
+          "durationSec": 48,
+          "views": 989,
+          "likes": 1
+        },
+        {
+          "id": "FqEB7rjD-7E",
+          "title": "충남대 2027 정시 총정리 | 810명·수능 100%·농생명 학과별 모집",
+          "shortTitle": "충남대",
+          "publishedAt": "2026-12-04T21:55:10+09:00",
+          "publishedLabel": "12월 4일 21:55",
+          "url": "https://www.youtube.com/shorts/FqEB7rjD-7E",
+          "durationSec": 48,
+          "views": 429,
+          "likes": 0
+        },
+        {
+          "id": "BJhbTtIVva0",
+          "title": "경북대 2027 정시 총정리 | 1,040명·수능 100%·자율전공 반영 변경",
+          "shortTitle": "경북대",
+          "publishedAt": "2026-12-04T18:51:13+09:00",
+          "publishedLabel": "12월 4일 18:51",
+          "url": "https://www.youtube.com/shorts/BJhbTtIVva0",
+          "durationSec": 47,
+          "views": 622,
+          "likes": 2
+        },
+        {
+          "id": "ehJ4FEJlU68",
+          "title": "부산대 2027 정시 총정리 | 1,552명·수능 100%·과탐 가산 확대",
+          "shortTitle": "부산대",
+          "publishedAt": "2026-12-04T14:51:31+09:00",
+          "publishedLabel": "12월 4일 14:51",
+          "url": "https://www.youtube.com/shorts/ehJ4FEJlU68",
+          "durationSec": 48,
+          "views": 1357,
+          "likes": 1
+        },
+        {
+          "id": "PMM2sKtKBTE",
+          "title": "삼육대 2027 정시 총정리 | 272명·수능 100%·자유전공 118명",
+          "shortTitle": "삼육대",
+          "publishedAt": "2026-12-03T18:51:50+09:00",
+          "publishedLabel": "12월 3일 18:51",
+          "url": "https://www.youtube.com/shorts/PMM2sKtKBTE",
+          "durationSec": 47,
+          "views": 363,
+          "likes": 1
+        },
+        {
+          "id": "R4SvICrjYhI",
+          "title": "서경대 2027 정시 총정리 | 256명·수능우수 136·상위 2개 영역 40%씩",
+          "shortTitle": "서경대",
+          "publishedAt": "2026-12-03T14:59:38+09:00",
+          "publishedLabel": "12월 3일 14:59",
+          "url": "https://www.youtube.com/shorts/R4SvICrjYhI",
+          "durationSec": 47,
+          "views": 226,
+          "likes": 0
+        },
+        {
+          "id": "-W_BUyxTOxk",
+          "title": "한성대 2027 정시 총정리 | 507명·상상력인재 다군 이동·야간 반영 변경",
+          "shortTitle": "한성대",
+          "publishedAt": "2026-12-02T19:00:58+09:00",
+          "publishedLabel": "12월 2일 19:00",
+          "url": "https://www.youtube.com/shorts/-W_BUyxTOxk",
+          "durationSec": 48,
+          "views": 255,
+          "likes": 0
+        },
+        {
+          "id": "IPa6IDpeTGU",
+          "title": "동덕여대 2027 정시 총정리 | 476명·자율전공 93·약학 20",
+          "shortTitle": "동덕여대",
+          "publishedAt": "2026-12-02T14:54:38+09:00",
+          "publishedLabel": "12월 2일 14:54",
+          "url": "https://www.youtube.com/shorts/IPa6IDpeTGU",
+          "durationSec": 48,
+          "views": 198,
+          "likes": 0
+        },
+        {
+          "id": "0GNbwSX9Uls",
+          "title": "덕성여대 2027 정시 총정리 | 484명·다군 자유전공 100명 신설",
+          "shortTitle": "덕성여대",
+          "publishedAt": "2026-12-01T22:10:32+09:00",
+          "publishedLabel": "12월 1일 22:10",
+          "url": "https://www.youtube.com/shorts/0GNbwSX9Uls",
+          "durationSec": 48,
+          "views": 463,
+          "likes": 1
+        },
+        {
+          "id": "UuRY_Y7_DoQ",
+          "title": "서울여대 2027 정시 총정리 | 728명·자유전공 145·탐구 1과목",
+          "shortTitle": "서울여대",
+          "publishedAt": "2026-12-01T19:17:14+09:00",
+          "publishedLabel": "12월 1일 19:17",
+          "url": "https://www.youtube.com/shorts/UuRY_Y7_DoQ",
+          "durationSec": 48,
+          "views": 462,
+          "likes": 1
+        },
+        {
+          "id": "FsQU0G62UN8",
+          "title": "성신여대 2027 정시 총정리 | 721명·자유전공 184·실기위주 신설",
+          "shortTitle": "성신여대",
+          "publishedAt": "2026-12-01T14:56:45+09:00",
+          "publishedLabel": "12월 1일 14:56",
+          "url": "https://www.youtube.com/shorts/FsQU0G62UN8",
+          "durationSec": 47,
+          "views": 202,
+          "likes": 0
+        },
+        {
+          "id": "6Q1DQFEsGQQ",
+          "title": "가톨릭대 2027 정시 총정리 | 634명·나군 자유전공 166·무전공 484",
+          "shortTitle": "가톨릭대",
+          "publishedAt": "2026-11-30T19:17:13+09:00",
+          "publishedLabel": "11월 30일 19:17",
+          "url": "https://www.youtube.com/shorts/6Q1DQFEsGQQ",
+          "durationSec": 46,
+          "views": 339,
+          "likes": 0
+        },
+        {
+          "id": "SSoewLy6eHE",
+          "title": "상명대 2027 정시 총정리 | 979명·서울 나군 489·천안 490",
+          "shortTitle": "상명대",
+          "publishedAt": "2026-11-30T15:05:59+09:00",
+          "publishedLabel": "11월 30일 15:05",
+          "url": "https://www.youtube.com/shorts/SSoewLy6eHE",
+          "durationSec": 47,
+          "views": 333,
+          "likes": 0
+        },
+        {
+          "id": "0DmB4pfHrzw",
+          "title": "명지대 2027 정시 총정리 | 879명·가군 390 광역·백분위 반영",
+          "shortTitle": "명지대",
+          "publishedAt": "2026-11-29T21:56:23+09:00",
+          "publishedLabel": "11월 29일 21:56",
+          "url": "https://www.youtube.com/shorts/0DmB4pfHrzw",
+          "durationSec": 48,
+          "views": 777,
+          "likes": 0
+        },
+        {
+          "id": "MvbZWR1Q1-k",
+          "title": "광운대 2027 정시 총정리 | 779명·다군 425·자율전공 403",
+          "shortTitle": "광운대",
+          "publishedAt": "2026-11-29T19:00:41+09:00",
+          "publishedLabel": "11월 29일 19:00",
+          "url": "https://www.youtube.com/shorts/MvbZWR1Q1-k",
+          "durationSec": 48,
+          "views": 859,
+          "likes": 0
+        },
+        {
+          "id": "6A6sVFy35F4",
+          "title": "인하대 2027 정시 총정리 | 1,320명·광역화 543명·다군 304",
+          "shortTitle": "인하대",
+          "publishedAt": "2026-11-29T15:10:37+09:00",
+          "publishedLabel": "11월 29일 15:10",
+          "url": "https://www.youtube.com/shorts/6A6sVFy35F4",
+          "durationSec": 44,
+          "views": 750,
+          "likes": 1
+        },
+        {
+          "id": "zwCQ75CIdyI",
+          "title": "아주대 2027 정시 총정리 | 734명·다군 580·첨단학과 개편",
+          "shortTitle": "아주대",
+          "publishedAt": "2026-11-28T22:07:59+09:00",
+          "publishedLabel": "11월 28일 22:07",
+          "url": "https://www.youtube.com/shorts/zwCQ75CIdyI",
+          "durationSec": 48,
+          "views": 1602,
+          "likes": 3
+        },
+        {
+          "id": "ABt84F1C2K4",
+          "title": "단국대 2027 정시 총정리 | 1,777명·수능 100%·AI건축융합학과 신설",
+          "shortTitle": "단국대",
+          "publishedAt": "2026-11-28T19:01:58+09:00",
+          "publishedLabel": "11월 28일 19:01",
+          "url": "https://www.youtube.com/shorts/ABt84F1C2K4",
+          "durationSec": 48,
+          "views": 1241,
+          "likes": 0
+        },
+        {
+          "id": "y8yeil2o2qc",
+          "title": "세종대 2027 정시 총정리 | 1,119명·수능 100%·실기 전형 개편",
+          "shortTitle": "세종대",
+          "publishedAt": "2026-11-28T14:50:06+09:00",
+          "publishedLabel": "11월 28일 14:50",
+          "url": "https://www.youtube.com/shorts/y8yeil2o2qc",
+          "durationSec": 48,
+          "views": 1522,
+          "likes": 2
+        },
+        {
+          "id": "3lQnP53OZn4",
+          "title": "숭실대 2027 정시 총정리 | 1,420명·수능 100%·지능전자공학부 신설",
+          "shortTitle": "숭실대",
+          "publishedAt": "2026-11-27T22:03:53+09:00",
+          "publishedLabel": "11월 27일 22:03",
+          "url": "https://www.youtube.com/shorts/3lQnP53OZn4",
+          "durationSec": 45,
+          "views": 2105,
+          "likes": 3
+        },
+        {
+          "id": "8rmHcjH9p6A",
+          "title": "국민대 2027 정시 총정리 | 1,175명·수능 100%·인문 국어 40%",
+          "shortTitle": "국민대",
+          "publishedAt": "2026-11-27T19:08:53+09:00",
+          "publishedLabel": "11월 27일 19:08",
+          "url": "https://www.youtube.com/shorts/8rmHcjH9p6A",
+          "durationSec": 48,
+          "views": 856,
+          "likes": 0
+        },
+        {
+          "id": "M3M6wHsq9cs",
+          "title": "숙명여대 2027 정시 총정리 | 1,056명·수능 100%·자유전공 264명",
+          "shortTitle": "숙명여대",
+          "publishedAt": "2026-11-27T15:09:36+09:00",
+          "publishedLabel": "11월 27일 15:09",
+          "url": "https://www.youtube.com/shorts/M3M6wHsq9cs",
+          "durationSec": 48,
+          "views": 1311,
+          "likes": 5
+        },
+        {
+          "id": "gw0V0EQQMHg",
+          "title": "홍익대 2027 정시 총정리 | 924명·다군 수능 100%·나군 미술",
+          "shortTitle": "홍익대",
+          "publishedAt": "2026-11-26T22:00:47+09:00",
+          "publishedLabel": "11월 26일 22:00",
+          "url": "https://www.youtube.com/shorts/gw0V0EQQMHg",
+          "durationSec": 48,
+          "views": 967,
+          "likes": 4
+        },
+        {
+          "id": "p43zabgaBx8",
+          "title": "동국대 2027 정시 총정리 | 1,329명·다군 수능90+학생부10",
+          "shortTitle": "동국대",
+          "publishedAt": "2026-11-26T18:59:37+09:00",
+          "publishedLabel": "11월 26일 18:59",
+          "url": "https://www.youtube.com/shorts/p43zabgaBx8",
+          "durationSec": 48,
+          "views": 774,
+          "likes": 2
+        },
+        {
+          "id": "PSoS75hlTPQ",
+          "title": "이화여대 2027 정시 총정리 | 1,372명·수능 100%·약학부 가군 이동",
+          "shortTitle": "이화여대",
+          "publishedAt": "2026-11-26T15:15:38+09:00",
+          "publishedLabel": "11월 26일 15:15",
+          "url": "https://www.youtube.com/shorts/PSoS75hlTPQ",
+          "durationSec": 48,
+          "views": 1296,
+          "likes": 1
+        },
+        {
+          "id": "3pHg7OyFk3A",
+          "title": "서울시립대 2027 정시 총정리 | 785명·수능 100%·다군 폐지",
+          "shortTitle": "서울시립대",
+          "publishedAt": "2026-11-25T22:10:09+09:00",
+          "publishedLabel": "11월 25일 22:10",
+          "url": "https://www.youtube.com/shorts/3pHg7OyFk3A",
+          "durationSec": 45,
+          "views": 1794,
+          "likes": 6
+        },
+        {
+          "id": "G8OCmoTH2G4",
+          "title": "한국외대 2027 정시 총정리 | 1,277명·수능 100%·송도캠퍼스 개교",
+          "shortTitle": "한국외대",
+          "publishedAt": "2026-11-25T18:46:25+09:00",
+          "publishedLabel": "11월 25일 18:46",
+          "url": "https://www.youtube.com/shorts/G8OCmoTH2G4",
+          "durationSec": 47,
+          "views": 1528,
+          "likes": 7
+        },
+        {
+          "id": "T0PAJUde6Yw",
+          "title": "경희대 2027 정시 총정리 | 2,427명·수능 100%·국제학과 가군 이동",
+          "shortTitle": "경희대",
+          "publishedAt": "2026-11-25T14:55:18+09:00",
+          "publishedLabel": "11월 25일 14:55",
+          "url": "https://www.youtube.com/shorts/T0PAJUde6Yw",
+          "durationSec": 48,
+          "views": 2334,
+          "likes": 6
+        },
+        {
+          "id": "ZHU2ymHQEMs",
+          "title": "중앙대 2027 정시 총정리 | 1,718명·수능 90+출결 10·계약정원 신설",
+          "shortTitle": "중앙대",
+          "publishedAt": "2026-11-24T14:54:01+09:00",
+          "publishedLabel": "11월 24일 14:54",
+          "url": "https://www.youtube.com/shorts/ZHU2ymHQEMs",
+          "durationSec": 46,
+          "views": 1980,
+          "likes": 6
+        },
+        {
+          "id": "rJaG_ILOg7o",
+          "title": "한양대 2027 정시 총정리 | 1,289명·수능 90+학생부종합 10",
+          "shortTitle": "한양대(서울)",
+          "publishedAt": "2026-11-23T18:50:07+09:00",
+          "publishedLabel": "11월 23일 18:50",
+          "url": "https://www.youtube.com/shorts/rJaG_ILOg7o",
+          "durationSec": 44,
+          "views": 2323,
+          "likes": 8
+        },
+        {
+          "id": "DdLgMZTDmxk",
+          "title": "성균관대 2027 정시 총정리 | 1,463명·모집군별 반영비율 전격 변경",
+          "shortTitle": "성균관대",
+          "publishedAt": "2026-11-23T14:44:32+09:00",
+          "publishedLabel": "11월 23일 14:44",
+          "url": "https://www.youtube.com/shorts/DdLgMZTDmxk",
+          "durationSec": 48,
+          "views": 2372,
+          "likes": 7
+        },
+        {
+          "id": "VkD-XGPpDlM",
+          "title": "서강대 2027 정시 총정리 | 623명·수능 100%·다군은 자유전공",
+          "shortTitle": "서강대",
+          "publishedAt": "2026-11-22T21:55:55+09:00",
+          "publishedLabel": "11월 22일 21:55",
+          "url": "https://www.youtube.com/shorts/VkD-XGPpDlM",
+          "durationSec": 47,
+          "views": 1557,
+          "likes": 3
+        },
+        {
+          "id": "rSndw3LGEPo",
+          "title": "KAIST 2027 정시 총정리 | 군외모집 15명·수능 100%·확률과통계 불가",
+          "shortTitle": "KAIST",
+          "publishedAt": "2026-11-22T18:56:43+09:00",
+          "publishedLabel": "11월 22일 18:56",
+          "url": "https://www.youtube.com/shorts/rSndw3LGEPo",
+          "durationSec": 47,
+          "views": 1435,
+          "likes": 1
+        },
+        {
+          "id": "kaPeaNozlAQ",
+          "title": "고려대 2027 정시 총정리 | 가군 1,875명·수능 100%·신설 계약학과 3곳",
+          "shortTitle": "고려대",
+          "publishedAt": "2026-11-22T14:55:01+09:00",
+          "publishedLabel": "11월 22일 14:55",
+          "url": "https://www.youtube.com/shorts/kaPeaNozlAQ",
+          "durationSec": 43,
+          "views": 1670,
+          "likes": 2
+        },
+        {
+          "id": "CEXIYJlHe40",
+          "title": "연세대 2027 정시 총정리 | 1,483명·수능 950+학생부 50·가군/나군",
+          "shortTitle": "연세대",
+          "publishedAt": "2026-11-21T20:48:59+09:00",
+          "publishedLabel": "11월 21일 20:48",
+          "url": "https://www.youtube.com/shorts/CEXIYJlHe40",
+          "durationSec": 44,
+          "views": 1598,
+          "likes": 3
+        },
+        {
+          "id": "p5DjyAgTPG0",
+          "title": "서울대 2027 정시 총정리 | 나군 1,374명·수능 반영비율 한눈에",
+          "shortTitle": "서울대",
+          "publishedAt": "2026-11-21T18:02:53+09:00",
+          "publishedLabel": "11월 21일 18:02",
+          "url": "https://www.youtube.com/shorts/p5DjyAgTPG0",
+          "durationSec": 48,
+          "views": 2326,
+          "likes": 5
+        },
+        {
+          "id": "OEZeBpUk8yc",
+          "title": "수능 끝! 건국대 서울캠퍼스 2027 정시모집 1분 총정리 (모집인원·반영비율·군 이동) #Shorts",
+          "shortTitle": "건국대 서울캠퍼스",
+          "publishedAt": "2026-11-21T15:11:31+09:00",
+          "publishedLabel": "11월 21일 15:11",
+          "url": "https://www.youtube.com/shorts/OEZeBpUk8yc",
+          "durationSec": 45,
+          "views": 1757,
+          "likes": 6
+        }
+      ]
+    }
+  },
+  "susihanip": {
+    "name": "수시한입",
+    "handle": "@susihanip",
+    "theme": "gold-yellow",
+    "site": {
+      "title": "2027 수시모집요강 모음",
+      "url": "https://ipsihanip.github.io/susi/",
+      "universityCount": 196,
+      "status": "live",
+      "statusLabel": "GA4 실측",
+      "source": "GA4 G-S9MYLSQM1V · 11/21~12/24",
+      "visitors": 51,
+      "pageviews": 138,
+      "periodLabel": "2026-11-21 ~ 2026-12-24 (KST)",
+      "latestDate": "12-24",
+      "pendingDate": "12-25",
+      "pendingNote": "12/25(당일)은 아직 집계가 진행 중이라 마지막 집계일(12/24)까지만 반영했습니다. 오늘 방문분은 다음 갱신에 반영됩니다.",
+      "daily": [
+        {
+          "date": "11-21",
+          "visitors": 15,
+          "pageviews": 17
+        },
+        {
+          "date": "11-22",
+          "visitors": 10,
+          "pageviews": 17
+        },
+        {
+          "date": "11-23",
+          "visitors": 2,
+          "pageviews": 2
+        },
+        {
+          "date": "11-24",
+          "visitors": 1,
+          "pageviews": 1
+        },
+        {
+          "date": "11-25",
+          "visitors": 0,
+          "pageviews": 1
+        },
+        {
+          "date": "11-26",
+          "visitors": 2,
+          "pageviews": 6
+        },
+        {
+          "date": "11-27",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "11-28",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "11-29",
+          "visitors": 1,
+          "pageviews": 2
+        },
+        {
+          "date": "11-30",
+          "visitors": 1,
+          "pageviews": 2
+        },
+        {
+          "date": "12-01",
+          "visitors": 1,
+          "pageviews": 5
+        },
+        {
+          "date": "12-02",
+          "visitors": 2,
+          "pageviews": 3
+        },
+        {
+          "date": "12-03",
+          "visitors": 1,
+          "pageviews": 2
+        },
+        {
+          "date": "12-04",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "12-05",
+          "visitors": 1,
+          "pageviews": 5
+        },
+        {
+          "date": "12-06",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "12-07",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "12-08",
+          "visitors": 0,
+          "pageviews": 3
+        },
+        {
+          "date": "12-09",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "12-10",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "12-11",
+          "visitors": 2,
+          "pageviews": 7
+        },
+        {
+          "date": "12-12",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "12-13",
+          "visitors": 1,
+          "pageviews": 3
+        },
+        {
+          "date": "12-14",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "12-15",
+          "visitors": 2,
+          "pageviews": 4
+        },
+        {
+          "date": "12-16",
+          "visitors": 4,
+          "pageviews": 8
+        },
+        {
+          "date": "12-18",
+          "visitors": 1,
+          "pageviews": 1
+        },
+        {
+          "date": "12-19",
+          "visitors": 1,
+          "pageviews": 1
+        },
+        {
+          "date": "12-21",
+          "visitors": 1,
+          "pageviews": 2
+        },
+        {
+          "date": "12-22",
+          "visitors": 1,
+          "pageviews": 1
+        },
+        {
+          "date": "12-23",
+          "visitors": 11,
+          "pageviews": 11
+        },
+        {
+          "date": "12-24",
+          "visitors": 2,
+          "pageviews": 3
+        }
+      ],
+      "trafficSources": [
+        {
+          "name": "직접 방문(Direct)",
+          "users": 47,
+          "pageviews": 133,
+          "value": 96
+        },
+        {
+          "name": "검색(Organic Search)",
+          "users": 1,
+          "pageviews": 1,
+          "value": 1
+        },
+        {
+          "name": "SNS(Organic Social)",
+          "users": 1,
+          "pageviews": 1,
+          "value": 1
+        },
+        {
+          "name": "YouTube 영상(Organic Video)",
+          "users": 1,
+          "pageviews": 2,
+          "value": 1
+        },
+        {
+          "name": "추천(Referral)",
+          "users": 1,
+          "pageviews": 1,
+          "value": 1
+        }
+      ],
+      "topPages": [
+        {
+          "path": "/",
+          "users": 36,
+          "views": 50
+        },
+        {
+          "path": "/u/snu.html",
+          "users": 12,
+          "views": 12
+        },
+        {
+          "path": "/u/jbnu.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/kangwon.html",
+          "users": 2,
+          "views": 2
+        },
+        {
+          "path": "/u/anyang.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/bnue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/catholic.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cbnu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cha.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/chosun.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cjue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cku.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cnue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/daejin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dankook.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dnue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dongduk.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dongguk.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/duksung.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/eulji.html",
+          "users": 1,
+          "views": 3
+        },
+        {
+          "path": "/u/ewha.html",
+          "users": 1,
+          "views": 3
+        },
+        {
+          "path": "/u/gachon.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/gangnam.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/ginue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/gjnue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/gnu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hallym.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hanshin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hansung.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hongik.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hyupsung.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/inha.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/inje.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/inu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/jeju.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/jnu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/jnue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kau.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/knu.html",
+          "users": 1,
+          "views": 2
+        },
+        {
+          "path": "/u/knue.html",
+          "users": 1,
+          "views": 3
+        },
+        {
+          "path": "/u/konyang.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kookmin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kw.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kyonggi.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/mju.html",
+          "users": 1,
+          "views": 3
+        },
+        {
+          "path": "/u/pyeongtaek.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sch.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sejong.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/seoultech.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/shinhan.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/smu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/snue.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sookmyung.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/ssu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sungkyul.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sungshin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/suwon.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/swu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/syu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/tongmyong.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/uos.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/yongin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/cnu.html",
+          "users": 0,
+          "views": 1
+        },
+        {
+          "path": "/u/hanse.html",
+          "users": 0,
+          "views": 1
+        },
+        {
+          "path": "/u/hufs.html",
+          "users": 0,
+          "views": 1
+        },
+        {
+          "path": "/u/pusan.html",
+          "users": 0,
+          "views": 1
+        }
+      ],
+      "topUniversities": [],
+      "topUniversitiesNote": "select_content 이벤트가 아직 사이트에 심어지지 않아 집계 전입니다."
+    },
+    "youtube": {
+      "channelId": "UCDD9Zzgw2vDG22iQMIWk3_w",
+      "url": "https://www.youtube.com/@susihanip",
+      "subscribers": 11,
+      "subscribersStatus": "public",
+      "totalViews": 48576,
+      "likes": 51,
+      "videoCount": 75,
+      "schedule": "매일 19:00 (하루 1편)",
+      "nextUp": "매일 19:00 · 하루 1편 업로드 중 (12-20 19:20 재개) · 다음 업로드 12-25 19:00 예정 (12-24 한신대 게시 완료)",
+      "checkedAt": "2026-12-25T08:40:00+09:00",
+      "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
+      "videos": [
+        {
+          "id": "6dHt_dadmSY",
+          "title": "한신대 2027 수시 총정리 | 1,136명·체육실기 55% 개편·수능최저 미적용 45초",
+          "shortTitle": "한신대",
+          "publishedAt": "2026-12-24T18:47:27+09:00",
+          "publishedLabel": "12월 24일 18:47",
+          "url": "https://www.youtube.com/shorts/6dHt_dadmSY",
+          "durationSec": 46,
+          "views": 135,
+          "likes": 0
+        },
+        {
+          "id": "bfh8Ean5AAs",
+          "title": "평택대 2027 수시 총정리 | 782명·PTU추천 128명·수능최저 미적용 47초",
+          "shortTitle": "평택대",
+          "publishedAt": "2026-12-23T18:51:49+09:00",
+          "publishedLabel": "12월 23일 18:51",
+          "url": "https://www.youtube.com/shorts/bfh8Ean5AAs",
+          "durationSec": 47,
+          "views": 185,
+          "likes": 0
+        },
+        {
+          "id": "yIdekLmQpCI",
+          "title": "성결대 2027 수시 총정리 | 1,123명·첨단학과 3개 신설·수능최저 미적용 47초",
+          "shortTitle": "성결대",
+          "publishedAt": "2026-12-22T18:40:45+09:00",
+          "publishedLabel": "12월 22일 18:40",
+          "url": "https://www.youtube.com/shorts/yIdekLmQpCI",
+          "durationSec": 48,
+          "views": 112,
+          "likes": 0
+        },
+        {
+          "id": "PIe9jqeb-XA",
+          "title": "한세대 2027 수시 총정리 | 435명·한세인재 신설·수능최저 미적용 47초",
+          "shortTitle": "한세대",
+          "publishedAt": "2026-12-21T18:39:47+09:00",
+          "publishedLabel": "12월 21일 18:39",
+          "url": "https://www.youtube.com/shorts/PIe9jqeb-XA",
+          "durationSec": 47,
+          "views": 314,
+          "likes": 0
+        },
+        {
+          "id": "c0Nl3DZxLUA",
+          "title": "신한대 2027 수시 총정리 | 1,239명·AI융합대학 신설·수능최저 미적용 45초",
+          "shortTitle": "신한대",
+          "publishedAt": "2026-12-16T18:44:31+09:00",
+          "publishedLabel": "12월 16일 18:44",
+          "url": "https://www.youtube.com/shorts/c0Nl3DZxLUA",
+          "durationSec": 46,
+          "views": 102,
+          "likes": 0
+        },
+        {
+          "id": "l_khFcZbWCk",
+          "title": "협성대 2027 수시 총정리 | 770명·수능최저 미적용·디자인 자율전공 신설 46초",
+          "shortTitle": "협성대",
+          "publishedAt": "2026-12-16T14:49:15+09:00",
+          "publishedLabel": "12월 16일 14:49",
+          "url": "https://www.youtube.com/shorts/l_khFcZbWCk",
+          "durationSec": 47,
+          "views": 165,
+          "likes": 0
+        },
+        {
+          "id": "ljCdY-zM3Aw",
+          "title": "대진대 2027 수시 총정리 | 1,233명·밝은사회 신설 20명·수능최저 미적용 48초",
+          "shortTitle": "대진대",
+          "publishedAt": "2026-12-15T21:41:11+09:00",
+          "publishedLabel": "12월 15일 21:41",
+          "url": "https://www.youtube.com/shorts/ljCdY-zM3Aw",
+          "durationSec": 48,
+          "views": 1100,
+          "likes": 1
+        },
+        {
+          "id": "e-dpwCIvmYQ",
+          "title": "안양대 2027 수시 총정리 | 1,057명·AI학부 신설·수능최저 미적용 48초",
+          "shortTitle": "안양대",
+          "publishedAt": "2026-12-15T18:49:47+09:00",
+          "publishedLabel": "12월 15일 18:49",
+          "url": "https://www.youtube.com/shorts/e-dpwCIvmYQ",
+          "durationSec": 48,
+          "views": 146,
+          "likes": 0
+        },
+        {
+          "id": "9KmZq_boZBk",
+          "title": "강남대 2027 수시 총정리 | 1,053명·체육학과 실기 80%·수능최저 1개 영역 3등급 47초",
+          "shortTitle": "강남대",
+          "publishedAt": "2026-12-15T14:36:00+09:00",
+          "publishedLabel": "12월 15일 14:36",
+          "url": "https://www.youtube.com/shorts/9KmZq_boZBk",
+          "durationSec": 48,
+          "views": 102,
+          "likes": 0
+        },
+        {
+          "id": "mJhFc-oY5Yg",
+          "title": "용인대 2027 수시 총정리 | 1,083명·AI시스템반도체학과 신설·수능최저 2합 8 46초",
+          "shortTitle": "용인대",
+          "publishedAt": "2026-12-14T21:48:45+09:00",
+          "publishedLabel": "12월 14일 21:48",
+          "url": "https://www.youtube.com/shorts/mJhFc-oY5Yg",
+          "durationSec": 47,
+          "views": 770,
+          "likes": 2
+        },
+        {
+          "id": "-nIY2kX3Cfo",
+          "title": "수원대 2027 수시 총정리 | 1,547명·논술 75%·소방재난공학과 신설 43초",
+          "shortTitle": "수원대",
+          "publishedAt": "2026-12-14T18:48:27+09:00",
+          "publishedLabel": "12월 14일 18:48",
+          "url": "https://www.youtube.com/shorts/-nIY2kX3Cfo",
+          "durationSec": 44,
+          "views": 304,
+          "likes": 0
+        },
+        {
+          "id": "8HNNE8ENmJE",
+          "title": "진주교대 2027 수시 총정리 | 228명·만학도 20명 신설·수능최저 미적용 46초",
+          "shortTitle": "진주교대",
+          "publishedAt": "2026-12-14T14:41:04+09:00",
+          "publishedLabel": "12월 14일 14:41",
+          "url": "https://www.youtube.com/shorts/8HNNE8ENmJE",
+          "durationSec": 46,
+          "views": 394,
+          "likes": 0
+        },
+        {
+          "id": "vB6rlFlgZUA",
+          "title": "춘천교대 2027 수시 총정리 | 184명·교직적·인성 96명·수능최저 3합 9 45초",
+          "shortTitle": "춘천교대",
+          "publishedAt": "2026-12-13T21:45:32+09:00",
+          "publishedLabel": "12월 13일 21:45",
+          "url": "https://www.youtube.com/shorts/vB6rlFlgZUA",
+          "durationSec": 46,
+          "views": 434,
+          "likes": 0
+        },
+        {
+          "id": "4FUIQEfE9Hc",
+          "title": "청주교대 2027 수시 총정리 | 209명·지역인재 132·배움나눔 면접 폐지 46초",
+          "shortTitle": "청주교대",
+          "publishedAt": "2026-12-13T18:39:46+09:00",
+          "publishedLabel": "12월 13일 18:39",
+          "url": "https://www.youtube.com/shorts/4FUIQEfE9Hc",
+          "durationSec": 47,
+          "views": 1173,
+          "likes": 2
+        },
+        {
+          "id": "Ab8ObrEhpUg",
+          "title": "전주교대 2027 수시 총정리 | 195명·지역인재 114·수능최저 미적용 47초",
+          "shortTitle": "전주교대",
+          "publishedAt": "2026-12-13T14:45:37+09:00",
+          "publishedLabel": "12월 13일 14:45",
+          "url": "https://www.youtube.com/shorts/Ab8ObrEhpUg",
+          "durationSec": 47,
+          "views": 301,
+          "likes": 0
+        },
+        {
+          "id": "qv4i9GX7fMY",
+          "title": "광주교대 2027 수시 총정리 | 272명·교직적성 Ⅰ·Ⅱ 통합·수능최저 미적용 46초",
+          "shortTitle": "광주교대",
+          "publishedAt": "2026-12-12T21:40:27+09:00",
+          "publishedLabel": "12월 12일 21:40",
+          "url": "https://www.youtube.com/shorts/qv4i9GX7fMY",
+          "durationSec": 47,
+          "views": 237,
+          "likes": 1
+        },
+        {
+          "id": "LRtblwEgawo",
+          "title": "대구교대 2027 수시 총정리 | 310명·다문화가족 신설·수능최저 미적용 47초",
+          "shortTitle": "대구교대",
+          "publishedAt": "2026-12-12T18:41:55+09:00",
+          "publishedLabel": "12월 12일 18:41",
+          "url": "https://www.youtube.com/shorts/LRtblwEgawo",
+          "durationSec": 48,
+          "views": 334,
+          "likes": 0
+        },
+        {
+          "id": "5wYBV7ddts0",
+          "title": "부산교대 2027 수시 총정리 | 222명·실질반영비율 80%·수능최저 미적용 45초",
+          "shortTitle": "부산교대",
+          "publishedAt": "2026-12-12T14:40:04+09:00",
+          "publishedLabel": "12월 12일 14:40",
+          "url": "https://www.youtube.com/shorts/5wYBV7ddts0",
+          "durationSec": 45,
+          "views": 363,
+          "likes": 0
+        },
+        {
+          "id": "xcYXTHr-HOY",
+          "title": "경인교대 2027 수시 총정리 | 402명·교직적성 226명·수능최저 4합 14 47초",
+          "shortTitle": "경인교대",
+          "publishedAt": "2026-12-11T21:44:55+09:00",
+          "publishedLabel": "12월 11일 21:44",
+          "url": "https://www.youtube.com/shorts/xcYXTHr-HOY",
+          "durationSec": 48,
+          "views": 318,
+          "likes": 1
+        },
+        {
+          "id": "rSmHI5NMc8E",
+          "title": "서울교대 2027 수시 총정리 | 245명·교직인성 100→150명·수능최저 2합 6 48초",
+          "shortTitle": "서울교대",
+          "publishedAt": "2026-12-11T18:36:12+09:00",
+          "publishedLabel": "12월 11일 18:36",
+          "url": "https://www.youtube.com/shorts/rSmHI5NMc8E",
+          "durationSec": 48,
+          "views": 184,
+          "likes": 0
+        },
+        {
+          "id": "hyJPZFQxCuw",
+          "title": "한국교원대 2027 수시 총정리 | 407명·음악·미술·체육 실기 폐지 47초",
+          "shortTitle": "한국교원대",
+          "publishedAt": "2026-12-11T14:43:27+09:00",
+          "publishedLabel": "12월 11일 14:43",
+          "url": "https://www.youtube.com/shorts/hyJPZFQxCuw",
+          "durationSec": 48,
+          "views": 220,
+          "likes": 1
+        },
+        {
+          "id": "KtJkzGuiLok",
+          "title": "제주대 2027 수시 총정리 | 1,737명·지역의사 20명 신설·의예 3합 6 44초",
+          "shortTitle": "제주대",
+          "publishedAt": "2026-12-10T21:46:43+09:00",
+          "publishedLabel": "12월 10일 21:46",
+          "url": "https://www.youtube.com/shorts/KtJkzGuiLok",
+          "durationSec": 45,
+          "views": 215,
+          "likes": 0
+        },
+        {
+          "id": "M1EhocUCmSg",
+          "title": "경상국립대 2027 수시 총정리 | 3,729명·지역의사 22명 신설 47초",
+          "shortTitle": "경상국립대",
+          "publishedAt": "2026-12-10T18:37:40+09:00",
+          "publishedLabel": "12월 10일 18:37",
+          "url": "https://www.youtube.com/shorts/M1EhocUCmSg",
+          "durationSec": 48,
+          "views": 214,
+          "likes": 0
+        },
+        {
+          "id": "vNbUgw5fDJk",
+          "title": "강원대 2027 수시 총정리 | 3,909명·지역의사선발 신설 39명 46초",
+          "shortTitle": "강원대",
+          "publishedAt": "2026-12-10T14:51:21+09:00",
+          "publishedLabel": "12월 10일 14:51",
+          "url": "https://www.youtube.com/shorts/vNbUgw5fDJk",
+          "durationSec": 47,
+          "views": 243,
+          "likes": 1
+        },
+        {
+          "id": "rW434LU3PRo",
+          "title": "충북대 2027 수시 총정리 | 2,744명·지역의사선발 26명 신설·면접 미실시 44초",
+          "shortTitle": "충북대",
+          "publishedAt": "2026-12-09T21:46:40+09:00",
+          "publishedLabel": "12월 9일 21:46",
+          "url": "https://www.youtube.com/shorts/rW434LU3PRo",
+          "durationSec": 44,
+          "views": 284,
+          "likes": 0
+        },
+        {
+          "id": "rn-o7Hq7y8Q",
+          "title": "전북대 2027 수시 총정리 | 3,507명·지역의사선발 신설·지원 6회 44초",
+          "shortTitle": "전북대",
+          "publishedAt": "2026-12-09T18:42:35+09:00",
+          "publishedLabel": "12월 9일 18:42",
+          "url": "https://www.youtube.com/shorts/rn-o7Hq7y8Q",
+          "durationSec": 44,
+          "views": 1054,
+          "likes": 1
+        },
+        {
+          "id": "v_DPtESXamc",
+          "title": "전남대 2027 수시 총정리 | 3,965명·지역의사 진료권 22명 신설·논술 미실시 47초",
+          "shortTitle": "전남대",
+          "publishedAt": "2026-12-09T14:49:27+09:00",
+          "publishedLabel": "12월 9일 14:49",
+          "url": "https://www.youtube.com/shorts/v_DPtESXamc",
+          "durationSec": 48,
+          "views": 475,
+          "likes": 1
+        },
+        {
+          "id": "9V5Q-Dkwm9o",
+          "title": "충남대 2027 수시 총정리 | 3,354명·지역의사 27명 신설·수능최저 3합 12 45초",
+          "shortTitle": "충남대",
+          "publishedAt": "2026-12-08T21:42:03+09:00",
+          "publishedLabel": "12월 8일 21:42",
+          "url": "https://www.youtube.com/shorts/9V5Q-Dkwm9o",
+          "durationSec": 46,
+          "views": 355,
+          "likes": 0
+        },
+        {
+          "id": "vqKwsIlnq08",
+          "title": "경북대 2027 수시 총정리 | 4,530명·지역의사 26명 신설·논술 70+30 47초",
+          "shortTitle": "경북대",
+          "publishedAt": "2026-12-08T18:56:04+09:00",
+          "publishedLabel": "12월 8일 18:56",
+          "url": "https://www.youtube.com/shorts/vqKwsIlnq08",
+          "durationSec": 48,
+          "views": 1256,
+          "likes": 2
+        },
+        {
+          "id": "Mz2d1d0XkhY",
+          "title": "부산대 2027 수시 총정리 | 3,587명·논술 80%·지역의사 31명 47초",
+          "shortTitle": "부산대",
+          "publishedAt": "2026-12-08T14:43:56+09:00",
+          "publishedLabel": "12월 8일 14:43",
+          "url": "https://www.youtube.com/shorts/Mz2d1d0XkhY",
+          "durationSec": 48,
+          "views": 1145,
+          "likes": 1
+        },
+        {
+          "id": "t8xlFOI7pME",
+          "title": "가톨릭관동대 2027 수시 총정리 | 1,671명·지역의사선발 신설·의예 3합 4 48초",
+          "shortTitle": "가톨릭관동대",
+          "publishedAt": "2026-12-07T21:51:36+09:00",
+          "publishedLabel": "12월 7일 21:51",
+          "url": "https://www.youtube.com/shorts/t8xlFOI7pME",
+          "durationSec": 48,
+          "views": 1042,
+          "likes": 2
+        },
+        {
+          "id": "hoIgxCuOP0s",
+          "title": "건양대 2027 수시 총정리 | 1,627명·지역의사 신설·데이터의학과 47초",
+          "shortTitle": "건양대",
+          "publishedAt": "2026-12-07T18:58:33+09:00",
+          "publishedLabel": "12월 7일 18:58",
+          "url": "https://www.youtube.com/shorts/hoIgxCuOP0s",
+          "durationSec": 47,
+          "views": 387,
+          "likes": 0
+        },
+        {
+          "id": "ZmRYIkS3bKA",
+          "title": "인제대 2027 수시 총정리 | 1,645명·의예 108명·지역의사 신설 47초",
+          "shortTitle": "인제대",
+          "publishedAt": "2026-12-07T14:46:06+09:00",
+          "publishedLabel": "12월 7일 14:46",
+          "url": "https://www.youtube.com/shorts/ZmRYIkS3bKA",
+          "durationSec": 48,
+          "views": 1034,
+          "likes": 0
+        },
+        {
+          "id": "COAFo9_TnSs",
+          "title": "차의과학대 2027 수시 총정리 | 420명·수능최저 약학만·미래융합→글로벌미래인재 47초",
+          "shortTitle": "차의과학대",
+          "publishedAt": "2026-12-06T21:50:03+09:00",
+          "publishedLabel": "12월 6일 21:50",
+          "url": "https://www.youtube.com/shorts/COAFo9_TnSs",
+          "durationSec": 48,
+          "views": 777,
+          "likes": 1
+        },
+        {
+          "id": "u7yArvOsyhU",
+          "title": "한림대 2027 수시 총정리 | 1,761명·지역의사 7명·수능최저 3합 4 45초",
+          "shortTitle": "한림대",
+          "publishedAt": "2026-12-06T18:50:15+09:00",
+          "publishedLabel": "12월 6일 18:50",
+          "url": "https://www.youtube.com/shorts/u7yArvOsyhU",
+          "durationSec": 45,
+          "views": 1118,
+          "likes": 0
+        },
+        {
+          "id": "rKZQ7rReDxI",
+          "title": "순천향대 2027 수시 총정리 | 2,295명·교과면접 폐지·지역의사 18명 45초",
+          "shortTitle": "순천향대",
+          "publishedAt": "2026-12-06T14:48:51+09:00",
+          "publishedLabel": "12월 6일 14:48",
+          "url": "https://www.youtube.com/shorts/rKZQ7rReDxI",
+          "durationSec": 46,
+          "views": 1421,
+          "likes": 2
+        },
+        {
+          "id": "Blx3ka5hnDw",
+          "title": "을지대 2027 수시 총정리 | 773명·지역의사선발 신설·의대 3합 5 44초",
+          "shortTitle": "을지대",
+          "publishedAt": "2026-12-05T22:03:47+09:00",
+          "publishedLabel": "12월 5일 22:03",
+          "url": "https://www.youtube.com/shorts/Blx3ka5hnDw",
+          "durationSec": 44,
+          "views": 1125,
+          "likes": 2
+        },
+        {
+          "id": "D7tkDrL_UJc",
+          "title": "삼육대 2027 수시 총정리 | 1,029명·논술 277·수능최저 2합7 46초",
+          "shortTitle": "삼육대",
+          "publishedAt": "2026-12-05T18:52:11+09:00",
+          "publishedLabel": "12월 5일 18:52",
+          "url": "https://www.youtube.com/shorts/D7tkDrL_UJc",
+          "durationSec": 47,
+          "views": 338,
+          "likes": 1
+        },
+        {
+          "id": "NSgv2dxoNAE",
+          "title": "서울여대 2027 수시 총정리 | 1,080명·논술 120·수능최저 2합7 45초",
+          "shortTitle": "서울여대",
+          "publishedAt": "2026-12-05T14:51:38+09:00",
+          "publishedLabel": "12월 5일 14:51",
+          "url": "https://www.youtube.com/shorts/NSgv2dxoNAE",
+          "durationSec": 45,
+          "views": 237,
+          "likes": 0
+        },
+        {
+          "id": "4dv3AAlWnKE",
+          "title": "한성대 2027 수시 총정리 | 1,139명·수능최저 2합7·AI 학사구조 개편 46초",
+          "shortTitle": "한성대",
+          "publishedAt": "2026-12-04T21:53:44+09:00",
+          "publishedLabel": "12월 4일 21:53",
+          "url": "https://www.youtube.com/shorts/4dv3AAlWnKE",
+          "durationSec": 47,
+          "views": 381,
+          "likes": 1
+        },
+        {
+          "id": "4g4O7-a3obo",
+          "title": "성신여대 2027 수시 총정리 | 1,478명·논술 159명·수능최저 2합7 45초",
+          "shortTitle": "성신여대",
+          "publishedAt": "2026-12-04T18:52:09+09:00",
+          "publishedLabel": "12월 4일 18:52",
+          "url": "https://www.youtube.com/shorts/4g4O7-a3obo",
+          "durationSec": 46,
+          "views": 230,
+          "likes": 0
+        },
+        {
+          "id": "T3l-MwN2x9w",
+          "title": "동덕여대 2027 수시 총정리 | 1,186명·논술 266명·수능최저 2합6 46초",
+          "shortTitle": "동덕여대",
+          "publishedAt": "2026-12-04T14:50:21+09:00",
+          "publishedLabel": "12월 4일 14:50",
+          "url": "https://www.youtube.com/shorts/T3l-MwN2x9w",
+          "durationSec": 46,
+          "views": 195,
+          "likes": 0
+        },
+        {
+          "id": "OA-U7drnL-A",
+          "title": "덕성여대 2027 수시 총정리 | 862명·고교추천 145·수능최저 2합 7 45초",
+          "shortTitle": "덕성여대",
+          "publishedAt": "2026-12-03T18:51:50+09:00",
+          "publishedLabel": "12월 3일 18:51",
+          "url": "https://www.youtube.com/shorts/OA-U7drnL-A",
+          "durationSec": 45,
+          "views": 248,
+          "likes": 0
+        },
+        {
+          "id": "mGRDDU2IT2U",
+          "title": "서울과기대 2027 수시 총정리 | 1,747명·수능최저 2합7·논술 162명 46초",
+          "shortTitle": "서울과기대",
+          "publishedAt": "2026-12-03T14:59:36+09:00",
+          "publishedLabel": "12월 3일 14:59",
+          "url": "https://www.youtube.com/shorts/mGRDDU2IT2U",
+          "durationSec": 47,
+          "views": 1105,
+          "likes": 0
+        },
+        {
+          "id": "b9jSQYZYrmI",
+          "title": "한국항공대 2027 수시 총정리 | 604명·논술 100%·수능최저 2합6 47초",
+          "shortTitle": "한국항공대",
+          "publishedAt": "2026-12-02T18:52:39+09:00",
+          "publishedLabel": "12월 2일 18:52",
+          "url": "https://www.youtube.com/shorts/b9jSQYZYrmI",
+          "durationSec": 48,
+          "views": 255,
+          "likes": 0
+        },
+        {
+          "id": "szFTot7Wu8U",
+          "title": "가톨릭대 2027 수시 총정리 | 1,409명·논술 100%·수능최저 2합6 46초",
+          "shortTitle": "가톨릭대",
+          "publishedAt": "2026-12-02T14:48:13+09:00",
+          "publishedLabel": "12월 2일 14:48",
+          "url": "https://www.youtube.com/shorts/szFTot7Wu8U",
+          "durationSec": 47,
+          "views": 247,
+          "likes": 0
+        },
+        {
+          "id": "VBnw3I3TFTE",
+          "title": "상명대 2027 수시 총정리 | 1,958명·서울 947·천안 1,011·수능최저 서울 미적용 46초",
+          "shortTitle": "상명대",
+          "publishedAt": "2026-12-01T22:00:38+09:00",
+          "publishedLabel": "12월 1일 22:00",
+          "url": "https://www.youtube.com/shorts/VBnw3I3TFTE",
+          "durationSec": 47,
+          "views": 443,
+          "likes": 0
+        },
+        {
+          "id": "6mqjiqUmFWQ",
+          "title": "명지대 2027 수시 총정리 | 2,027명·수능최저 미적용·교과면접 269명 48초",
+          "shortTitle": "명지대",
+          "publishedAt": "2026-12-01T18:52:12+09:00",
+          "publishedLabel": "12월 1일 18:52",
+          "url": "https://www.youtube.com/shorts/6mqjiqUmFWQ",
+          "durationSec": 48,
+          "views": 377,
+          "likes": 1
+        },
+        {
+          "id": "J3MUwxI3BoU",
+          "title": "광운대 2027 수시 총정리 | 1,135명·수능최저 미적용·논술 187명 48초",
+          "shortTitle": "광운대",
+          "publishedAt": "2026-12-01T14:59:25+09:00",
+          "publishedLabel": "12월 1일 14:59",
+          "url": "https://www.youtube.com/shorts/J3MUwxI3BoU",
+          "durationSec": 48,
+          "views": 127,
+          "likes": 0
+        },
+        {
+          "id": "kl_c46emjBk",
+          "title": "경기대 2027 수시 총정리 | 2,114명·수능최저 2개 영역 합 7·체육실기 신설 47초",
+          "shortTitle": "경기대",
+          "publishedAt": "2026-11-30T18:59:27+09:00",
+          "publishedLabel": "11월 30일 18:59",
+          "url": "https://www.youtube.com/shorts/kl_c46emjBk",
+          "durationSec": 48,
+          "views": 1288,
+          "likes": 2
+        },
+        {
+          "id": "vOei7bRtaKA",
+          "title": "인천대 2027 수시 총정리 | 1,818명·수능최저 2개 영역·인공지능대학 48초",
+          "shortTitle": "인천대",
+          "publishedAt": "2026-11-30T14:59:02+09:00",
+          "publishedLabel": "11월 30일 14:59",
+          "url": "https://www.youtube.com/shorts/vOei7bRtaKA",
+          "durationSec": 48,
+          "views": 1038,
+          "likes": 2
+        },
+        {
+          "id": "JE4DC32gx8I",
+          "title": "가천대 2027 수시 총정리 | 3,287명·지역의사선발 신설·한의예·약학 논술 47초",
+          "shortTitle": "가천대",
+          "publishedAt": "2026-11-29T22:05:27+09:00",
+          "publishedLabel": "11월 29일 22:05",
+          "url": "https://www.youtube.com/shorts/JE4DC32gx8I",
+          "durationSec": 48,
+          "views": 1107,
+          "likes": 4
+        },
+        {
+          "id": "OY6QtBn7nWc",
+          "title": "인하대 2027 수시 총정리 | 2,464명·지역의사선발 신설·논술 80% 48초",
+          "shortTitle": "인하대",
+          "publishedAt": "2026-11-29T18:53:33+09:00",
+          "publishedLabel": "11월 29일 18:53",
+          "url": "https://www.youtube.com/shorts/OY6QtBn7nWc",
+          "durationSec": 48,
+          "views": 835,
+          "likes": 1
+        },
+        {
+          "id": "uWGZRuULiss",
+          "title": "아주대 2027 수시 총정리 | 1,623명·지역의사선발 신설·논술 182명 46초",
+          "shortTitle": "아주대",
+          "publishedAt": "2026-11-29T14:47:16+09:00",
+          "publishedLabel": "11월 29일 14:47",
+          "url": "https://www.youtube.com/shorts/uWGZRuULiss",
+          "durationSec": 47,
+          "views": 1112,
+          "likes": 1
+        },
+        {
+          "id": "r7H8kclp3UU",
+          "title": "단국대 2027 수시 총정리 | 3,135명·논술 90%·지역의료인재 신설 46초",
+          "shortTitle": "단국대",
+          "publishedAt": "2026-11-28T22:14:07+09:00",
+          "publishedLabel": "11월 28일 22:14",
+          "url": "https://www.youtube.com/shorts/r7H8kclp3UU",
+          "durationSec": 47,
+          "views": 263,
+          "likes": 0
+        },
+        {
+          "id": "K00kF8CfJ4w",
+          "title": "세종대 2027 수시 총정리 | 1,857명·논술 2합5·세종인재 624명 45초",
+          "shortTitle": "세종대",
+          "publishedAt": "2026-11-28T19:01:08+09:00",
+          "publishedLabel": "11월 28일 19:01",
+          "url": "https://www.youtube.com/shorts/K00kF8CfJ4w",
+          "durationSec": 46,
+          "views": 412,
+          "likes": 0
+        },
+        {
+          "id": "vJJayhHF6xE",
+          "title": "숭실대 2027 수시 총정리 | 1,740명·수능최저 2합6·논술 248명 47초",
+          "shortTitle": "숭실대",
+          "publishedAt": "2026-11-28T14:54:58+09:00",
+          "publishedLabel": "11월 28일 14:54",
+          "url": "https://www.youtube.com/shorts/vJJayhHF6xE",
+          "durationSec": 48,
+          "views": 1197,
+          "likes": 2
+        },
+        {
+          "id": "zpzBC4dohZs",
+          "title": "국민대 2027 수시 총정리 | 2,109명·수능최저 2합6·논술 205명 47초",
+          "shortTitle": "국민대",
+          "publishedAt": "2026-11-27T21:57:22+09:00",
+          "publishedLabel": "11월 27일 21:57",
+          "url": "https://www.youtube.com/shorts/zpzBC4dohZs",
+          "durationSec": 48,
+          "views": 1148,
+          "likes": 1
+        },
+        {
+          "id": "Pk-mgje-D20",
+          "title": "숙명여대 2027 수시 총정리 | 1,310명·지역균형 287명·수능최저 개편 44초",
+          "shortTitle": "숙명여대",
+          "publishedAt": "2026-11-27T18:52:57+09:00",
+          "publishedLabel": "11월 27일 18:52",
+          "url": "https://www.youtube.com/shorts/Pk-mgje-D20",
+          "durationSec": 45,
+          "views": 1073,
+          "likes": 0
+        },
+        {
+          "id": "AUkmvXSnY3U",
+          "title": "홍익대 2027 수시 총정리 | 1,783명·수능최저 2합5 완화·논술 384명 45초",
+          "shortTitle": "홍익대",
+          "publishedAt": "2026-11-27T14:55:47+09:00",
+          "publishedLabel": "11월 27일 14:55",
+          "url": "https://www.youtube.com/shorts/AUkmvXSnY3U",
+          "durationSec": 45,
+          "views": 910,
+          "likes": 0
+        },
+        {
+          "id": "2Th9xU0O0XM",
+          "title": "동국대 2027 수시 총정리 | 1,915명·논술 282명·수능최저 2합5 47초",
+          "shortTitle": "동국대",
+          "publishedAt": "2026-11-26T21:54:38+09:00",
+          "publishedLabel": "11월 26일 21:54",
+          "url": "https://www.youtube.com/shorts/2Th9xU0O0XM",
+          "durationSec": 47,
+          "views": 442,
+          "likes": 1
+        },
+        {
+          "id": "lzNbsGsrC6M",
+          "title": "이화여대 2027 수시 총정리 | 2,092명·미래인재 1,337명·논술 297명 48초",
+          "shortTitle": "이화여대",
+          "publishedAt": "2026-11-26T19:03:39+09:00",
+          "publishedLabel": "11월 26일 19:03",
+          "url": "https://www.youtube.com/shorts/lzNbsGsrC6M",
+          "durationSec": 49,
+          "views": 328,
+          "likes": 0
+        },
+        {
+          "id": "j1xehfc8jl4",
+          "title": "서울시립대 2027 수시 총정리 | 1,036명·논술 88명·수능최저 등급합 8 48초",
+          "shortTitle": "서울시립대",
+          "publishedAt": "2026-11-26T14:50:50+09:00",
+          "publishedLabel": "11월 26일 14:50",
+          "url": "https://www.youtube.com/shorts/j1xehfc8jl4",
+          "durationSec": 48,
+          "views": 413,
+          "likes": 0
+        },
+        {
+          "id": "tEpa2M5PHkA",
+          "title": "한국외대 2027 수시 총정리 | 2,102명·수능최저 한국사 폐지·송도 개교 44초",
+          "shortTitle": "한국외대",
+          "publishedAt": "2026-11-25T21:50:05+09:00",
+          "publishedLabel": "11월 25일 21:50",
+          "url": "https://www.youtube.com/shorts/tEpa2M5PHkA",
+          "durationSec": 44,
+          "views": 635,
+          "likes": 0
+        },
+        {
+          "id": "C8MM9eq0g8s",
+          "title": "경희대 2027 수시 총정리 | 3,006명·특성화고 263명 교과 이동·논술 2합 5 46초",
+          "shortTitle": "경희대",
+          "publishedAt": "2026-11-25T18:49:29+09:00",
+          "publishedLabel": "11월 25일 18:49",
+          "url": "https://www.youtube.com/shorts/C8MM9eq0g8s",
+          "durationSec": 46,
+          "views": 497,
+          "likes": 0
+        },
+        {
+          "id": "T7tj53VuwWc",
+          "title": "중앙대 2027 수시 총정리 | 2,862명·논술 창의형 신설·성장형인재 108명 47초",
+          "shortTitle": "중앙대",
+          "publishedAt": "2026-11-25T14:58:26+09:00",
+          "publishedLabel": "11월 25일 14:58",
+          "url": "https://www.youtube.com/shorts/T7tj53VuwWc",
+          "durationSec": 48,
+          "views": 746,
+          "likes": 0
+        },
+        {
+          "id": "mSHLXTlS7Vo",
+          "title": "한양대 2027 수시 총정리 | 1,921명·의예과 면접형 신설·논술 100% 48초",
+          "shortTitle": "한양대",
+          "publishedAt": "2026-11-24T14:48:06+09:00",
+          "publishedLabel": "11월 24일 14:48",
+          "url": "https://www.youtube.com/shorts/mSHLXTlS7Vo",
+          "durationSec": 48,
+          "views": 1190,
+          "likes": 1
+        },
+        {
+          "id": "SXTSdrCexI8",
+          "title": "성균관대 2027 수시 총정리 | 2,378명·융합인재 최저 신설·논술 376명 46초",
+          "shortTitle": "성균관대",
+          "publishedAt": "2026-11-23T19:01:10+09:00",
+          "publishedLabel": "11월 23일 19:01",
+          "url": "https://www.youtube.com/shorts/SXTSdrCexI8",
+          "durationSec": 47,
+          "views": 1578,
+          "likes": 1
+        },
+        {
+          "id": "4a6kHNW7fcE",
+          "title": "서강대 2027 수시 총정리 | 1,044명·일반Ⅰ·Ⅱ 분리·논술 171명 48초",
+          "shortTitle": "서강대",
+          "publishedAt": "2026-11-23T14:50:21+09:00",
+          "publishedLabel": "11월 23일 14:50",
+          "url": "https://www.youtube.com/shorts/4a6kHNW7fcE",
+          "durationSec": 48,
+          "views": 1226,
+          "likes": 3
+        },
+        {
+          "id": "1xWdTQvFZVM",
+          "title": "POSTECH 2027 수시 총정리 | 370명·수능최저 4등급 46초",
+          "shortTitle": "POSTECH",
+          "publishedAt": "2026-11-22T21:49:51+09:00",
+          "publishedLabel": "11월 22일 21:49",
+          "url": "https://www.youtube.com/shorts/1xWdTQvFZVM",
+          "durationSec": 47,
+          "views": 791,
+          "likes": 0
+        },
+        {
+          "id": "kwrdgImuvig",
+          "title": "KAIST 2027 수시 총정리 | 865명·수능최저 없음 46초",
+          "shortTitle": "KAIST",
+          "publishedAt": "2026-11-22T18:48:28+09:00",
+          "publishedLabel": "11월 22일 18:48",
+          "url": "https://www.youtube.com/shorts/kwrdgImuvig",
+          "durationSec": 47,
+          "views": 1308,
+          "likes": 1
+        },
+        {
+          "id": "WOsYa0GiZWQ",
+          "title": "고려대 2027 수시 총정리 | 2,731명·계열적합 523명 46초",
+          "shortTitle": "고려대",
+          "publishedAt": "2026-11-22T14:47:21+09:00",
+          "publishedLabel": "11월 22일 14:47",
+          "url": "https://www.youtube.com/shorts/WOsYa0GiZWQ",
+          "durationSec": 47,
+          "views": 1716,
+          "likes": 3
+        },
+        {
+          "id": "LZwnWhUBcp0",
+          "title": "건국대 2027 수시 총정리 | 1,900명·자기추천 903명 44초",
+          "shortTitle": "건국대",
+          "publishedAt": "2026-11-21T21:07:39+09:00",
+          "publishedLabel": "11월 21일 21:07",
+          "url": "https://www.youtube.com/shorts/LZwnWhUBcp0",
+          "durationSec": 45,
+          "views": 691,
+          "likes": 2
+        },
+        {
+          "id": "4fSGGB82UaI",
+          "title": "연세대 2027 수시 총정리 | 2,088명·교과100%·논술 일정 44초",
+          "shortTitle": "연세대",
+          "publishedAt": "2026-11-21T20:16:36+09:00",
+          "publishedLabel": "11월 21일 20:16",
+          "url": "https://www.youtube.com/shorts/4fSGGB82UaI",
+          "durationSec": 45,
+          "views": 1426,
+          "likes": 0
+        },
+        {
+          "id": "P_ImIXkuP4E",
+          "title": "서울대 2027 수시 총정리 | 2,233명·수능최저·일정 45초",
+          "shortTitle": "서울대",
+          "publishedAt": "2026-11-21T20:05:50+09:00",
+          "publishedLabel": "11월 21일 20:05",
+          "url": "https://www.youtube.com/shorts/P_ImIXkuP4E",
+          "durationSec": 47,
+          "views": 1485,
+          "likes": 2
+        }
+      ]
+    }
+  }
+}
