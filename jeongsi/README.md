@@ -3,8 +3,8 @@
 유튜브 **정시한입**([@jeongsihanip](https://www.youtube.com/@jeongsihanip)) 쇼츠와 함께 쓰는
 대학별 2027학년도 정시모집요강 링크 모음 페이지입니다.
 
-- 배포 주소: https://bananahyun0926.github.io/jeongsihanip/
-- 정적 사이트 (GitHub Pages, `main` 브랜치 루트): `index.html` 단일 페이지 + `data/universities.json`
+- 배포 주소: https://ipsihanip.github.io/jeongsi/ (2026-12-27 입시한입 통합 사이트 `/jeongsi/`로 이동)
+- 정적 사이트 (GitHub Pages): `index.html` + `data/universities.json`, 대학별 `u/` 페이지는 `python3 tools/build_u_pages.py` 로 재생성
 
 ## 새 대학 추가하는 법
 

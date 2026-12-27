@@ -1,7 +1,7 @@
 # 수시한입 · 대학별 수시모집요강 모음
 
 유튜브 **수시한입(@susihanip)** 채널용 2027학년도 대학별 수시모집요강 모음 사이트입니다.
-정시한입 사이트(`work/jeongsihanip-repo/`)의 디자인·레이아웃·반응형 카드 UI를 이어받아 만들었고,
+정시한입 사이트(`work/ipsihanip-web/jeongsi/`)의 디자인·레이아웃·반응형 카드 UI를 이어받아 만들었고,
 포인트 컬러만 **골드/옐로우(FACC15 · FBBF24 · F59E0B)** 로 바꿨습니다.
 
 ## 구조
@@ -84,7 +84,7 @@ tests/check_site.py      Playwright 점검 스크립트 (로컬/라이브)
 ## 점검
 
 ```bash
-cd work/susihanip-web
+cd work/ipsihanip-web/susi
 python3 tests/check_site.py          # 로컬 (내장 HTTP 서버)
 python3 tests/check_site.py --live   # https://ipsihanip.github.io/susi/
 ```
@@ -95,7 +95,7 @@ python3 tests/check_site.py --live   # https://ipsihanip.github.io/susi/
 ## 로컬 실행
 
 ```bash
-cd work/susihanip-web
+cd work/ipsihanip-web/susi
 python3 -m http.server 8765
 # http://localhost:8765/
 ```
