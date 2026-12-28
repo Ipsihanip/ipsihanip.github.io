@@ -256,3 +256,9 @@ html[data-theme="light"] .tile.t-grad{--accent-ink:#047857;--accent-line:rgba(4,
 }
 
 @media (prefers-reduced-motion: reduce){*{transition:none !important}}
+
+/* 헤더 좌측 로고 — 네이비 학사모 아이콘 */
+.brand .brand-ic{width:32px;height:32px;flex:0 0 32px;border-radius:9px;display:block;object-fit:cover}
+
+/* 모바일 입력창 자동 확대(iOS Safari) 방지 — 16px 이상 유지, 핀치 줌은 허용 */
+@media (max-width: 860px){ input, select, textarea{ font-size: 16px !important; } }

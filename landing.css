@@ -260,3 +260,9 @@ caption{text-align:left;font-size:11px;color:var(--dim);line-height:1.55;padding
   table.compare .clamp{display:block;-webkit-line-clamp:unset;overflow:visible}
   table.compare tbody tr:hover td{background:transparent}
 }
+
+/* 헤더 좌측 로고 — 네이비 학사모 아이콘 */
+.brand .brand-ic{width:28px;height:28px;flex:0 0 28px;border-radius:7px;display:block;object-fit:cover}
+
+/* 모바일 입력창 자동 확대(iOS Safari) 방지 — 16px 이상 유지, 핀치 줌은 허용 */
+@media (max-width: 860px){ input, select, textarea{ font-size: 16px !important; } }

@@ -276,7 +276,7 @@ def header_html(active):
     return f"""<header class="top">
   <div class="wrap top-in">
     <a class="brand" href="/" aria-label="입시한입 대문으로">
-      <span class="mark" aria-hidden="true">↑</span>
+      <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
       <span>입시한입<small>정시 · 수시 · 편입 · 대학원</small></span>
     </a>
     <nav class="nav" aria-label="입시 시기 전환">

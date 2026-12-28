@@ -102,6 +102,7 @@ header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .top-in{display:flex;align-items:center;gap:8px;min-height:54px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
 .brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.3px}
 .brand svg{width:22px;height:22px;flex:0 0 auto}
+.brand .brand-ic{width:28px;height:28px;flex:0 0 28px;border-radius:7px;display:block;object-fit:cover}
 .brand small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:-.2px}
 .nav{margin-left:auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
 .nav a{font-size:11.5px;font-weight:800;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 9px;color:var(--muted);white-space:nowrap}
@@ -253,7 +254,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="/jeongsi/" aria-label="정시한입 홈으로">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 2.5 7.5 12 12l9.5-4.5L12 3Z" fill="#38BDF8"/><path d="M6 11.4v4.3C6 17.6 8.7 19 12 19s6-1.4 6-3.3v-4.3l-6 2.8-6-2.8Z" fill="#E9C46A"/></svg>
+      <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
       <span>정시한입<small>대학별 2027 정시모집요강</small></span>
     </a>
     <nav class="nav" aria-label="입시 시기 전환">

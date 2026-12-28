@@ -117,6 +117,7 @@ header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .top-in{display:flex;align-items:center;gap:10px;min-height:56px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
 .brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.3px}
 .brand svg{width:22px;height:22px;flex:0 0 auto}
+.brand .brand-ic{width:28px;height:28px;flex:0 0 28px;border-radius:7px;display:block;object-fit:cover}
 .brand small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:-.2px}
 @media(max-width:460px){.brand small{display:none}.top-in{min-height:52px}}
 .nav{margin-left:auto;display:flex;align-items:center;gap:5px}
@@ -524,7 +525,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 
     calclink = "%s/?u=%s" % (base, u["id"])
     css = page_css(cfg)
-    svg = mark_svg(cfg)
+    svg = '<img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />'
 
     og_img = "%s/og/%s-og.png" % (base, cfg["brand"] if False else ("jeongsihanip" if mode == "jeongsi" else "susihanip"))
     og_img = "%s/og/og-%s.png" % (base, "jeongsi" if mode == "jeongsi" else "susi")
