@@ -62,6 +62,44 @@ def main():
             bad.append((path, str(e)))
     check("sitemap URL %d개 모두 200" % len(locs), not bad, bad[:5])
 
+    # ── 1-b) 앱 아이콘·매니페스트 정적 파일 200 + 매니페스트 내용 ──
+    asset_bad = []
+    for apath in ["/apple-touch-icon.png", "/icons/icon-192.png", "/icons/icon-512.png",
+                  "/favicon.ico", "/favicon-32x32.png", "/manifest.webmanifest"]:
+        try:
+            with urllib.request.urlopen(base + apath, timeout=15) as r:
+                body = r.read()
+                if r.status != 200 or len(body) < 100:
+                    asset_bad.append((apath, r.status, len(body)))
+        except Exception as e:
+            asset_bad.append((apath, str(e)))
+    check("아이콘·매니페스트 6개 파일 200", not asset_bad, asset_bad)
+    with urllib.request.urlopen(base + "/manifest.webmanifest", timeout=15) as r:
+        mf = json.loads(r.read().decode("utf-8"))
+    check("manifest.webmanifest 내용(입시한입·standalone·theme #0d152a·icon 192/512)",
+          mf.get("name") == "입시한입" and mf.get("short_name") == "입시한입" and mf.get("start_url") == "/"
+          and mf.get("display") == "standalone" and mf.get("theme_color") == "#0d152a" and mf.get("background_color") == "#0d152a"
+          and sorted(i.get("sizes") for i in mf.get("icons", [])) == ["192x192", "512x512"], mf)
+
+    # ── 1-c) 전 HTML 페이지 아이콘·매니페스트 head 태그 확인 ──
+    head_bad = []
+    html_files = []
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        if ".git" in dirpath.split(os.sep):
+            continue
+        for fn in filenames:
+            if fn.endswith(".html"):
+                html_files.append(os.path.join(dirpath, fn))
+    need = ['rel="icon" href="/favicon.ico"', 'rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"',
+            'rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"', 'rel="manifest" href="/manifest.webmanifest"',
+            'name="apple-mobile-web-app-title" content="입시한입"', 'name="theme-color" content="#0d152a"']
+    for fp in html_files:
+        h = open(fp, encoding="utf-8").read()
+        miss = [n for n in need if n not in h]
+        if miss:
+            head_bad.append((os.path.relpath(fp, ROOT), miss))
+    check("전 HTML %d개 페이지 아이콘·매니페스트·theme-color 태그" % len(html_files), not head_bad, head_bad[:4])
+
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--no-sandbox"])
 
@@ -181,8 +219,8 @@ def main():
                            ("/jeongsi/score-85.html", ["백분위 85로 갈 수 있는 대학", "70% 컷 기준 참고용"]),
                            ("/susi/suneung.html", ["2027 수시 수능최저학력기준 대학별 정리", "수능최저 조합 계산기"]),
                            ("/susi/suneung/snu.html", ["서울대학교 2027 수시 수능최저학력기준"]),
-                           ("/transfer/", ["편입한입", "준비 중"]),
-                           ("/graduate/", ["대학원한입", "준비 중"])]:
+                           ("/transfer/", ["편입한입", "29개 대학", "공인영어", "건국대학교"]),
+                           ("/graduate/", ["대학원한입", "대학원 제도 개요", "22개 대학", "서울대학교"])]:
             ctx, pg, errs = new_page(390, 844, True, "light")
             pg.goto(base + path, wait_until="networkidle")
             pg.wait_for_timeout(300)
@@ -223,6 +261,129 @@ def main():
         pg.wait_for_timeout(200)
         check("대문 다크 테마 적용", pg.evaluate("() => document.documentElement.getAttribute('data-theme')") == "dark")
         pg.screenshot(path=os.path.join(SHOT_DIR, "portal-390-dark.png"))
+        ctx.close()
+
+        # ── 8) 편입·대학원 허브(검색·필터·초기화·?q= 공유) ──
+        import json as _json
+        _tr = _json.load(open(os.path.join(ROOT, "transfer", "data", "transfer.json"), encoding="utf-8"))["universities"]
+        _gr = _json.load(open(os.path.join(ROOT, "graduate", "data", "grad.json"), encoding="utf-8"))["universities"]
+        _seoul = sum(1 for u in _tr if u.get("region") == "서울")
+        _bachelor = sum(1 for u in _tr if u.get("quota", {}).get("bachelor"))
+        _eng_req = sum(1 for u in _tr if u.get("id") in {"khu", "pusan", "cnu", "cbnu"})
+
+        ctx, pg, errs = new_page(390, 844, True, "light")
+        pg.goto(base + "/transfer/?q=건국대", wait_until="networkidle")
+        pg.wait_for_timeout(300)
+        check("편입 ?q=건국대 → 1개 대학", pg.locator("#compare-table tbody tr:visible").count() == 1 and pg.input_value("#q") == "건국대",
+              pg.locator("#compare-table tbody tr:visible").count())
+        check("편입 허브 aria-live·skip·TOP", pg.get_attribute("#count", "aria-live") == "polite"
+              and pg.locator("a.skip").count() == 1 and pg.locator(".to-top").count() == 1)
+        pg.click("#filter-reset")
+        pg.wait_for_timeout(250)
+        check("편입 초기화 → %d개 대학" % len(_tr), pg.locator("#compare-table tbody tr:visible").count() == len(_tr)
+              and pg.input_value("#q") == "", pg.locator("#compare-table tbody tr:visible").count())
+        pg.click('.chip[data-filter="region"][data-value="서울"]')
+        pg.wait_for_timeout(250)
+        check("편입 지역=서울 필터 %d개·URL 반영" % _seoul,
+              pg.locator("#compare-table tbody tr:visible").count() == _seoul and "region=" in pg.url,
+              (pg.locator("#compare-table tbody tr:visible").count(), pg.url))
+        pg.click('.chip[data-filter="region"][data-value="전체"]')
+        pg.click('.chip[data-filter="eng"][data-value="필수"]')
+        pg.wait_for_timeout(250)
+        check("편입 공인영어=필수 필터 %d개" % _eng_req, pg.locator("#compare-table tbody tr:visible").count() == _eng_req,
+              pg.locator("#compare-table tbody tr:visible").count())
+        pg.click("#filter-reset")
+        pg.wait_for_timeout(200)
+        pg.fill("#q", "zzzz없는대학")
+        pg.wait_for_timeout(250)
+        check("편입 결과 없음 화면·초기화 버튼", pg.locator("#empty").is_visible() and pg.locator("#empty [data-reset-filters]").count() == 1)
+        pg.click("#empty [data-reset-filters]")
+        pg.wait_for_timeout(250)
+        check("편입 결과 없음 → 초기화 복귀", pg.locator("#compare-table tbody tr:visible").count() == len(_tr))
+        info = pg.evaluate(PROBE)
+        check("편입 허브 모바일 가로 넘침 없음 · 콘솔 오류 0", info["scrollW"] <= info["clientW"] + 1 and not errs, (info, errs[:2]))
+        pg.screenshot(path=os.path.join(SHOT_DIR, "transfer-390-light.png"), full_page=False)
+        ctx.close()
+
+        ctx, pg, errs = new_page(1440, 900, False, "light")
+        pg.goto(base + "/transfer/", wait_until="networkidle")
+        pg.wait_for_timeout(300)
+        check("편입 PC 1440 비교표 9열·가로 넘침 없음", pg.locator("#compare-table thead th").count() == 9
+              and pg.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"),
+              pg.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth"))
+        pg.click('#theme-btn')
+        pg.wait_for_timeout(150)
+        check("편입 다크 테마 전환", pg.evaluate("document.documentElement.getAttribute('data-theme')") == "dark")
+        pg.screenshot(path=os.path.join(SHOT_DIR, "transfer-1440-dark.png"))
+        ctx.close()
+
+        ctx, pg, errs = new_page(390, 844, True, "light")
+        pg.goto(base + "/graduate/?q=서울대", wait_until="networkidle")
+        pg.wait_for_timeout(300)
+        check("대학원 ?q=서울대 → 1개 대학", pg.locator("#compare-table tbody tr:visible").count() == 1 and pg.input_value("#q") == "서울대",
+              pg.locator("#compare-table tbody tr:visible").count())
+        pg.click("#filter-reset")
+        pg.wait_for_timeout(250)
+        check("대학원 초기화 → %d개 대학" % len(_gr), pg.locator("#compare-table tbody tr:visible").count() == len(_gr),
+              pg.locator("#compare-table tbody tr:visible").count())
+        pg.click('.chip[data-filter="term"][data-value="extra"]')
+        pg.wait_for_timeout(250)
+        n_ex = pg.locator("#compare-table tbody tr:visible").count()
+        check("대학원 모집 시기=수시·추가 필터 동작·URL 반영", 0 < n_ex < len(_gr) and "term=extra" in pg.url, (n_ex, pg.url))
+        pg.click("#filter-reset")
+        pg.wait_for_timeout(200)
+        pg.click('[data-kw="TEPS"]')
+        pg.wait_for_timeout(250)
+        check("대학원 인기검색 'TEPS' → 검색어 반영", pg.input_value("#q") == "TEPS")
+        pg.click("#filter-reset")
+        pg.wait_for_timeout(200)
+        check("대학원 허브 aria-live·skip·TOP", pg.get_attribute("#count", "aria-live") == "polite"
+              and pg.locator("a.skip").count() == 1 and pg.locator(".to-top").count() == 1)
+        info = pg.evaluate(PROBE)
+        check("대학원 허브 모바일 가로 넘침 없음 · 콘솔 오류 0", info["scrollW"] <= info["clientW"] + 1 and not errs, (info, errs[:2]))
+        pg.screenshot(path=os.path.join(SHOT_DIR, "graduate-390-light.png"))
+        ctx.close()
+
+        ctx, pg, errs = new_page(1440, 900, False, "light")
+        pg.goto(base + "/graduate/", wait_until="networkidle")
+        pg.wait_for_timeout(300)
+        check("대학원 PC 1440 비교표 7열·제도 개요 카드 3개·가로 넘침 없음", pg.locator("#compare-table thead th").count() == 7
+              and pg.locator("#system .type-card").count() >= 3
+              and pg.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"),
+              pg.locator("#system .type-card").count())
+        pg.screenshot(path=os.path.join(SHOT_DIR, "graduate-1440-light.png"))
+        ctx.close()
+
+        # ── 9) 편입·대학원 대학별 페이지(샘플) ──
+        for path, anchors in [
+            ("/transfer/u/konkuk.html", ["#summary", "#eligibility", "#evaluation", "#english", "#schedule", "#competition", "#faq", "#official"]),
+            ("/graduate/u/snu.html", ["#summary", "#schedule", "#eligibility", "#evaluation", "#english", "#documents", "#tuition", "#graduation", "#faq", "#official"]),
+        ]:
+            for w, h, mob in [(390, 844, True), (1440, 900, False)]:
+                ctx, pg, errs = new_page(w, h, mob, "light")
+                pg.goto(base + path, wait_until="networkidle")
+                pg.wait_for_timeout(300)
+                check("%s(%d): TOC %d개·앵커·skip·TOP" % (path, w, len(anchors)),
+                      pg.locator(".chips a").count() == len(anchors) and all(pg.locator(a).count() == 1 for a in anchors)
+                      and pg.locator("a.skip").count() == 1 and pg.locator(".to-top").count() == 1,
+                      pg.locator(".chips a").count())
+                info = pg.evaluate(PROBE)
+                check("%s(%d): 가로 넘침 없음 · 콘솔 오류 0" % (path, w), info["scrollW"] <= info["clientW"] + 1 and not errs,
+                      (info, errs[:2]))
+                ctx.close()
+        # 편입 상세 ↔ 정시·수시·대학원 같은 대학 상호 링크
+        ctx, pg, errs = new_page(1440, 900, False, "light")
+        pg.goto(base + "/transfer/u/konkuk.html", wait_until="networkidle")
+        pg.wait_for_timeout(200)
+        check("편입 상세 → 정시/수시/대학원 같은 대학 링크",
+              pg.locator('a[href="/jeongsi/u/konkuk.html"]').count() >= 1
+              and pg.locator('a[href="/susi/u/konkuk.html"]').count() >= 1
+              and pg.locator('a[href="/graduate/u/konkuk.html"]').count() >= 1)
+        ctx.close()
+        ctx, pg, errs = new_page(1440, 900, False, "light")
+        pg.goto(base + "/jeongsi/u/konkuk.html", wait_until="networkidle")
+        pg.wait_for_timeout(200)
+        check("정시 상세 → 편입 상세 역링크", pg.locator('a[href="/transfer/u/konkuk.html"]').count() >= 1)
         ctx.close()
         b.close()
 

@@ -5,7 +5,7 @@
   python3 tools/build_sitemap.py
 
 - 루트: `/`, `/transfer/`, `/graduate/`
-- 섹션: `/jeongsi/sitemap.xml`, `/susi/sitemap.xml` 에 들어 있는 URL 전부(대학별 /u/ 페이지·허브 포함)
+- 섹션: `/jeongsi/sitemap.xml`, `/susi/sitemap.xml`, `/transfer/sitemap.xml`, `/graduate/sitemap.xml` 에 들어 있는 URL 전부(대학별 /u/ 페이지·허브 포함)
 - `/stats/` 는 noindex·robots Disallow 대상이라 넣지 않는다.
 
 정시·수시의 tools/build_u_pages.py 가 빌드 끝에 이 스크립트를 자동으로 부릅니다.
@@ -40,7 +40,7 @@ def main():
         (BASE + "/graduate/", TODAY, "0.6", "monthly"),
     ]
     seen = set(u[0] for u in urls)
-    for sec in ("jeongsi", "susi"):
+    for sec in ("jeongsi", "susi", "transfer", "graduate"):
         for loc, lastmod in read_section(sec):
             if loc in seen:
                 continue
@@ -67,9 +67,10 @@ def main():
     lines.append('</urlset>')
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print("[root sitemap.xml] urls: %d (jeongsi %d · susi %d · root/static %d)" % (
+    print("[root sitemap.xml] urls: %d (jeongsi %d · susi %d · transfer %d · graduate %d · root/static %d)" % (
         len(urls), sum(1 for u in urls if "/jeongsi/" in u[0]), sum(1 for u in urls if "/susi/" in u[0]),
-        sum(1 for u in urls if "/jeongsi/" not in u[0] and "/susi/" not in u[0])))
+        sum(1 for u in urls if "/transfer/" in u[0]), sum(1 for u in urls if "/graduate/" in u[0]),
+        sum(1 for u in urls if "/jeongsi/" not in u[0] and "/susi/" not in u[0] and "/transfer/" not in u[0] and "/graduate/" not in u[0])))
 
 
 if __name__ == "__main__":

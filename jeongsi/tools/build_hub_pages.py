@@ -215,7 +215,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>{title}</title>
 <meta name="description" content="{desc}" />
-<meta name="theme-color" content="#f6f8fc" id="meta-theme" />
+<meta name="theme-color" content="#0d152a" id="meta-theme" />
 <link rel="canonical" href="{url}" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -231,7 +231,11 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
 <meta name="twitter:title" content="{ogt}" />
 <meta name="twitter:description" content="{ogd}" />
 <meta name="twitter:image" content="{ogimg}" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230D1B2A'/%3E%3Cpath d='M50 26 18 40l32 14 32-14z' fill='%2338BDF8'/%3E%3Cpath d='M30 50v14c0 6 9 10 20 10s20-4 20-10V50l-20 9z' fill='%23E9C46A'/%3E%3C/svg%3E" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta name="apple-mobile-web-app-title" content="입시한입" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>{css}</style>
@@ -280,7 +284,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
     root.setAttribute("data-theme", t);
     btn.textContent = t === "light" ? "🌙" : "☀";
     var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", t === "light" ? "#f6f8fc" : "#09090b");
+    if (m) m.setAttribute("content", "#0d152a");
   }}
   var saved = null;
   try {{ saved = localStorage.getItem(KEY); }} catch (e) {{}}

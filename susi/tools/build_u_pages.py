@@ -572,6 +572,12 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
     else:
         hub_links = ('<div class="cta hub-links">'
                      '<a class="btn ghost" href="/susi/suneung.html">🎯 2027 수시 수능최저학력기준 대학별 정리</a></div>')
+    # 편입 모집요강을 공개한 대학이면 편입 상세 페이지와 상호 링크
+    _transfer_page = os.path.join(UNIFIED_ROOT, "transfer", "u", u["id"] + ".html")
+    if os.path.exists(_transfer_page):
+        hub_links = hub_links.replace(
+            "</div>",
+            '<a class="btn ghost" href="/transfer/u/%s.html">🧭 %s 2027 편입 모집요강 요약</a></div>' % (esc(u["id"]), esc(name)))
 
     html = """<!DOCTYPE html>
 <html lang="ko" data-theme="light">
@@ -580,7 +586,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>{title}</title>
 <meta name="description" content="{desc}" />
-<meta name="theme-color" content="#f8fafc" id="meta-theme" />
+<meta name="theme-color" content="#0d152a" id="meta-theme" />
 <link rel="canonical" href="{url}" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -596,7 +602,11 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 <meta name="twitter:title" content="{ogtitle}" />
 <meta name="twitter:description" content="{ogdesc}" />
 <meta name="twitter:image" content="{ogimg}" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230D1B2A'/%3E%3Cpath d='M50 26 18 40l32 14 32-14z' fill='%23{icon1}'/%3E%3Cpath d='M30 50v14c0 6 9 10 20 10s20-4 20-10V50l-20 9z' fill='%23{icon2}'/%3E%3C/svg%3E" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta name="apple-mobile-web-app-title" content="입시한입" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>{css}</style>
@@ -689,7 +699,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
     root.setAttribute("data-theme", t);
     btn.textContent = t === "light" ? "🌙" : "☀";
     var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", t === "light" ? "#f8fafc" : "#09090b");
+    if (m) m.setAttribute("content", "#0d152a");
   }}
   var saved = null;
   try {{ saved = localStorage.getItem(KEY); }} catch (e) {{}}
