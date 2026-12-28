@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>입시한입 디자인 시안 4종 — 임시 미리보기</title>
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#F4F6FB" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  *{box-sizing:border-box}
+  :root{--bg:#F4F6FB;--card:#FFF;--text:#0F172A;--muted:#64748B;--dim:#94A3B8;--line:rgba(15,23,42,.08);--blue:#2563EB}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1040px;margin:0 auto;padding:22px 18px 44px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}
+  .brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:18px;letter-spacing:-.5px;text-decoration:none}
+  .brand img{width:28px;height:28px;border-radius:8px;display:block}
+  .top a.site{font-size:12px;font-weight:700;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:#fff}
+  .eyebrow{display:inline-block;font-size:11.5px;font-weight:800;color:var(--blue);background:#EFF6FF;border:1px solid #DBEAFE;border-radius:999px;padding:4px 10px;margin-bottom:12px}
+  h1{margin:0;font-size:27px;line-height:1.3;letter-spacing:-.8px;font-weight:800}
+  .lede{margin:9px 0 0;font-size:14px;color:var(--muted);line-height:1.7}
+  .lede b{color:var(--text)}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:24px}
+  @media (min-width:760px){ .grid{grid-template-columns:1fr 1fr;gap:18px} h1{font-size:32px} }
+  .opt{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;box-shadow:0 2px 4px rgba(15,23,42,.03),0 12px 30px rgba(30,64,175,.06);transition:transform .15s ease, box-shadow .15s ease}
+  .opt:hover{transform:translateY(-3px);box-shadow:0 6px 12px rgba(15,23,42,.05),0 20px 44px rgba(30,64,175,.12)}
+  .opt:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  .mock{height:230px;padding:14px 16px;overflow:hidden;position:relative}
+  .opt-body{padding:15px 17px 17px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px;flex:1}
+  .opt-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .opt-head h2{margin:0;font-size:17px;font-weight:800;letter-spacing:-.4px}
+  .opt-head .no{font-size:12px;font-weight:800;color:var(--dim);font-variant-numeric:tabular-nums}
+  .desc{margin:0;font-size:12.5px;line-height:1.65;color:var(--muted)}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto;padding-top:4px}
+  .tags span{font-size:10.5px;font-weight:700;color:#475569;background:#F1F5F9;border-radius:999px;padding:4px 9px}
+  .go{display:inline-flex;align-items:center;gap:4px;margin-top:6px;font-size:12.5px;font-weight:800;color:var(--blue)}
+  .sw{display:inline-flex;gap:4px;vertical-align:middle;margin-left:2px}
+  .sw i{width:12px;height:12px;border-radius:4px;display:inline-block;border:1px solid rgba(15,23,42,.08)}
+  .note{margin-top:26px;padding:14px 16px;background:#fff;border:1px dashed rgba(15,23,42,.16);border-radius:16px;font-size:12px;line-height:1.7;color:var(--muted)}
+  .note b{color:var(--text)}
+  /* ── 목업 공통 ── */
+  .m-line{height:6px;border-radius:999px;background:rgba(15,23,42,.12)}
+  .m-chip{display:inline-block;height:20px;border-radius:999px}
+  .m-card{background:#fff;border-radius:12px;box-shadow:0 2px 8px rgba(15,23,42,.07)}
+  /* 04 */
+  .m04{background:#EEF3FF}
+  .m04 .m-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+  .m04 .m-head b{font-size:13px;letter-spacing:-.4px;color:#0F172A}
+  .m04 .m-head span{width:34px;height:6px;border-radius:999px;background:rgba(15,23,42,.14)}
+  .m04 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .m04 .tl{height:41px;border-radius:10px;border:1px solid;padding:6px 7px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px}
+  .m04 .tl i{width:9px;height:9px;border-radius:3px;display:block}
+  .m04 .tl.s{background:#E4ECFF;border-color:#C9DAFF}.m04 .tl.s i{background:#3B82F6}
+  .m04 .tl.j{background:#F1E7FF;border-color:#DECDFF}.m04 .tl.j i{background:#8B5CF6}
+  .m04 .tl.c{background:#E1F9F0;border-color:#B9EDD9}.m04 .tl.c i{background:#10B981}
+  .m04 .tl.q{background:#FEF8C8;border-color:#F4E68B}.m04 .tl.q i{background:#E0A800}
+  .m04 .tl b{display:block;height:5px;width:56%;border-radius:999px;background:rgba(15,23,42,.4)}
+  .m04 .m-chips{display:flex;gap:5px;margin:9px 0 8px;overflow:hidden}
+  .m04 .m-chip{width:34px;background:#fff;border:1px solid rgba(15,23,42,.14)}
+  .m04 .m-chip.on{background:#3B63F6;border-color:transparent}
+  .m04 .m-card{height:44px;margin-bottom:5px;display:flex;align-items:center;justify-content:space-between;padding:0 9px;border:1px solid rgba(15,23,42,.05)}
+  .m04 .m-card .m-line{width:58%;background:rgba(15,23,42,.22)}
+  .m04 .m-pill{width:30px;height:16px;border-radius:999px;background:#3B63F6}
+  /* 07 */
+  .m07{background:#F3F6FE;padding:0}
+  .m07 .hero{background:linear-gradient(180deg,#1A45C4,#1D4ED8);padding:12px 16px 18px;color:#fff}
+  .m07 .hero .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+  .m07 .hero .row b{font-size:12px}
+  .m07 .hero .row span{width:30px;height:5px;border-radius:999px;background:rgba(255,255,255,.6)}
+  .m07 .hero .t1{width:54%;height:9px;border-radius:4px;background:#fff;margin-bottom:4px}
+  .m07 .hero .t2{width:82%;height:9px;border-radius:4px;background:#fff;margin-bottom:9px}
+  .m07 .hero .sb{height:26px;border-radius:8px;background:#fff;margin-bottom:7px}
+  .m07 .hero .chips{display:flex;gap:5px}
+  .m07 .hero .chips span{width:28px;height:14px;border-radius:999px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.25)}
+  .m07 .hero .chips span.on{background:#fff}
+  .m07 .sheet{background:#F3F6FE;border-radius:14px 14px 0 0;margin-top:-8px;padding:10px 14px 0;position:relative}
+  .m07 .m-card{height:68px;padding:8px 9px;margin-bottom:6px}
+  .m07 .m-card .tg{display:flex;gap:4px;margin:6px 0}
+  .m07 .m-card .tg span{width:22px;height:9px;border-radius:999px}
+  .m07 .m-card .tg .b{background:#3B82F6}.m07 .m-card .tg .g{background:#22C55E}.m07 .m-card .tg .p{background:#EC4899}
+  .m07 .m-card .num{width:34px;height:11px;border-radius:4px;background:#1D4ED8}
+  .m07 .m-card .m-line{width:76%;margin-top:5px;background:rgba(15,23,42,.12)}
+  /* 11 */
+  .m11{background:#fff}
+  .m11 .m-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .m11 .m-head b{font-size:13px;color:#1E293B}
+  .m11 .m-head span{width:34px;height:6px;border-radius:999px;background:rgba(15,23,42,.14)}
+  .m11 .hl{width:62%;height:10px;border-radius:4px;background:#1E293B;margin-bottom:4px}
+  .m11 .hl.s{width:46%}
+  .m11 .sb{height:24px;border-radius:8px;border:1px solid #CBD5E1;margin:8px 0}
+  .m11 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:10px}
+  .m11 .tiles div{height:42px;border-radius:8px;border:1px solid #E4E9F1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+  .m11 .tiles i{width:10px;height:10px;border-radius:3px;background:#4C6B9A;display:block}
+  .m11 .tiles b{width:18px;height:4px;border-radius:999px;background:rgba(15,23,42,.35)}
+  .m11 .tiles div.on{border-color:rgba(59,130,246,.35);background:#EFF6FF}.m11 .tiles div.on i{background:#3B82F6}
+  .m11 .m-card{height:46px;border:1px solid #E4E9F1;padding:8px 9px;margin-bottom:5px;display:flex;justify-content:space-between;gap:8px;box-shadow:none}
+  .m11 .m-card .l{flex:1}
+  .m11 .m-card .m-line{width:66%;background:rgba(15,23,42,.22);margin-bottom:5px}
+  .m11 .m-card .m-line.s{width:86%;background:rgba(15,23,42,.1)}
+  .m11 .m-card .pill{width:26px;height:14px;border-radius:999px;background:#3B82F6;flex:0 0 auto}
+  /* 14 */
+  .m14{background:#F8FAFC}
+  .m14 .m-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .m14 .m-head b{font-size:13px;color:#0F172A}
+  .m14 .m-head span{width:34px;height:6px;border-radius:999px;background:rgba(15,23,42,.14)}
+  .m14 .hl{width:62%;height:10px;border-radius:4px;background:#0F172A;margin-bottom:8px}
+  .m14 .sb{height:24px;border-radius:8px;border:1px solid #CBD5E1;background:#fff;margin-bottom:8px}
+  .m14 .dash{background:#fff;border:1px solid #E7ECF3;border-radius:10px;padding:9px;margin-bottom:8px}
+  .m14 .dash .tab{display:inline-block;width:58px;height:14px;border-radius:999px;background:#EFF6FF;border:1px solid #DBEAFE;margin-bottom:6px}
+  .m14 .dash .m-line{width:58%;background:rgba(15,23,42,.22);margin-bottom:8px}
+  .m14 .dash .sl{position:relative;height:4px;border-radius:999px;background:#CBD5E1;margin:3px 0 8px}
+  .m14 .dash .sl::before{content:"";position:absolute;left:0;top:0;height:4px;width:60%;border-radius:999px;background:#2563EB}
+  .m14 .dash .sl::after{content:"";position:absolute;left:calc(60% - 7px);top:-5px;width:14px;height:14px;border-radius:50%;background:#fff;border:1px solid #CBD5E1;box-shadow:0 1px 3px rgba(15,23,42,.2)}
+  .m14 .dash .cta{height:20px;border-radius:7px;background:#2563EB}
+  .m14 .m-card{height:36px;border:1px solid #E7ECF3;padding:6px 9px;display:flex;justify-content:space-between;align-items:center;box-shadow:none;margin-bottom:5px}
+  .m14 .m-card .m-line{width:54%;background:rgba(15,23,42,.2)}
+  .m14 .m-card .pill{width:24px;height:13px;border-radius:999px;background:#2563EB}
+  .dots{display:inline-flex;gap:3px;margin-left:6px;vertical-align:middle}
+  .dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(15,23,42,.08)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="../"><img src="../icons/icon-192.png" alt="" aria-hidden="true" /><span>입시한입</span></a>
+    <a class="site" href="../../">운영 사이트 보기</a>
+  </div>
+
+  <span class="eyebrow">임시 미리보기 · 2026.12.29</span>
+  <h1>디자인 시안 4종 — 아이폰에서 눌러보고 1개 골라줘</h1>
+  <p class="lede">보내준 시안 사진 4장을 <b>색·버튼 위치·헤더·카드 배치까지</b> 그대로 옮기고, 실제 입시한입 데이터로 검색·필터·라이트/다크·슬라이더가 진짜로 동작하게 만들었어. 카드를 누르면 각 미리보기로 들어가고, 각 화면 위에 <b>04 | 07 | 11 | 14</b> 전환 바가 있어서 바로 바꿔가며 볼 수 있어.</p>
+
+  <div class="grid">
+    <a class="opt" href="04-bento/">
+      <div class="mock m04" aria-hidden="true">
+        <div class="m-head"><b>입시한입</b><span></span></div>
+        <div class="tiles">
+          <div class="tl s"><i></i><b></b></div>
+          <div class="tl j"><i></i><b></b></div>
+          <div class="tl c"><i></i><b></b></div>
+          <div class="tl q"><i></i><b></b></div>
+        </div>
+        <div class="m-chips"><span class="m-chip on"></span><span class="m-chip"></span><span class="m-chip"></span><span class="m-chip"></span><span class="m-chip"></span></div>
+        <div class="m-card"><span class="m-line"></span><span class="m-pill"></span></div>
+        <div class="m-card"><span class="m-line"></span><span class="m-pill"></span></div>
+      </div>
+      <div class="opt-body">
+        <div class="opt-head"><h2>04. 벤토 그리드</h2><span class="no">04</span></div>
+        <p class="desc">소프트 블루 바탕에 2×2 파스텔 타일(수시·정시·계산기·검색)과 가로 스크롤 필터 칩, 화이트 리스트 카드. 가장 부드럽고 캐주얼한 느낌.
+          <span class="sw"><i style="background:#EEF3FF"></i><i style="background:#8B5CF6"></i><i style="background:#10B981"></i><i style="background:#FDE047"></i></span></p>
+        <div class="tags"><span>2×2 벤토 타일</span><span>대학 칩 필터</span><span>D-day 배지</span><span>타일→검색·계산기</span></div>
+        <span class="go">04 벤토 그리드 열어보기 →</span>
+      </div>
+    </a>
+
+    <a class="opt" href="07-cobalt/">
+      <div class="mock m07" aria-hidden="true">
+        <div class="hero">
+          <div class="row"><b>입시한입</b><span></span></div>
+          <div class="t1"></div><div class="t2"></div>
+          <div class="sb"></div>
+          <div class="chips"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="sheet">
+          <div class="m-card">
+            <div class="m-line"></div>
+            <div class="tg"><span class="b"></span><span class="g"></span><span class="p"></span></div>
+            <div class="num"></div>
+            <div class="m-line"></div>
+          </div>
+        </div>
+      </div>
+      <div class="opt-body">
+        <div class="opt-head"><h2>07. 다이내믹 코발트</h2><span class="no">07</span></div>
+        <p class="desc">상단부터 검색창·퀵필터까지 풀블리드 코발트 블루. 흰색 둥근 시트 위에 컬러 태그(가군·나군·다군 / 전형)와 실제 70% 컷 수치를 강조한 카드.
+          <span class="sw"><i style="background:#1D4ED8"></i><i style="background:#F59E0B"></i><i style="background:#FFFFFF"></i></span></p>
+        <div class="tags"><span>코발트 히어로</span><span>컬러 태그 배지</span><span>70% 컷 수치</span><span>원서 시작·마감</span></div>
+        <span class="go">07 다이내믹 코발트 열어보기 →</span>
+      </div>
+    </a>
+
+    <a class="opt" href="11-fintech/">
+      <div class="mock m11" aria-hidden="true">
+        <div class="m-head"><b>입시한입</b><span></span></div>
+        <div class="hl"></div><div class="hl s"></div>
+        <div class="sb"></div>
+        <div class="tiles">
+          <div><i></i><b></b></div>
+          <div class="on"><i></i><b></b></div>
+          <div><i></i><b></b></div>
+          <div><i></i><b></b></div>
+        </div>
+        <div class="m-card"><div class="l"><div class="m-line"></div><div class="m-line s"></div></div><span class="pill"></span></div>
+        <div class="m-card"><div class="l"><div class="m-line"></div><div class="m-line s"></div></div><span class="pill"></span></div>
+      </div>
+      <div class="opt-body">
+        <div class="opt-head"><h2>11. 스마트 핀테크 플랫</h2><span class="no">11</span></div>
+        <p class="desc">화이트 플랫 배경에 로열 블루 포인트. 얇은 테두리 검색창과 4열 아이콘 타일(정시·수시·편입·대학원)이 필터 역할을 하고, 깔끔한 카드가 이어져.
+          <span class="sw"><i style="background:#FFFFFF"></i><i style="background:#3B82F6"></i><i style="background:#1E293B"></i></span></p>
+        <div class="tags"><span>4열 아이콘 타일</span><span>단색 블루 배지</span><span>전체 보기 펼침</span><span>헤드라인 전환</span></div>
+        <span class="go">11 스마트 핀테크 플랫 열어보기 →</span>
+      </div>
+    </a>
+
+    <a class="opt" href="14-dashboard/">
+      <div class="mock m14" aria-hidden="true">
+        <div class="m-head"><b>입시한입</b><span></span></div>
+        <div class="hl"></div>
+        <div class="sb"></div>
+        <div class="dash">
+          <div class="tab"></div>
+          <div class="m-line"></div>
+          <div class="sl"></div>
+          <div class="cta"></div>
+        </div>
+        <div class="m-card"><span class="m-line"></span><span class="pill"></span></div>
+        <div class="m-card"><span class="m-line"></span><span class="pill"></span></div>
+      </div>
+      <div class="opt-body">
+        <div class="opt-head"><h2>14. 하이브리드 대시보드</h2><span class="no">14</span></div>
+        <p class="desc">소프트 그레이 배경에 비비드 블루. 상단 카드에서 <b>백분위/내신 탭 + 슬라이더</b>를 움직이면 실제 70% 컷 기준으로 아래 대학 목록이 실시간으로 바뀌어.
+          <span class="sw"><i style="background:#F8FAFC"></i><i style="background:#2563EB"></i><i style="background:#64748B"></i></span></p>
+        <div class="tags"><span>백분위·내신 탭</span><span>실시간 슬라이더</span><span>안정·적정·소신 배지</span><span>파란 CTA</span></div>
+        <span class="go">14 하이브리드 대시보드 열어보기 →</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="note">
+    <b>참고</b> — 이 미리보기는 <code>/preview/</code> 폴더 안에만 만든 독립 페이지라서 운영 사이트(대문·정시·수시·편입·대학원)는 바뀌지 않았어. 데이터는 실제 운영 데이터의 스냅샷(정시 197개 중 15개 대학, 수시 196개 중 15개 대학, 편입 29개 대학 전체, 대학원 22개 대학 전체)이고, 70% 컷은 2026학년도 대입정보포털 어디가 공시 기준 참고용이야. 선택한 1종만 남기고 <code>/preview/</code>는 나중에 통째로 지우면 돼.
+  </div>
+</div>
+</body>
+</html>

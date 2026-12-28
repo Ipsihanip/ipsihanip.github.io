@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>07. 다이내믹 코발트 — 입시한입 디자인 미리보기</title>
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#1D4ED8" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<script>try{var t=localStorage.getItem('hanip-preview-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="p07">
+<nav class="pv-bar" aria-label="미리보기 전환">
+  <span class="pv-tag">미리보기</span>
+  <div class="pv-links">
+    <a href="../04-bento/">04</a>
+    <a href="./" aria-current="page">07</a>
+    <a href="../11-fintech/">11</a>
+    <a href="../14-dashboard/">14</a>
+  </div>
+  <a class="pv-hub" href="../">허브</a>
+</nav>
+
+<div class="app">
+  <header class="hero">
+    <div class="top">
+      <a class="brand" href="./" aria-label="입시한입"><img class="brand-ic" src="../../icons/icon-192.png" alt="" aria-hidden="true" width="26" height="26" /><span>입시한입</span></a>
+      <div class="theme-toggle" role="group" aria-label="화면 테마 선택">
+        <button type="button" data-theme-set="light" aria-label="라이트 모드" aria-pressed="true" title="라이트 모드">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.5 1.5M16.9 16.9l1.5 1.5M18.4 5.6l-1.5 1.5M7.1 16.9l-1.5 1.5"/></svg>
+        </button>
+        <button type="button" data-theme-set="dark" aria-label="다크 모드" aria-pressed="false" title="다크 모드">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 0 1 9.4 3.8a6.8 6.8 0 1 0 10.8 10.8Z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <h1>2027학년도<br>대학별 수시·정시 모집요강 한 곳에</h1>
+
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4.2 4.2"/></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="대학명·학과·전형 검색" aria-label="대학명, 학과, 전형 검색" />
+      <button type="button" class="clear" id="qClear" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+
+    <div class="hero-chips" id="chips" role="tablist" aria-label="전형 구분">
+      <button type="button" class="hchip" data-key="all" role="tab" aria-selected="true">전체</button>
+      <button type="button" class="hchip" data-key="jeongsi" role="tab" aria-selected="false">정시</button>
+      <button type="button" class="hchip" data-key="susi" role="tab" aria-selected="false">수시</button>
+      <button type="button" class="hchip" data-key="transfer" role="tab" aria-selected="false">편입</button>
+      <button type="button" class="hchip" data-key="graduate" role="tab" aria-selected="false">대학원</button>
+    </div>
+  </header>
+
+  <main class="sheet-main">
+    <div class="list-meta">
+      <span id="count" aria-live="polite"></span>
+      <span class="meta-note">한국시간 기준</span>
+    </div>
+    <section class="list" id="list" aria-live="polite"></section>
+    <button type="button" class="more" id="more" hidden>더 보기</button>
+    <p class="foot-note" id="footNote"></p>
+  </main>
+</div>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
