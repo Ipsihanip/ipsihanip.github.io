@@ -18,6 +18,7 @@
   var vbandWrap = document.getElementById("dept-band-filters");
   var scoreSum = document.getElementById("score-sum");
   var legendEl = document.getElementById("legend");
+  var resetBtn = document.getElementById("filter-reset");
   var seSubjEl = document.getElementById("se-subj");
   var seSumEl = document.getElementById("se-sum");
   var seNEl = document.getElementById("se-n");
@@ -767,8 +768,17 @@
     scoreSum.innerHTML = parts.join("<br>");
   }
 
+  function filtersActive() {
+    return !!(state.q.trim() || state.type !== "전체" || state.region !== "전체" ||
+      state.cat !== "전체" || state.band !== "전체" || state.vband !== "전체");
+  }
+  function syncResetUI() {
+    if (resetBtn) resetBtn.hidden = !filtersActive();
+  }
+
   function render() {
     if (!state.ready) return;
+    syncResetUI();
     var rows = filtered();
     var q2 = state.q.trim().toLowerCase();
     var deptN = 0;
@@ -793,7 +803,8 @@
       listEl.innerHTML = '<div class="empty"><b>해당하는 대학이 없어요</b>' +
         (state.q.trim()
           ? "다른 대학명이나 키워드로 검색해 보세요.<br>새 대학은 쇼츠가 올라오면 계속 추가됩니다."
-          : (state.grade != null ? "등급을 조금 낮추거나 다른 구간·전형을 선택해 보세요.<br>입결이 공개되지 않은 대학은 ‘입결 데이터 미등록’으로 표시됩니다." : "이 전형으로 등록된 대학이 아직 없습니다.")) + "</div>";
+          : (state.grade != null ? "등급을 조금 낮추거나 다른 구간·전형을 선택해 보세요.<br>입결이 공개되지 않은 대학은 ‘입결 데이터 미등록’으로 표시됩니다." : "이 전형으로 등록된 대학이 아직 없습니다.")) +
+        (filtersActive() ? '<br><button type="button" class="chip" data-reset-filters>검색·필터 초기화</button>' : "") + "</div>";
       return;
     }
     listEl.innerHTML = rows.map(card).join("");
@@ -929,15 +940,74 @@
     state.open = {};
     clearEl.classList.toggle("show", !!qEl.value);
     clearTimeout(t);
-    t = setTimeout(render, 90);
+    t = setTimeout(function () { render(); syncUrl(); }, 90);
   });
   clearEl.addEventListener("click", function () {
     clearFocus();
-    qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); qEl.focus(); render();
+    qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); qEl.focus(); render(); syncUrl();
   });
   qEl.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { clearFocus(); qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); render(); }
+    if (e.key === "Escape") { clearFocus(); qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); render(); syncUrl(); }
   });
+
+  // ── 검색·필터 초기화 · 인기 검색어 · '/' 검색 단축키 · ?q= 검색어 ──
+  function resetAllFilters() {
+    clearFocus();
+    qEl.value = ""; state.q = ""; state.open = {};
+    if (clearEl) clearEl.classList.remove("show");
+    state.type = "전체"; state.region = "전체"; state.cat = "전체"; state.sort = "추천순";
+    state.band = "전체"; state.vband = "전체";
+    ["type", "region", "cat", "sort", "band", "vband"].forEach(function (a) {
+      Array.prototype.forEach.call(document.querySelectorAll(".chip[data-" + a + "]"), function (c) {
+        c.setAttribute("aria-pressed", String(c.dataset[a] === state[a]));
+      });
+    });
+    updateScoreUI(); render(); syncUrl();
+  }
+  if (resetBtn) resetBtn.addEventListener("click", resetAllFilters);
+  document.addEventListener("click", function (e) {
+    var k = e.target.closest ? e.target.closest("[data-kw]") : null;
+    if (k) {
+      clearFocus();
+      qEl.value = k.getAttribute("data-kw");
+      state.q = qEl.value; state.open = {};
+      clearEl.classList.toggle("show", true);
+      render(); syncUrl();
+      return;
+    }
+    var r = e.target.closest ? e.target.closest("[data-reset-filters]") : null;
+    if (r) resetAllFilters();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+    var t2 = e.target || {};
+    var tag = (t2.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || tag === "select" || t2.isContentEditable) return;
+    e.preventDefault();
+    qEl.focus();
+    if (qEl.select) qEl.select();
+  });
+  function applyQParam() {
+    var qv = null;
+    try { qv = new URLSearchParams(location.search).get("q"); } catch (e) { return false; }
+    if (qv == null) return false;
+    qv = qv.trim();
+    if (!qv) return false;
+    qEl.value = qv;
+    state.q = qv;
+    if (clearEl) clearEl.classList.add("show");
+    return true;
+  }
+  function syncUrl() {
+    if (!window.history || !history.replaceState) return;
+    try {
+      var sp = new URLSearchParams(location.search);
+      if (state.q.trim()) sp.set("q", state.q.trim()); else sp.delete("q");
+      if (state.focusUid) sp.set("u", state.focusUid); else sp.delete("u");
+      var qs = sp.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    } catch (e) {}
+  }
 
   // ── 테마 ──
   var THEME_KEY = "susihanip-theme";
@@ -1001,7 +1071,7 @@
       state.open = {};
       state.focusUid = null;
       note.remove();
-      render();
+      render(); syncUrl();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
     return uid;
@@ -1037,11 +1107,34 @@
         d.length === 3 ? d[0] + "." + Number(d[1]) + "." + Number(d[2]) : data.updated;
     }
     updateScoreUI();
+    var qParam = applyQParam();
     var uidParam = applyUParam();
     render();
-    scrollToUParam(uidParam);
+    if (qParam) {
+      var stEl = document.getElementById("search-top");
+      if (stEl && stEl.scrollIntoView) stEl.scrollIntoView({ block: "start" });
+    } else {
+      scrollToUParam(uidParam);
+    }
   }).catch(function () {
     listEl.innerHTML = '<div class="empty"><b>목록을 불러오지 못했어요</b>' +
       "잠시 후 새로고침해 주세요. 계속 안 되면 수시한입 채널에 알려 주세요.</div>";
   });
+
+  // ── 맨 위로 버튼(긴 목록 접근성) ──
+  var toTop = document.createElement("button");
+  toTop.type = "button";
+  toTop.className = "to-top";
+  toTop.setAttribute("aria-label", "페이지 맨 위로");
+  toTop.textContent = "↑ 맨 위로";
+  document.body.appendChild(toTop);
+  var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  });
+  var topShown = false;
+  window.addEventListener("scroll", function () {
+    var on = (window.pageYOffset || document.documentElement.scrollTop || 0) > 700;
+    if (on !== topShown) { topShown = on; toTop.classList.toggle("show", on); }
+  }, { passive: true });
 })();

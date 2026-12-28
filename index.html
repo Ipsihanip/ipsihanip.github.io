@@ -36,7 +36,8 @@
   gtag('js', new Date());
   gtag('config', 'G-MZ5B4J0HXY');
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"입시한입","alternateName":["정시한입","수시한입"],"url":"https://ipsihanip.github.io/","inLanguage":"ko","description":"정시·수시·편입·대학원 입시 정보를 한 곳에서 모은 입시한입 통합 사이트"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"입시한입","alternateName":["정시한입","수시한입"],"url":"https://ipsihanip.github.io/","inLanguage":"ko","description":"정시·수시·편입·대학원 입시 정보를 한 곳에서 모은 입시한입 통합 사이트","dateModified":"2026-12-28","sameAs":["https://www.youtube.com/@jeongsihanip","https://www.youtube.com/@susihanip"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"입시한입 — 정시·수시·편입·대학원 2027 대입 정보 대문","url":"https://ipsihanip.github.io/","inLanguage":"ko","dateModified":"2026-12-28","isPartOf":{"@type":"WebSite","name":"입시한입","url":"https://ipsihanip.github.io/"},"about":{"@type":"Thing","name":"2027학년도 대학 입시 정보"},"publisher":{"@type":"Organization","name":"입시한입","url":"https://ipsihanip.github.io/","sameAs":["https://www.youtube.com/@jeongsihanip","https://www.youtube.com/@susihanip"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SiteNavigationElement","name":["정시","수시","편입","대학원"],"url":["https://ipsihanip.github.io/jeongsi/","https://ipsihanip.github.io/susi/","https://ipsihanip.github.io/transfer/","https://ipsihanip.github.io/graduate/"]}</script>
 </head>
 <body>
@@ -107,11 +108,35 @@
     </a>
   </nav>
 
+  <form class="home-search" id="home-search" role="search" aria-label="대학·학과 검색">
+    <label class="hs-label" for="hs-q">대학·학과 검색</label>
+    <div class="hs-row">
+      <input id="hs-q" name="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="예: 서울대, 컴퓨터, 건국대 경영" aria-label="대학명 또는 학과명 검색" />
+      <button type="submit" class="hs-btn">정시에서 찾기</button>
+      <button type="button" class="hs-btn" id="hs-susi">수시에서 찾기</button>
+    </div>
+    <div class="hs-kw" role="group" aria-label="인기 검색어">
+      <span>인기</span>
+      <button type="button" data-hskw="서울대">서울대</button>
+      <button type="button" data-hskw="건국대">건국대</button>
+      <button type="button" data-hskw="컴퓨터">컴퓨터</button>
+      <button type="button" data-hskw="간호">간호</button>
+      <button type="button" data-hskw="의예">의예</button>
+      <button type="button" data-hskw="경영">경영</button>
+    </div>
+  </form>
+
   <nav class="quick" aria-label="정적 안내 페이지 바로가기">
     <b>바로가기</b>
     <a href="/jeongsi/schedule.html">2027 정시 원서접수 일정·마감 시간</a>
     <a href="/jeongsi/score-85.html">백분위별 갈 수 있는 대학</a>
     <a href="/susi/suneung.html">2027 수시 수능최저학력기준</a>
+  </nav>
+  <nav class="quick calc-quick" aria-label="성적·수능최저 계산기 바로가기">
+    <b>계산기</b>
+    <a href="/jeongsi/#calculator">정시 백분위 계산기</a>
+    <a href="/susi/#calculator">수시 내신 판정</a>
+    <a href="/susi/suneung.html#calc">수능최저 조합 계산기</a>
   </nav>
 </main>
 
@@ -159,6 +184,25 @@
     var t=b.getAttribute('data-theme-set');
     apply(t);
     try{ localStorage.setItem(KEY,t); }catch(e){}
+  });
+})();
+(function(){
+  var form=document.getElementById('home-search');
+  if(!form) return;
+  var q=document.getElementById('hs-q');
+  function go(site){
+    var v=(q.value||'').trim();
+    if(!v){ q.focus(); return; }
+    location.href='/'+site+'/?q='+encodeURIComponent(v);
+  }
+  form.addEventListener('submit',function(e){ e.preventDefault(); go('jeongsi'); });
+  var sb=document.getElementById('hs-susi');
+  if(sb) sb.addEventListener('click',function(){ go('susi'); });
+  form.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('[data-hskw]'):null;
+    if(!b) return;
+    q.value=b.getAttribute('data-hskw');
+    q.focus();
   });
 })();
 </script>

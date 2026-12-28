@@ -122,8 +122,17 @@ footer a{color:var(--muted);text-decoration:none}
   th,td{padding:6px 5px}
   table{font-size:11px}
 }
+/* 기능·접근성 보강(건너뛰기 · 포커스 · 구역 이동 · 맨 위로) */
+.skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--panel);border:1px solid var(--line2);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main [id]{scroll-margin-top:66px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.chips a{text-decoration:none;font-size:11.5px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--body);background:var(--panel)}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.to-top.show{display:inline-flex}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "한국침례신학대학교 2027 수시 모집요강", "url": "https://ipsihanip.github.io/susi/u/chimrye.html", "description": "한국침례신학대학교 2027학년도 수시 모집요강 요약 — 전형 학생부교과·실기, 수시 217명 · 2027학년도 총 232명 중, 교과 70% 컷 4등급. 학과(모집단위) 4곳의 전형·모집인원·내신 70% 컷과 수능최저학력기준을 한눈에 정리했습니다. (수시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}, "about": {"@type": "CollegeOrUniversity", "name": "한국침례신학대학교"}, "dateModified": "2026-12-27"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "한국침례신학대학교 2027 수시 모집요강", "url": "https://ipsihanip.github.io/susi/u/chimrye.html", "description": "한국침례신학대학교 2027학년도 수시 모집요강 요약 — 전형 학생부교과·실기, 수시 217명 · 2027학년도 총 232명 중, 교과 70% 컷 4등급. 학과(모집단위) 4곳의 전형·모집인원·내신 70% 컷과 수능최저학력기준을 한눈에 정리했습니다. (수시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}, "about": {"@type": "CollegeOrUniversity", "name": "한국침례신학대학교"}, "dateModified": "2026-12-28"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "수시한입", "item": "https://ipsihanip.github.io/susi/"}, {"@type": "ListItem", "position": 2, "name": "한국침례신학대학교 2027 수시 모집요강", "item": "https://ipsihanip.github.io/susi/u/chimrye.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "한국침례신학대학교 2027 수시 원서접수 기간은?", "acceptedAnswer": {"@type": "Answer", "text": "2027학년도 한국침례신학대학교 수시 원서접수 일정은 ‘2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)’입니다. 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요."}}, {"@type": "Question", "name": "한국침례신학대학교 2026 수시 학생부교과 70% 컷은?", "acceptedAnswer": {"@type": "Answer", "text": "2026학년도 학생부교과 최종등록자 70% 컷 중위는 4등급(공개 모집단위 1.5~6, 4개)입니다. 전년도 70% 컷 기준 참고용입니다."}}, {"@type": "Question", "name": "한국침례신학대학교 2027 수시 모집인원은?", "acceptedAnswer": {"@type": "Answer", "text": "한국침례신학대학교의 2027학년도 수시 모집인원은 ‘수시 217명 · 2027학년도 총 232명 중’입니다. 최종 모집인원은 입학처 공지에서 확인하세요."}}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -136,6 +145,7 @@ footer a{color:var(--muted);text-decoration:none}
 </script>
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="https://ipsihanip.github.io/susi/" aria-label="수시한입 홈으로">
@@ -147,11 +157,17 @@ footer a{color:var(--muted);text-decoration:none}
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <p class="crumb"><a href="https://ipsihanip.github.io/susi/">수시한입</a> <span>›</span> <a href="https://ipsihanip.github.io/susi/">대학별 수시모집요강</a> <span>›</span> <span>한국침례신학대학교</span></p>
   <h1>한국침례신학대학교 2027 수시 모집요강</h1>
   <p class="sub">대전 유성캠퍼스 · 지방 · 교과 189 · 실기 24 · 기타 4</p>
   <div class="badges"><span class="badge">학생부교과</span><span class="badge">실기</span><span class="badge">지방</span><span class="badge">대전 유성캠퍼스</span><span class="badge">교과 70% 컷 4등급</span></div>
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#summary">핵심 요약</a>
+    <a href="#depts">학과별 전형·70% 컷</a>
+    <a href="#faq">FAQ</a>
+    <a href="#official">공식 자료</a>
+  </nav>
 
   <div class="cta">
     <a class="btn primary" href="https://ipsihanip.github.io/susi/?u=chimrye">내 점수로 소신·적정 계산하기 →</a>
@@ -159,13 +175,13 @@ footer a{color:var(--muted);text-decoration:none}
   </div>
   <div class="cta hub-links"><a class="btn ghost" href="/susi/suneung.html">🎯 2027 수시 수능최저학력기준 대학별 정리</a></div>
 
-  <section class="card">
+  <section class="card" id="summary">
     <h2>한국침례신학대학교 수시 모집요강 핵심 요약</h2>
     <dl class="facts"><div class="fact"><dt>전형</dt><dd>학생부교과 · 실기</dd></div><div class="fact"><dt>모집인원</dt><dd>수시 217명 · 2027학년도 총 232명 중</dd></div><div class="fact"><dt>원서접수</dt><dd>2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)</dd></div><div class="fact"><dt>전형 요약</dt><dd>교과 189 · 실기 24 · 기타 4</dd></div><div class="fact"><dt>캠퍼스</dt><dd>대전 유성캠퍼스</dd></div></dl>
     <div style="margin-top:11px"><p class="cutline"><span>학생부교과 70% 컷 <b>4</b>등급 (1.5~6 · 4개)</span></p></div>
   </section>
 
-  <section class="card">
+  <section class="card" id="depts">
     <h2>학과(모집단위)별 전형 · 70% 컷</h2>
     <table><caption>한국침례신학대학교 학과(모집단위)별 전형·70% 컷 — 2026학년도 수시 최종등록자 기준(어디가 공시). ‘〃’는 바로 위 학과와 같은 모집단위입니다.</caption><thead><tr><th style="width:36%">모집단위</th><th style="width:16%">계열</th><th style="width:29%">전형</th><th style="width:19%">70% 컷</th></tr></thead><tbody><tr class="grp"><td class="name">음악학부</td><td class="cat">예체능</td><td class="tk">학생부교과위주(농어촌학생전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과위주장애인등대상자전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과위주(기독교인전형)</td><td class="n">1.5</td></tr><tr class="grp"><td class="name">인문사회과학부</td><td class="cat">이공계</td><td class="tk">학생부교과위주(농어촌학생전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과위주장애인등대상자전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과위주(기독교인전형)</td><td class="n">6</td></tr><tr class="grp"><td class="name">신학부</td><td class="cat">문과</td><td class="tk">학생부교과위주(농어촌학생전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과위주장애인등대상자전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과위주(기독교인전형)</td><td class="n">3</td></tr><tr class="grp"><td class="name">사범학부</td><td class="cat">사범·교육</td><td class="tk">학생부교과위주장애인등대상자전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과위주(기독교인전형)</td><td class="n">5</td></tr></tbody></table><p class="note">※ 이 대학은 2026학년도 정시 입시결과(70% 컷)가 공개되지 않아 모집단위 이름만 표시합니다.</p>
     <p class="note">학과 4곳 · 전형 11개를 정리했습니다.</p>
@@ -173,9 +189,9 @@ footer a{color:var(--muted);text-decoration:none}
 
   <section class="card"><h2>수능최저학력기준</h2><p class="empty">어디가 공시 전형별 주요사항에 수능최저 정보가 없습니다. 일부 전형은 수능최저를 적용하지 않거나, 요강 원문 확인이 필요합니다.</p></section>
 
-  <section class="card faq"><h2>자주 묻는 질문 (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Q. 한국침례신학대학교 2027 수시 원서접수 기간은?</h3><p class="faq-a">2027학년도 한국침례신학대학교 수시 원서접수 일정은 ‘2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)’입니다. 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 한국침례신학대학교 2026 수시 학생부교과 70% 컷은?</h3><p class="faq-a">2026학년도 학생부교과 최종등록자 70% 컷 중위는 4등급(공개 모집단위 1.5~6, 4개)입니다. 전년도 70% 컷 기준 참고용입니다.</p></div><div class="faq-item"><h3 class="faq-q">Q. 한국침례신학대학교 2027 수시 모집인원은?</h3><p class="faq-a">한국침례신학대학교의 2027학년도 수시 모집인원은 ‘수시 217명 · 2027학년도 총 232명 중’입니다. 최종 모집인원은 입학처 공지에서 확인하세요.</p></div><p class="note">위 답변은 이 페이지에 정리한 공개 자료 기준이며, 최종 확인은 대학 입학처 모집요강 원문에서 하세요.</p></section>
+  <section class="card faq" id="faq"><h2>자주 묻는 질문 (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Q. 한국침례신학대학교 2027 수시 원서접수 기간은?</h3><p class="faq-a">2027학년도 한국침례신학대학교 수시 원서접수 일정은 ‘2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)’입니다. 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 한국침례신학대학교 2026 수시 학생부교과 70% 컷은?</h3><p class="faq-a">2026학년도 학생부교과 최종등록자 70% 컷 중위는 4등급(공개 모집단위 1.5~6, 4개)입니다. 전년도 70% 컷 기준 참고용입니다.</p></div><div class="faq-item"><h3 class="faq-q">Q. 한국침례신학대학교 2027 수시 모집인원은?</h3><p class="faq-a">한국침례신학대학교의 2027학년도 수시 모집인원은 ‘수시 217명 · 2027학년도 총 232명 중’입니다. 최종 모집인원은 입학처 공지에서 확인하세요.</p></div><p class="note">위 답변은 이 페이지에 정리한 공개 자료 기준이며, 최종 확인은 대학 입학처 모집요강 원문에서 하세요.</p></section>
 
-  <section class="card">
+  <section class="card" id="official">
     <h2>공식 자료 · 원문 확인</h2>
     <div class="links"><a href="https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&amp;searchSyr=2027&amp;unvCd=0000182" target="_blank" rel="noopener nofollow"><span>🏛️ 입학처 공지 · 모집요강 안내</span><span class="k">공식 원문</span></a></div>
     <p class="note">요강 PDF는 복제·재배포하지 않고 대학 입학처 원본 링크로만 연결합니다.</p>
@@ -191,7 +207,7 @@ footer a{color:var(--muted);text-decoration:none}
 </main>
 
 <footer class="wrap">
-  <p>수시한입(@susihanip) · 대학별 2027 수시모집요강 · 기준일 2026-12-27</p>
+  <p>수시한입(@susihanip) · 대학별 2027 수시모집요강 · 기준일 2026-12-28</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 전형 평가기준 및 전년도 결과공개, 각 대학 입학처 공지. 본 사이트는 대학 공식 사이트가 아니며, 대학 로고·요강 PDF를 사용하지 않습니다.</p>
   <p><a href="https://ipsihanip.github.io/susi/">수시한입 홈</a> · <a href="https://ipsihanip.github.io/">입시한입 대문</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>
@@ -236,6 +252,13 @@ footer a{color:var(--muted);text-decoration:none}
       navigator.clipboard.writeText(url).then(done, fallback);
     } else { fallback(); }
   });
+})();
+(function () {
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
+  document.body.appendChild(b);
+  b.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  window.addEventListener("scroll", function () { b.classList.toggle("show", (window.pageYOffset || 0) > 700); }, { passive: true });
 })();
 </script>
 </body>

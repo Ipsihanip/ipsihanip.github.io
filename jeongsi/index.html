@@ -682,9 +682,28 @@
     margin-left:auto;font-family:inherit;font-size:11.5px;font-weight:800;cursor:pointer;
     color:var(--on-accent);background:var(--accent);border:0;border-radius:999px;padding:6px 12px;
   }
+
+  /* ── 기능·접근성 보강(건너뛰기 · 포커스 · 맨 위로 · 인기 검색 · 자료 기준) ── */
+  .skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--card-bg);border:1px solid var(--line-soft);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+  .skip:focus{left:12px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  #calculator,#search-top,#list{scroll-margin-top:calc(var(--header-h, 60px) + 12px)}
+  .src-line{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted);padding-left:10px;border-left:3px solid var(--accent-line)}
+  .src-line b{color:var(--text-body)}
+  .kw-label{flex:0 0 auto;align-self:center;font-size:11px;font-weight:800;color:var(--dim);margin-right:2px}
+  .filters.kw-filters .chip{font-size:11.5px;padding:6px 11px}
+  .filters.filter-reset-row{margin-top:8px}
+  .chip.filter-reset{font-size:11.5px;padding:6px 12px;color:var(--accent-ink);border-color:var(--accent-line);background:var(--accent-soft)}
+  .empty .chip{margin-top:10px}
+  .to-top{position:fixed;right:14px;bottom:calc(64px + env(safe-area-inset-bottom, 0px));z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--card-bg);border:1px solid var(--line-soft);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+  .to-top.show{display:inline-flex}
+  @media (min-width:701px){ .to-top{right:22px;bottom:22px} }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "2027 정시모집요강 모음 | 정시한입", "url": "https://ipsihanip.github.io/jeongsi/", "description": "197개 대학 2027학년도 정시모집요강·학과별 70% 컷·내 수능 백분위로 소신·적정 판정", "inLanguage": "ko", "dateModified": "2026-12-28", "isPartOf": {"@type": "WebSite", "name": "입시한입", "url": "https://ipsihanip.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "입시한입", "item": "https://ipsihanip.github.io/"}, {"@type": "ListItem", "position": 2, "name": "정시한입 2027 정시모집요강", "item": "https://ipsihanip.github.io/jeongsi/"}]}</script>
 </head>
 <body>
+<a class="skip" href="#list">대학 목록으로 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="./" aria-label="정시한입 2027 정시모집요강 모음 홈">
@@ -730,12 +749,15 @@
     <span class="stat">정시한입 <b>@jeongsihanip</b></span>
   </div>
   <div class="hub-shortcuts">
+    <a class="hub-link" href="#calculator"><span aria-hidden="true">🧮</span> 내 성적 계산기</a>
+    <a class="hub-link" href="#search-top"><span aria-hidden="true">🔎</span> 대학·학과 검색</a>
     <a class="hub-link" href="/jeongsi/schedule.html"><span aria-hidden="true">📅</span> 2027 정시 원서접수 일정·마감 시간</a>
     <a class="hub-link" href="/jeongsi/score-85.html"><span aria-hidden="true">🎯</span> 백분위별 갈 수 있는 대학</a>
   </div>
+  <p class="src-line">자료 기준 — 모집요강 <b>2027학년도</b> 각 대학 입학처 · 입결 <b>2026학년도</b> 최종등록자 70% 컷(대입정보포털 ‘어디가’) · 수능 환산 <b>2027 예상 등급컷</b>(EBSi) · <b>참고용</b>, 최종 확인은 입학처 요강</p>
 </div>
 
-<section class="score-card" aria-labelledby="score-title">
+<section class="score-card" id="calculator" aria-labelledby="score-title">
   <div class="score-head">
     <h2 id="score-title">내 수능 성적으로 대학 추리기</h2>
     <span class="score-tag">2027 예상 등급컷 + 2026 70% 컷</span>
@@ -831,7 +853,7 @@
     <button class="chip" type="button" data-vband="소신" aria-pressed="false">소신 학과</button>
     <button class="chip" type="button" data-vband="어려움" aria-pressed="false">어려움 학과</button>
   </div>
-  <p class="score-sum" id="score-sum" hidden></p>
+  <p class="score-sum" id="score-sum" role="status" aria-live="polite" hidden></p>
   <p class="score-note">공개된 <b>2027 수능 예상 등급컷 기반 근사 환산</b> 및 <b>전년도 70% 컷 기준 참고용 결과</b>입니다. 대학별 반영비율·변환표준점수·영어 가감점에 따라 달라지므로 반드시 입학처·어디가에서 확인하세요.</p>
   <details class="cut-table" id="cut-table">
     <summary>적용한 2027 예상 등급컷 표 보기</summary>
@@ -839,11 +861,20 @@
   </details>
 </section>
 
-<div class="wrap controls">
+<div class="wrap controls" id="search-top">
   <div class="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="대학·학과 검색 (예: 서울대, 컴퓨터, 간호)" aria-label="대학명 또는 학과명 검색" />
+    <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" aria-keyshortcuts="/" title="‘/’ 키로 검색창에 바로 입력" placeholder="대학·학과 검색 (예: 서울대, 컴퓨터, 서울대 경영)" aria-label="대학명 또는 학과명 검색" aria-controls="list" />
     <button class="clear" id="clear" type="button" aria-label="검색어 지우기">✕</button>
+  </div>
+  <div class="filters kw-filters" role="group" aria-label="인기 검색어">
+    <span class="kw-label">인기 검색</span>
+    <button class="chip" type="button" data-kw="서울대">서울대</button>
+    <button class="chip" type="button" data-kw="건국대">건국대</button>
+    <button class="chip" type="button" data-kw="컴퓨터">컴퓨터</button>
+    <button class="chip" type="button" data-kw="간호">간호</button>
+    <button class="chip" type="button" data-kw="의예">의예</button>
+    <button class="chip" type="button" data-kw="경영">경영</button>
   </div>
   <div class="filters" role="group" aria-label="모집군 필터">
     <button class="chip" type="button" data-group="전체" aria-pressed="true">전체</button>
@@ -867,12 +898,15 @@
     <button class="chip" type="button" data-cat="a" aria-pressed="false">예체능</button>
     <button class="chip" type="button" data-cat="f" aria-pressed="false">자유전공·융합</button>
   </div>
+  <div class="filters filter-reset-row">
+    <button class="chip filter-reset" type="button" id="filter-reset" hidden>검색·필터 초기화</button>
+  </div>
 </div>
 
 <main class="wrap">
   <p class="result-note" id="result-note">전년도 입결(대교협 ‘어디가’·대학 공개 70% 컷) 기준 참고용이며, 학과·반영비율·변환표준점수·수능최저에 따라 달라집니다. 정확한 지원 가능 여부는 각 대학 입학처 및 대입정보포털(어디가)에서 확인하세요.</p>
   <div class="count-row">
-    <div class="count" id="count" hidden></div>
+    <div class="count" id="count" role="status" aria-live="polite" hidden></div>
     <div class="sort" role="group" aria-label="정렬">
       <button class="chip" type="button" data-sort="추천순" aria-pressed="true">추천순</button>
       <button class="chip" type="button" data-sort="가나다순" aria-pressed="false">가나다순</button>
@@ -950,6 +984,7 @@
   var vbandWrap = document.getElementById("dept-band-filters");
   var scoreSum = document.getElementById("score-sum");
   var legendEl = document.getElementById("legend");
+  var resetBtn = document.getElementById("filter-reset");
   var subjectForm = document.getElementById("subject-form");
   var simpleForm = document.getElementById("simple-form");
   var hintEl = document.getElementById("score-hint");
@@ -1562,8 +1597,17 @@
       (state.inputMode === "subject" ? ' <span style="color:var(--muted)">(국어·수학 각 1, 탐구 각 0.5 가중)</span>' : "");
   }
 
+  function filtersActive() {
+    return !!(state.q.trim() || state.group !== "전체" || state.region !== "전체" ||
+      state.cat !== "전체" || state.band !== "전체" || state.vband !== "전체");
+  }
+  function syncResetUI() {
+    if (resetBtn) resetBtn.hidden = !filtersActive();
+  }
+
   function render() {
     if (!state.ready) return;
+    syncResetUI();
     var rows = filtered();
     var p = effectivePct();
     var q2 = state.q.trim().toLowerCase();
@@ -1589,7 +1633,8 @@
       listEl.innerHTML = '<div class="empty"><b>해당하는 대학이 없어요</b>' +
         (state.q.trim()
           ? "다른 대학명이나 키워드로 검색해 보세요.<br>새 대학은 쇼츠가 올라오면 계속 추가됩니다."
-          : (p != null ? "성적을 조금 낮추거나 다른 구간을 선택해 보세요.<br>입결이 공개되지 않은 대학은 ‘입결 데이터 미등록’으로 표시됩니다." : "이 모집군으로 등록된 대학이 아직 없습니다.")) + "</div>";
+          : (p != null ? "성적을 조금 낮추거나 다른 구간을 선택해 보세요.<br>입결이 공개되지 않은 대학은 ‘입결 데이터 미등록’으로 표시됩니다." : "이 모집군으로 등록된 대학이 아직 없습니다.")) +
+        (filtersActive() ? '<br><button type="button" class="chip" data-reset-filters>검색·필터 초기화</button>' : "") + "</div>";
       return;
     }
     listEl.innerHTML = rows.map(card).join("");
@@ -1848,15 +1893,78 @@
     state.open = {};
     clearEl.classList.toggle("show", !!qEl.value);
     clearTimeout(t);
-    t = setTimeout(render, 90);
+    t = setTimeout(function () { render(); syncUrl(); }, 90);
   });
   clearEl.addEventListener("click", function () {
     clearFocus();
-    qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); qEl.focus(); render();
+    qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); qEl.focus(); render(); syncUrl();
   });
   qEl.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { clearFocus(); qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); render(); }
+    if (e.key === "Escape") { clearFocus(); qEl.value = ""; state.q = ""; state.open = {}; clearEl.classList.remove("show"); render(); syncUrl(); }
   });
+
+  // ── 검색·필터 초기화 · 인기 검색어 · '/' 검색 단축키 · ?q= 검색어 ──
+  function resetAllFilters() {
+    clearFocus();
+    qEl.value = ""; state.q = ""; state.open = {}; state.trackOpen = {};
+    if (clearEl) clearEl.classList.remove("show");
+    state.group = "전체"; state.region = "전체"; state.cat = "전체"; state.sort = "추천순";
+    ["group", "region", "cat", "sort"].forEach(function (a) {
+      Array.prototype.forEach.call(document.querySelectorAll(".chip[data-" + a + "]"), function (c) {
+        c.setAttribute("aria-pressed", String(c.dataset[a] === state[a]));
+      });
+    });
+    resetBand();
+    state.vband = "전체";
+    if (vbandWrap) Array.prototype.forEach.call(vbandWrap.querySelectorAll(".chip"), function (c) {
+      c.setAttribute("aria-pressed", String(c.dataset.vband === "전체"));
+    });
+    updateScoreUI(); render(); syncUrl();
+  }
+  if (resetBtn) resetBtn.addEventListener("click", resetAllFilters);
+  document.addEventListener("click", function (e) {
+    var k = e.target.closest ? e.target.closest("[data-kw]") : null;
+    if (k) {
+      clearFocus();
+      qEl.value = k.getAttribute("data-kw");
+      state.q = qEl.value; state.open = {};
+      clearEl.classList.toggle("show", true);
+      render(); syncUrl();
+      return;
+    }
+    var r = e.target.closest ? e.target.closest("[data-reset-filters]") : null;
+    if (r) resetAllFilters();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+    var t2 = e.target || {};
+    var tag = (t2.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || tag === "select" || t2.isContentEditable) return;
+    e.preventDefault();
+    qEl.focus();
+    if (qEl.select) qEl.select();
+  });
+  function applyQParam() {
+    var qv = null;
+    try { qv = new URLSearchParams(location.search).get("q"); } catch (e) { return false; }
+    if (qv == null) return false;
+    qv = qv.trim();
+    if (!qv) return false;
+    qEl.value = qv;
+    state.q = qv;
+    if (clearEl) clearEl.classList.add("show");
+    return true;
+  }
+  function syncUrl() {
+    if (!window.history || !history.replaceState) return;
+    try {
+      var sp = new URLSearchParams(location.search);
+      if (state.q.trim()) sp.set("q", state.q.trim()); else sp.delete("q");
+      if (state.focusUid) sp.set("u", state.focusUid); else sp.delete("u");
+      var qs = sp.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    } catch (e) {}
+  }
 
   // ── 테마 ──
   // 상단 고정 헤더 높이에 맞춰 검색·필터 영역 sticky offset 동기화
@@ -1946,7 +2054,7 @@
       state.open = {};
       state.focusUid = null;
       note.remove();
-      render();
+      render(); syncUrl();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
@@ -1998,17 +2106,40 @@
     applyScoreParam();
     syncModeUI();
     updateScoreUI();
+    var qParam = applyQParam();
     applyUParam();
     render();
-    scrollToUParam();
+    if (qParam) {
+      var stEl = document.getElementById("search-top");
+      if (stEl && stEl.scrollIntoView) stEl.scrollIntoView({ block: "start" });
+    } else {
+      scrollToUParam();
+    }
   }).catch(function () {
     listEl.innerHTML = '<div class="empty"><b>목록을 불러오지 못했어요</b>' +
       "잠시 후 새로고침해 주세요. 계속 안 되면 정시한입 채널에 알려 주세요.</div>";
   });
+
+  // ── 맨 위로 버튼(긴 목록 접근성) ──
+  var toTop = document.createElement("button");
+  toTop.type = "button";
+  toTop.className = "to-top";
+  toTop.setAttribute("aria-label", "페이지 맨 위로");
+  toTop.textContent = "↑ 맨 위로";
+  document.body.appendChild(toTop);
+  var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  });
+  var topShown = false;
+  window.addEventListener("scroll", function () {
+    var on = (window.pageYOffset || document.documentElement.scrollTop || 0) > 700;
+    if (on !== topShown) { topShown = on; toTop.classList.toggle("show", on); }
+  }, { passive: true });
 })();
 </script>
 <nav class="m-nav" aria-label="빠른 이동">
-  <a class="is-on" href="/jeongsi/">정시</a>
+  <a class="is-on" href="/jeongsi/" aria-current="page">정시</a>
   <a href="/susi/">수시</a>
   <a href="/transfer/">편입</a>
   <a href="/graduate/">대학원</a>

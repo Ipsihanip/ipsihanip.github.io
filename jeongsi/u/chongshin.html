@@ -122,8 +122,17 @@ footer a{color:var(--muted);text-decoration:none}
   th,td{padding:6px 5px}
   table{font-size:11px}
 }
+/* 기능·접근성 보강(건너뛰기 · 포커스 · 구역 이동 · 맨 위로) */
+.skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--panel);border:1px solid var(--line2);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main [id]{scroll-margin-top:66px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.chips a{text-decoration:none;font-size:11.5px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--body);background:var(--panel)}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.to-top.show{display:inline-flex}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "총신대학교 2027 정시 모집요강", "url": "https://ipsihanip.github.io/jeongsi/u/chongshin.html", "description": "총신대학교 2027학년도 정시 모집요강 요약 — 모집군 가군·다군, 정시 정원 내 44명, 2026 정시 70% 컷 중위 76백분위(72~80). 학과(모집단위) 9곳의 전형·모집인원·70% 컷을 한 표에 정리했고, 내 수능 백분위로 소신·적정을 바로 계산할 수 있습니다. (정시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "정시한입", "url": "https://ipsihanip.github.io/jeongsi/"}, "about": {"@type": "CollegeOrUniversity", "name": "총신대학교"}, "dateModified": "2026-12-27"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "총신대학교 2027 정시 모집요강", "url": "https://ipsihanip.github.io/jeongsi/u/chongshin.html", "description": "총신대학교 2027학년도 정시 모집요강 요약 — 모집군 가군·다군, 정시 정원 내 44명, 2026 정시 70% 컷 중위 76백분위(72~80). 학과(모집단위) 9곳의 전형·모집인원·70% 컷을 한 표에 정리했고, 내 수능 백분위로 소신·적정을 바로 계산할 수 있습니다. (정시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "정시한입", "url": "https://ipsihanip.github.io/jeongsi/"}, "about": {"@type": "CollegeOrUniversity", "name": "총신대학교"}, "dateModified": "2026-12-28"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "정시한입", "item": "https://ipsihanip.github.io/jeongsi/"}, {"@type": "ListItem", "position": 2, "name": "총신대학교 2027 정시 모집요강", "item": "https://ipsihanip.github.io/jeongsi/u/chongshin.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "총신대학교 2027 정시 원서접수 기간은?", "acceptedAnswer": {"@type": "Answer", "text": "2027학년도 총신대학교 정시 원서접수 일정은 ‘원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 (유웨이어플라이 · 인터넷 접수만) · 서류 1. 4.~1. 12.(화) 17:00 도착 · 가군 면접 1. 14.(목) · 다군 실기 1. 26.(화) · 최초합격 2. 5.(금) 15:00 · 등록 2. 10.(수)~2. 12.(금) 17:00 · 충원 발표 2. 17.(수) 18:00까지 · 충원 등록마감 2. 18.(목) 22:00’입니다. 마감 시각과 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요."}}, {"@type": "Question", "name": "총신대학교 2027 정시 모집인원은?", "acceptedAnswer": {"@type": "Answer", "text": "총신대학교의 2027학년도 정시 모집인원은 ‘정시 정원 내 44명 (수시 이월 전) = 가군 수능위주 21 (신학과 10 · 아동학과 2 · 역사교육과 3 · 유아교육과 6) + 다군 실기위주 23 (교회음악과: 성악 남·여 4씩 · 피아노 6 · 오르간 3 · 작곡 2 · 지휘 3 · 관현악 1) · 2027 입학정원 307명’입니다(수시 이월 반영 전 값으로, 최종 인원은 입학처 공지에서 확인하세요)."}}, {"@type": "Question", "name": "총신대학교 2026 정시 70% 컷은?", "acceptedAnswer": {"@type": "Answer", "text": "2026학년도 최종등록자 70% 컷 중위는 76백분위(공개 모집단위 72~80, 2개)입니다. 전년도 70% 컷 기준 참고용이며 합격을 보장하지 않습니다."}}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -136,6 +145,7 @@ footer a{color:var(--muted);text-decoration:none}
 </script>
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="https://ipsihanip.github.io/jeongsi/" aria-label="정시한입 홈으로">
@@ -147,11 +157,17 @@ footer a{color:var(--muted);text-decoration:none}
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <p class="crumb"><a href="https://ipsihanip.github.io/jeongsi/">정시한입</a> <span>›</span> <a href="https://ipsihanip.github.io/jeongsi/">대학별 정시모집요강</a> <span>›</span> <span>총신대학교</span></p>
   <h1>총신대학교 2027 정시 모집요강</h1>
   <p class="sub">서울 동작 (사당동 · 사당로 143 · 우 06988) · 단일 캠퍼스(사당캠퍼스) · 7호선 남성역 3번출구 도보 12분 · 서울 · 가군 수능 90%(900점) + 구술면접 10%(100점) · 다군 실기 80%(800점) + 수능 20%(200점) = 총점</p>
   <div class="badges"><span class="badge ga">가군</span><span class="badge da">다군</span><span class="badge">서울</span><span class="badge">서울 동작 (사당동 · 사당로 143 · 우 06988) · 단일 캠퍼스(사당캠퍼스) · 7호선 남성역 3번출구 도보 12분</span><span class="badge">70% 컷 중위 76</span></div>
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#summary">핵심 요약</a>
+    <a href="#depts">학과별 전형·70% 컷</a>
+    <a href="#faq">FAQ</a>
+    <a href="#official">공식 자료</a>
+  </nav>
 
   <div class="cta">
     <a class="btn primary" href="https://ipsihanip.github.io/jeongsi/?u=chongshin">내 점수로 소신·적정 계산하기 →</a>
@@ -159,13 +175,13 @@ footer a{color:var(--muted);text-decoration:none}
   </div>
   <div class="cta hub-links"><a class="btn ghost" href="/jeongsi/schedule.html">📅 2027 정시 원서접수 일정·마감 시간</a><a class="btn ghost" href="/jeongsi/score-80.html">🎯 백분위별 갈 수 있는 대학</a></div>
 
-  <section class="card">
+  <section class="card" id="summary">
     <h2>총신대학교 정시 모집요강 핵심 요약</h2>
     <dl class="facts"><div class="fact"><dt>모집군</dt><dd>가군 · 다군</dd></div><div class="fact"><dt>모집인원</dt><dd>정시 정원 내 44명 (수시 이월 전) = 가군 수능위주 21 (신학과 10 · 아동학과 2 · 역사교육과 3 · 유아교육과 6) + 다군 실기위주 23 (교회음악과: 성악 남·여 4씩 · 피아노 6 · 오르간 3 · 작곡 2 · 지휘 3 · 관현악 1) · 2027 입학정원 307명</dd></div><div class="fact"><dt>원서접수</dt><dd>원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 (유웨이어플라이 · 인터넷 접수만) · 서류 1. 4.~1. 12.(화) 17:00 도착 · 가군 면접 1. 14.(목) · 다군 실기 1. 26.(화) · 최초합격 2. 5.(금) 15:00 · 등록 2. 10.(수)~2. 12.(금) 17:00 · 충원 발표 2. 17.(수) 18:00까지 · 충원 등록마감 2. 18.(목) 22:00</dd></div><div class="fact"><dt>전형 요약</dt><dd>가군 수능 90%(900점) + 구술면접 10%(100점) · 다군 실기 80%(800점) + 수능 20%(200점) = 총점 1,000점 | 가군 국·수 우수 1영역 40 · 영어 30 · 탐구 30(2과목 평균) / 다군 국어 50 · 영어 50 | 영어 1등급 100 → 9등급 0 · 한국사 4등급 0.05 → 9등급 5 감점 | 수능최저 미적용 | 세례 교인 + 담임목사 추천서 필수 | 학교폭력 호수별 최고 90~최저 10점 감점 | 2027: 오르간 실기과제 ③ 오르간 2곡 신설 (2026 ①피아노 2곡·②피아노 1곡과 오르간 1곡)</dd></div><div class="fact"><dt>캠퍼스</dt><dd>서울 동작 (사당동 · 사당로 143 · 우 06988) · 단일 캠퍼스(사당캠퍼스) · 7호선 남성역 3번출구 도보 12분</dd></div></dl>
     <div style="margin-top:11px"><p class="cutline"><span>2026 정시 70% 컷 중위 <b>76</b>백분위</span><span>공개 모집단위 <b>72~80</b> · 2개</span></p></div>
   </section>
 
-  <section class="card">
+  <section class="card" id="depts">
     <h2>학과(모집단위)별 전형 · 70% 컷</h2>
     <table><caption>총신대학교 학과(모집단위)별 전형·70% 컷 — 2026학년도 정시 최종등록자 기준(어디가 공시). ‘〃’는 바로 위 학과와 같은 모집단위입니다.</caption><thead><tr><th style="width:36%">모집단위</th><th style="width:16%">계열</th><th style="width:29%">전형</th><th style="width:19%">70% 컷</th></tr></thead><tbody><tr class="grp"><td class="name">자율전공학부</td><td class="cat">자유전공</td><td class="tk">수능(CS인재)</td><td class="n">미공개</td></tr><tr class="grp"><td class="name">사회복지학과</td><td class="cat">문과</td><td class="tk">수능(CS인재)</td><td class="n">미공개</td></tr><tr class="grp"><td class="name">아동학과</td><td class="cat">문과</td><td class="tk">수능(CS인재)</td><td class="n">미공개</td></tr><tr class="grp"><td class="name">유아교육과</td><td class="cat">사범·교육</td><td class="tk">수능(CS인재)</td><td class="n">80</td></tr><tr class="grp"><td class="name">영어교육과</td><td class="cat">사범·교육</td><td class="tk">수능(CS인재)</td><td class="n">미공개</td></tr><tr class="grp"><td class="name">기독교교육과</td><td class="cat">사범·교육</td><td class="tk">수능(CS인재)</td><td class="n">미공개</td></tr><tr class="grp"><td class="name">역사교육과</td><td class="cat">사범·교육</td><td class="tk">수능(CS인재)</td><td class="n">미공개</td></tr><tr class="grp"><td class="name">신학과</td><td class="cat">문과</td><td class="tk">수능(CS인재)</td><td class="n">72</td></tr><tr class="grp"><td class="name">중독상담학과</td><td class="cat">문과</td><td class="tk">수능(CS인재)</td><td class="n">미공개</td></tr></tbody></table>
     <p class="note">학과 9곳 · 전형 9개를 정리했습니다.</p>
@@ -173,9 +189,9 @@ footer a{color:var(--muted);text-decoration:none}
 
   
 
-  <section class="card faq"><h2>자주 묻는 질문 (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Q. 총신대학교 2027 정시 원서접수 기간은?</h3><p class="faq-a">2027학년도 총신대학교 정시 원서접수 일정은 ‘원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 (유웨이어플라이 · 인터넷 접수만) · 서류 1. 4.~1. 12.(화) 17:00 도착 · 가군 면접 1. 14.(목) · 다군 실기 1. 26.(화) · 최초합격 2. 5.(금) 15:00 · 등록 2. 10.(수)~2. 12.(금) 17:00 · 충원 발표 2. 17.(수) 18:00까지 · 충원 등록마감 2. 18.(목) 22:00’입니다. 마감 시각과 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 총신대학교 2027 정시 모집인원은?</h3><p class="faq-a">총신대학교의 2027학년도 정시 모집인원은 ‘정시 정원 내 44명 (수시 이월 전) = 가군 수능위주 21 (신학과 10 · 아동학과 2 · 역사교육과 3 · 유아교육과 6) + 다군 실기위주 23 (교회음악과: 성악 남·여 4씩 · 피아노 6 · 오르간 3 · 작곡 2 · 지휘 3 · 관현악 1) · 2027 입학정원 307명’입니다(수시 이월 반영 전 값으로, 최종 인원은 입학처 공지에서 확인하세요).</p></div><div class="faq-item"><h3 class="faq-q">Q. 총신대학교 2026 정시 70% 컷은?</h3><p class="faq-a">2026학년도 최종등록자 70% 컷 중위는 76백분위(공개 모집단위 72~80, 2개)입니다. 전년도 70% 컷 기준 참고용이며 합격을 보장하지 않습니다.</p></div><p class="note">위 답변은 이 페이지에 정리한 공개 자료 기준이며, 최종 확인은 대학 입학처 모집요강 원문에서 하세요.</p></section>
+  <section class="card faq" id="faq"><h2>자주 묻는 질문 (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Q. 총신대학교 2027 정시 원서접수 기간은?</h3><p class="faq-a">2027학년도 총신대학교 정시 원서접수 일정은 ‘원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 (유웨이어플라이 · 인터넷 접수만) · 서류 1. 4.~1. 12.(화) 17:00 도착 · 가군 면접 1. 14.(목) · 다군 실기 1. 26.(화) · 최초합격 2. 5.(금) 15:00 · 등록 2. 10.(수)~2. 12.(금) 17:00 · 충원 발표 2. 17.(수) 18:00까지 · 충원 등록마감 2. 18.(목) 22:00’입니다. 마감 시각과 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 총신대학교 2027 정시 모집인원은?</h3><p class="faq-a">총신대학교의 2027학년도 정시 모집인원은 ‘정시 정원 내 44명 (수시 이월 전) = 가군 수능위주 21 (신학과 10 · 아동학과 2 · 역사교육과 3 · 유아교육과 6) + 다군 실기위주 23 (교회음악과: 성악 남·여 4씩 · 피아노 6 · 오르간 3 · 작곡 2 · 지휘 3 · 관현악 1) · 2027 입학정원 307명’입니다(수시 이월 반영 전 값으로, 최종 인원은 입학처 공지에서 확인하세요).</p></div><div class="faq-item"><h3 class="faq-q">Q. 총신대학교 2026 정시 70% 컷은?</h3><p class="faq-a">2026학년도 최종등록자 70% 컷 중위는 76백분위(공개 모집단위 72~80, 2개)입니다. 전년도 70% 컷 기준 참고용이며 합격을 보장하지 않습니다.</p></div><p class="note">위 답변은 이 페이지에 정리한 공개 자료 기준이며, 최종 확인은 대학 입학처 모집요강 원문에서 하세요.</p></section>
 
-  <section class="card">
+  <section class="card" id="official">
     <h2>공식 자료 · 원문 확인</h2>
     <div class="links"><a href="https://admission.csu.ac.kr/?m1=page&amp;menu_id=2849" target="_blank" rel="noopener nofollow"><span>🏛️ 입학처 공지 · 모집요강 안내</span><span class="k">공식 원문</span></a><a href="https://www.csu.ac.kr//api/file/getPdf?path=board%2F202609%2F%2F63ce7d81-278f-40c8-a765-8433064449f2.pdf&amp;destFilename=총신대학교%202027학년도%20정시모집요강(최종).pdf" target="_blank" rel="noopener nofollow"><span>📄 2027 모집요강 PDF (입학처 원본)</span><span class="k">공식 원문</span></a><a href="https://youtube.com/shorts/BM5n8PsF2VY" target="_blank" rel="noopener"><span>▶ 1분 요약 쇼츠로 보기</span><span class="k">@jeongsihanip</span></a></div>
     <p class="note">요강 PDF는 복제·재배포하지 않고 대학 입학처 원본 링크로만 연결합니다.</p>
@@ -191,7 +207,7 @@ footer a{color:var(--muted);text-decoration:none}
 </main>
 
 <footer class="wrap">
-  <p>정시한입(@jeongsihanip) · 대학별 2027 정시모집요강 · 기준일 2026-12-27</p>
+  <p>정시한입(@jeongsihanip) · 대학별 2027 정시모집요강 · 기준일 2026-12-28</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 전형 평가기준 및 전년도 결과공개, 각 대학 입학처 공지. 본 사이트는 대학 공식 사이트가 아니며, 대학 로고·요강 PDF를 사용하지 않습니다.</p>
   <p><a href="https://ipsihanip.github.io/jeongsi/">정시한입 홈</a> · <a href="https://ipsihanip.github.io/">입시한입 대문</a> · <a href="https://www.youtube.com/@jeongsihanip">@jeongsihanip 유튜브</a></p>
 </footer>
@@ -236,6 +252,13 @@ footer a{color:var(--muted);text-decoration:none}
       navigator.clipboard.writeText(url).then(done, fallback);
     } else { fallback(); }
   });
+})();
+(function () {
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
+  document.body.appendChild(b);
+  b.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  window.addEventListener("scroll", function () { b.classList.toggle("show", (window.pageYOffset || 0) > 700); }, { passive: true });
 })();
 </script>
 </body>

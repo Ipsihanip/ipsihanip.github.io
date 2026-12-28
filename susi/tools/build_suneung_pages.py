@@ -182,6 +182,15 @@ footer a{color:var(--muted);text-decoration:none}
   .two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none !important}}
+/* 기능·접근성 보강(건너뛰기 · 포커스 · 구역 이동 · 맨 위로) */
+.skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--panel);border:1px solid var(--line2);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main [id]{scroll-margin-top:66px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.chips a{text-decoration:none;font-size:12px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--body);background:var(--panel)}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.to-top.show{display:inline-flex}
 """
 
 
@@ -229,6 +238,7 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
 </script>
 </head>
 <body data-root="../">
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="/susi/" aria-label="수시한입 홈으로">
@@ -245,7 +255,7 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
     <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 {body}
 </main>
 <footer class="wrap">
@@ -272,6 +282,15 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
     apply(next);
     try {{ localStorage.setItem(KEY, next); }} catch (e) {{}}
   }});
+}})();
+</script>
+<script>
+(function () {{
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
+  document.body.appendChild(b);
+  b.addEventListener("click", function () {{ window.scrollTo({{ top: 0, behavior: "smooth" }}); }});
+  window.addEventListener("scroll", function () {{ b.classList.toggle("show", (window.pageYOffset || 0) > 700); }}, {{ passive: true }});
 }})();
 </script>
 <script src="/susi/suneung-calc.js"></script>
@@ -456,21 +475,29 @@ def build_hub(suneung, unis):
   <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/susi/">수시한입</a> <span>›</span> <span>2027 수시 수능최저학력기준</span></p>
   <h1>2027 수시 수능최저학력기준 대학별 정리</h1>
   <p class="sub">{n_uni}개 대학 · 대입정보포털 ‘어디가’ 2027학년도 전형별 주요사항 · 수시한입 요강 요약 기준 · 정적 정리 페이지</p>
+  <p class="note" style="margin:0 0 10px">자료 기준: 대입정보포털 ‘어디가’ 2027학년도 전형평가기준 「전형별 주요사항」·각 대학 2027 수시모집요강 공지(기준일 {today}) · 참고용, 최종 확인은 입학처 요강</p>
+
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#calc">🧮 수능최저 조합 계산기</a>
+    <a href="#uni-list">대학별 기준 {n_uni}개 대학</a>
+    <a href="#faq">FAQ</a>
+    <a href="#more">함께 보면 좋은 페이지</a>
+  </nav>
 
   [CALC]
 
-  <section class="card">
+  <section class="card" id="uni-list">
     <h2>대학별 수능최저학력기준 ({n_uni}개 대학)</h2>
     <p class="note">표의 칸은 전형 유형별 <b>대표 기준</b>입니다. 같은 대학·전형도 계열·모집단위별로 기준이 다를 수 있고, ‘미적용 전형 있음’은 일부 전형에 수능최저가 없다는 뜻입니다. 대학 이름을 누르면 전체 기준과 그 대학 전용 계산기로 이동합니다.</p>
     {table}
   </section>
 
-  <section class="card">
+  <section class="card" id="faq">
     <h2>자주 묻는 질문 (FAQ)</h2>
     {faq_html}
   </section>
 
-  <section class="card">
+  <section class="card" id="more">
     <h2>함께 보면 좋은 페이지</h2>
     <div class="cta">
       <a class="btn primary" href="/susi/">전체 196개 대학 수시모집요강 보기</a>
@@ -480,7 +507,7 @@ def build_hub(suneung, unis):
   </section>
 
   <p class="disc">{disc}</p>
-""".format(n_uni=len(uids), table=table, faq_html=faq_html,
+""".format(n_uni=len(uids), table=table, faq_html=faq_html, today=TODAY,
            disc=esc("이 페이지는 대입정보포털 ‘어디가’ 2027학년도 전형평가기준 「전형별 주요사항」과 각 대학 2027 수시모집요강 공지를 정리한 참고용 자료입니다. 전형·모집단위·계열별로 기준이 다르며, 탐구 반영 과목 수·영어 감점·한국사 조건은 표시하지 못했으니 최종 확인은 해당 대학 입학처 모집요강 원문에서 하세요. 합격을 보장하지 않습니다."))
     body = body.replace("[CALC]", CALC_HTML)
 
@@ -595,7 +622,13 @@ def build_uni(uid, name, d, unis_count=196):
   <h1>{name} 2027 수시 수능최저학력기준</h1>
   <p class="sub">{name} · 전형 유형별(학생부교과·학생부종합·논술·실기) 수능최저학력기준 · 대입정보포털 ‘어디가’ 전형별 주요사항 기준</p>
 
-  <section class="card">
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#crit-list">수능최저학력기준 전체 보기</a>
+    <a href="#calc">🧮 {name} 수능최저 조합 계산기</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <section class="card" id="crit-list">
     <h2>{name} 수능최저학력기준 전체 보기</h2>
     {blocks}
     <p class="note">공시 자료에는 전형·계열별 대표 기준만 담겨 있습니다. 모집단위별 세부 기준·탐구 반영 과목 수·영어/한국사 조건은 <a href="/susi/u/{uid}.html">{name} 수시 모집요강</a> 또는 입학처 요강 원문에서 확인하세요.</p>
@@ -603,7 +636,7 @@ def build_uni(uid, name, d, unis_count=196):
 
   {calc}
 
-  <section class="card">
+  <section class="card" id="faq">
     <h2>자주 묻는 질문 (FAQ)</h2>
     {faq_html}
   </section>

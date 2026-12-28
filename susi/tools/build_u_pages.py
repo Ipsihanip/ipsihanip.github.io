@@ -190,6 +190,15 @@ footer a{color:var(--muted);text-decoration:none}
   th,td{padding:6px 5px}
   table{font-size:11px}
 }
+/* 기능·접근성 보강(건너뛰기 · 포커스 · 구역 이동 · 맨 위로) */
+.skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--panel);border:1px solid var(--line2);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main [id]{scroll-margin-top:66px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.chips a{text-decoration:none;font-size:11.5px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--body);background:var(--panel)}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.to-top.show{display:inline-flex}
 """
 
 
@@ -550,7 +559,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
     }
 
     faqs = faq_for(cfg, u, st, dept_n, suneung)
-    faq_html = ('<section class="card faq"><h2>자주 묻는 질문 (FAQ)</h2>' +
+    faq_html = ('<section class="card faq" id="faq"><h2>자주 묻는 질문 (FAQ)</h2>' +
                 "".join('<div class="faq-item"><h3 class="faq-q">Q. %s</h3><p class="faq-a">%s</p></div>' % (esc(q), esc(a)) for q, a in faqs) +
                 '<p class="note">위 답변은 이 페이지에 정리한 공개 자료 기준이며, 최종 확인은 대학 입학처 모집요강 원문에서 하세요.</p></section>')
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
@@ -604,6 +613,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 </script>
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="{base}/" aria-label="{brand} 홈으로">
@@ -615,11 +625,17 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <p class="crumb"><a href="{base}/">{brand}</a> <span>›</span> <a href="{base}/">대학별 {modelabel}모집요강</a> <span>›</span> <span>{name}</span></p>
   <h1>{name} 2027 {modelabel} 모집요강</h1>
   <p class="sub">{sub}</p>
   <div class="badges">{badges}</div>
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#summary">핵심 요약</a>
+    <a href="#depts">학과별 전형·70% 컷</a>
+    <a href="#faq">FAQ</a>
+    <a href="#official">공식 자료</a>
+  </nav>
 
   <div class="cta">
     <a class="btn primary" href="{calclink}">내 점수로 소신·적정 계산하기 →</a>
@@ -627,13 +643,13 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
   </div>
   {hublinks}
 
-  <section class="card">
+  <section class="card" id="summary">
     <h2>{name} {modelabel} 모집요강 핵심 요약</h2>
     <dl class="facts">{facts}</dl>
     <div style="margin-top:11px">{cutline}</div>
   </section>
 
-  <section class="card">
+  <section class="card" id="depts">
     <h2>학과(모집단위)별 전형 · 70% 컷</h2>
     {table}
     <p class="note">학과 {deptn}곳 · 전형 {trackn}개를 정리했습니다.</p>
@@ -643,7 +659,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 
   {faq}
 
-  <section class="card">
+  <section class="card" id="official">
     <h2>공식 자료 · 원문 확인</h2>
     <div class="links">{links}</div>
     <p class="note">요강 PDF는 복제·재배포하지 않고 대학 입학처 원본 링크로만 연결합니다.</p>
@@ -704,6 +720,13 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
       navigator.clipboard.writeText(url).then(done, fallback);
     }} else {{ fallback(); }}
   }});
+}})();
+(function () {{
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
+  document.body.appendChild(b);
+  b.addEventListener("click", function () {{ window.scrollTo({{ top: 0, behavior: "smooth" }}); }});
+  window.addEventListener("scroll", function () {{ b.classList.toggle("show", (window.pageYOffset || 0) > 700); }}, {{ passive: true }});
 }})();
 </script>
 </body>

@@ -122,8 +122,17 @@ footer a{color:var(--muted);text-decoration:none}
   th,td{padding:6px 5px}
   table{font-size:11px}
 }
+/* 기능·접근성 보강(건너뛰기 · 포커스 · 구역 이동 · 맨 위로) */
+.skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--panel);border:1px solid var(--line2);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main [id]{scroll-margin-top:66px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.chips a{text-decoration:none;font-size:11.5px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--body);background:var(--panel)}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.to-top.show{display:inline-flex}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "건양대학교 2027 수시 모집요강", "url": "https://ipsihanip.github.io/susi/u/konyang.html", "description": "건양대학교 2027학년도 수시 모집요강 요약 — 전형 학생부교과·학생부종합·실기, 수시 1,627명, 교과 70% 컷 4.84등급 / 종합 70% 컷 4.83등급. 학과(모집단위) 20곳의 전형·모집인원·내신 70% 컷과 수능최저학력기준을 한눈에 정리했습니다. (수시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}, "about": {"@type": "CollegeOrUniversity", "name": "건양대학교"}, "dateModified": "2026-12-27"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "건양대학교 2027 수시 모집요강", "url": "https://ipsihanip.github.io/susi/u/konyang.html", "description": "건양대학교 2027학년도 수시 모집요강 요약 — 전형 학생부교과·학생부종합·실기, 수시 1,627명, 교과 70% 컷 4.84등급 / 종합 70% 컷 4.83등급. 학과(모집단위) 20곳의 전형·모집인원·내신 70% 컷과 수능최저학력기준을 한눈에 정리했습니다. (수시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}, "about": {"@type": "CollegeOrUniversity", "name": "건양대학교"}, "dateModified": "2026-12-28"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "수시한입", "item": "https://ipsihanip.github.io/susi/"}, {"@type": "ListItem", "position": 2, "name": "건양대학교 2027 수시 모집요강", "item": "https://ipsihanip.github.io/susi/u/konyang.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "건양대학교 2027 수시 원서접수 기간은?", "acceptedAnswer": {"@type": "Answer", "text": "2027학년도 건양대학교 수시 원서접수 일정은 ‘원서 2026. 9. 7.(월) ~ 9. 11.(금) 19:00 · 서류 9. 22.(화) 18:00 · 최초합격 10. 26. / 11. 11. / 12. 16.’입니다. 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요."}}, {"@type": "Question", "name": "건양대학교 2027 수시 수능최저학력기준은?", "acceptedAnswer": {"@type": "Answer", "text": "건양대학교 2027학년도 수시 수능최저학력기준은 전형별로 교과 · 의학과 일반[최저] (국·수·영·과탐 2과목 평균 중 3과목) 3합 4, 의학과 지역[최저] 3합 6, 의학과 지역[기초] 3합 7, 의학과 농어촌학생전형[면접] 3합 6 / 미적용: 일반[교과], 지역[교과], 지역[기초](간호학과) 외 | 종합 · 지역의사 의학과 3합 6 / 미적용: 학생부종합 | 실기 · 미적용: 특기자전형, 일반[실기]입니다. 탐구 반영 과목 수·영어·한국사 조건은 입학처 모집요강에서 확인하세요."}}, {"@type": "Question", "name": "건양대학교 2026 수시 학생부교과 70% 컷은?", "acceptedAnswer": {"@type": "Answer", "text": "2026학년도 학생부교과 최종등록자 70% 컷 중위는 4.84등급(공개 모집단위 3.14~6.33, 35개)입니다. 전년도 70% 컷 기준 참고용입니다."}}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -136,6 +145,7 @@ footer a{color:var(--muted);text-decoration:none}
 </script>
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="https://ipsihanip.github.io/susi/" aria-label="수시한입 홈으로">
@@ -147,11 +157,17 @@ footer a{color:var(--muted);text-decoration:none}
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <p class="crumb"><a href="https://ipsihanip.github.io/susi/">수시한입</a> <span>›</span> <a href="https://ipsihanip.github.io/susi/">대학별 수시모집요강</a> <span>›</span> <span>건양대학교</span></p>
   <h1>건양대학교 2027 수시 모집요강</h1>
   <p class="sub">논산 글로컬캠퍼스(충남 논산시 대학로 121) · 대전 메디컬캠퍼스(대전 서구 관저동로 158) · 지방 · 지역의사 전형 신설(의학과 6명·복무형 10년) · 의과대학 직속 데이터의학과 신설 20명 · 채용조건형[계약] 신설 20명(</p>
   <div class="badges"><span class="badge">학생부교과</span><span class="badge">학생부종합</span><span class="badge">실기</span><span class="badge">지방</span><span class="badge">논산 글로컬캠퍼스(충남 논산시 대학로 121) · 대전 메디컬캠퍼스(대전 서구 관저동로 158)</span><span class="badge">교과 70% 컷 4.84등급</span></div>
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#summary">핵심 요약</a>
+    <a href="#depts">학과별 전형·70% 컷</a>
+    <a href="#faq">FAQ</a>
+    <a href="#official">공식 자료</a>
+  </nav>
 
   <div class="cta">
     <a class="btn primary" href="https://ipsihanip.github.io/susi/?u=konyang">내 점수로 소신·적정 계산하기 →</a>
@@ -159,13 +175,13 @@ footer a{color:var(--muted);text-decoration:none}
   </div>
   <div class="cta hub-links"><a class="btn ghost" href="/susi/suneung.html">🎯 2027 수시 수능최저학력기준 대학별 정리</a></div>
 
-  <section class="card">
+  <section class="card" id="summary">
     <h2>건양대학교 수시 모집요강 핵심 요약</h2>
     <dl class="facts"><div class="fact"><dt>전형</dt><dd>학생부교과 · 학생부종합 · 실기</dd></div><div class="fact"><dt>모집인원</dt><dd>수시 1,627명 (정원 내 1,518 · 정원 외 109) — 교과 위주 1,228(일반[교과] 982 · 지역[교과] 163 · 의학과 교과 43 · 군사학 35 · 지역[기초] 5) · 학생부종합 247(241 + 지역의사 6) · 실기·실적 43(특기자 13 · 일반[실기] 30) · 캠퍼스별 메디컬 978 · 글로컬 649 · 정시 117명</dd></div><div class="fact"><dt>원서접수</dt><dd>원서 2026. 9. 7.(월) ~ 9. 11.(금) 19:00 · 서류 9. 22.(화) 18:00 · 최초합격 10. 26. / 11. 11. / 12. 16.</dd></div><div class="fact"><dt>전형 요약</dt><dd>지역의사 전형 신설(의학과 6명·복무형 10년) · 의과대학 직속 데이터의학과 신설 20명 · 채용조건형[계약] 신설 20명(방위산업공학 12·유무인항공 8) | 일반·지역 교과 100%, 학생부종합 서류 100%(면접 미실시), 의학과 지역[면접] 1단계 3배수→80+면접20, 지역의사 1단계 서류 5배수→70+면접30, 군사학 교과70+체력10+면접20 | 수능최저는 의학과만 (일반[최저] 3합4 · 지역[최저] 3합6 · 지역의사·농어촌 3합6 · 지역[기초] 3합7, 국·수·영·과탐 2과목 평균 중 3과목)</dd></div><div class="fact"><dt>캠퍼스</dt><dd>논산 글로컬캠퍼스(충남 논산시 대학로 121) · 대전 메디컬캠퍼스(대전 서구 관저동로 158)</dd></div></dl>
     <div style="margin-top:11px"><p class="cutline"><span>학생부교과 70% 컷 <b>4.84</b>등급 (3.14~6.33 · 35개)</span><span>학생부종합 70% 컷 <b>4.83</b>등급 (4~6.46 · 9개)</span></p></div>
   </section>
 
-  <section class="card">
+  <section class="card" id="depts">
     <h2>학과(모집단위)별 전형 · 70% 컷</h2>
     <table><caption>건양대학교 학과(모집단위)별 전형·70% 컷 — 2026학년도 수시 최종등록자 기준(어디가 공시). ‘〃’는 바로 위 학과와 같은 모집단위입니다.</caption><thead><tr><th style="width:36%">모집단위</th><th style="width:16%">계열</th><th style="width:29%">전형</th><th style="width:19%">70% 컷</th></tr></thead><tbody><tr class="grp"><td class="name">글로벌의료뷰티학전공</td><td class="cat">의약·보건</td><td class="tk">학생부교과(지역인재전형[교과])<span class="sp">특별</span></td><td class="n">4.92</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.95</td></tr><tr class="grp"><td class="name">국방XR학부</td><td class="cat">이공계</td><td class="tk">학생부교과(지역인재전형[교과])<span class="sp">특별</span></td><td class="n">4.6</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.82</td></tr><tr class="grp"><td class="name">국방경찰행정학부</td><td class="cat">이공계</td><td class="tk">학생부교과(지역인재전형[교과])<span class="sp">특별</span></td><td class="n">4.28</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.35</td></tr><tr class="grp"><td class="name">심리상담치료학과</td><td class="cat">문과</td><td class="tk">학생부교과(지역인재전형[교과])<span class="sp">특별</span></td><td class="n">4.37</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(기초생활수급자, 차상위계층, 한부모가족지원대상자전형)<span class="sp">특별</span></td><td class="n">5.38</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">3.65</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">3.71</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">4.81</td></tr><tr class="grp"><td class="name">사회복지학과</td><td class="cat">문과</td><td class="tk">학생부교과(지역인재전형[교과])<span class="sp">특별</span></td><td class="n">5.58</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.46</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">6.46</td></tr><tr class="grp"><td class="name">특수교육과</td><td class="cat">사범·교육</td><td class="tk">학생부교과(지역인재전형[교과])<span class="sp">특별</span></td><td class="n">5.27</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.84</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(특수교육대상자전형)<span class="sp">특별</span></td><td class="n">4.67</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">4</td></tr><tr class="grp"><td class="name">스마트팜학부</td><td class="cat">이공계</td><td class="tk">학생부교과(특성화고교졸업자전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">5.41</td></tr><tr class="grp"><td class="name">ND산업디자인학부</td><td class="cat">예체능</td><td class="tk">학생부교과(특성화고교졸업자전형)<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">미공개</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">5.19</td></tr><tr class="grp"><td class="name">임상의약바이오학과</td><td class="cat">의약·보건</td><td class="tk">학생부교과(기초생활수급자, 차상위계층, 한부모가족지원대상자전형)<span class="sp">특별</span></td><td class="n">3.94</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">4.88</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.7</td></tr><tr class="grp"><td class="name">군사학과</td><td class="cat">문과</td><td class="tk">학생부교과(군사학전형)</td><td class="n">5.46</td></tr><tr class="grp"><td class="name">재난안전소방학전공</td><td class="cat">이공계</td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">5.86</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.84</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">5.98</td></tr><tr class="grp"><td class="name">스포츠의학전공</td><td class="cat">예체능</td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">4.17</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">3.14</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">4.65</td></tr><tr class="grp"><td class="name">유아교육과</td><td class="cat">사범·교육</td><td class="tk">학생부교과(농어촌학생전형[교과])<span class="sp">특별</span></td><td class="n">4.45</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">4.12</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">5.67</td></tr><tr class="grp"><td class="name">스마트보안학과</td><td class="cat">이공계</td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">5.86</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">5.51</td></tr><tr class="grp"><td class="name">유무인항공학과</td><td class="cat">이공계</td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">5.4</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부교과(채용조건형 계약학과전형)</td><td class="n">3.38</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">4.67</td></tr><tr class="grp"><td class="name">국방반도체공학과</td><td class="cat">이공계</td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">6.33</td></tr><tr class="grp"><td class="name">국방산업경영학부</td><td class="cat">이공계</td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">5.84</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">미공개</td></tr><tr class="grp"><td class="name">기업소프트웨어학부</td><td class="cat">이공계</td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">5.17</td></tr><tr><td class="name"><span style="color:var(--dim);font-weight:600">〃</span></td><td class="cat"></td><td class="tk">학생부종합전형</td><td class="n">4.83</td></tr><tr class="grp"><td class="name">식품생명공학과</td><td class="cat">이공계</td><td class="tk">학생부교과(일반학생전형[교과])</td><td class="n">5.69</td></tr><tr class="grp"><td class="name">방위산업공학전공</td><td class="cat">이공계</td><td class="tk">학생부교과(채용조건형 계약학과전형)</td><td class="n">5</td></tr></tbody></table>
     <p class="note">학과 20곳 · 전형 50개를 정리했습니다.</p>
@@ -173,9 +189,9 @@ footer a{color:var(--muted);text-decoration:none}
 
   <section class="card"><h2>수능최저학력기준</h2><p class="cutline">교과 · 의학과 일반[최저] (국·수·영·과탐 2과목 평균 중 3과목) 3합 4, 의학과 지역[최저] 3합 6, 의학과 지역[기초] 3합 7, 의학과 농어촌학생전형[면접] 3합 6 / 미적용: 일반[교과], 지역[교과], 지역[기초](간호학과) 외 | 종합 · 지역의사 의학과 3합 6 / 미적용: 학생부종합 | 실기 · 미적용: 특기자전형, 일반[실기]</p><p class="note">전형·모집단위·계열별로 기준이 달라요. 탐구 반영 과목 수와 영어·한국사 조건은 건양대학교 2027 모집요강 원문에서 확인하세요.</p></section>
 
-  <section class="card faq"><h2>자주 묻는 질문 (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Q. 건양대학교 2027 수시 원서접수 기간은?</h3><p class="faq-a">2027학년도 건양대학교 수시 원서접수 일정은 ‘원서 2026. 9. 7.(월) ~ 9. 11.(금) 19:00 · 서류 9. 22.(화) 18:00 · 최초합격 10. 26. / 11. 11. / 12. 16.’입니다. 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 건양대학교 2027 수시 수능최저학력기준은?</h3><p class="faq-a">건양대학교 2027학년도 수시 수능최저학력기준은 전형별로 교과 · 의학과 일반[최저] (국·수·영·과탐 2과목 평균 중 3과목) 3합 4, 의학과 지역[최저] 3합 6, 의학과 지역[기초] 3합 7, 의학과 농어촌학생전형[면접] 3합 6 / 미적용: 일반[교과], 지역[교과], 지역[기초](간호학과) 외 | 종합 · 지역의사 의학과 3합 6 / 미적용: 학생부종합 | 실기 · 미적용: 특기자전형, 일반[실기]입니다. 탐구 반영 과목 수·영어·한국사 조건은 입학처 모집요강에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 건양대학교 2026 수시 학생부교과 70% 컷은?</h3><p class="faq-a">2026학년도 학생부교과 최종등록자 70% 컷 중위는 4.84등급(공개 모집단위 3.14~6.33, 35개)입니다. 전년도 70% 컷 기준 참고용입니다.</p></div><p class="note">위 답변은 이 페이지에 정리한 공개 자료 기준이며, 최종 확인은 대학 입학처 모집요강 원문에서 하세요.</p></section>
+  <section class="card faq" id="faq"><h2>자주 묻는 질문 (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Q. 건양대학교 2027 수시 원서접수 기간은?</h3><p class="faq-a">2027학년도 건양대학교 수시 원서접수 일정은 ‘원서 2026. 9. 7.(월) ~ 9. 11.(금) 19:00 · 서류 9. 22.(화) 18:00 · 최초합격 10. 26. / 11. 11. / 12. 16.’입니다. 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 건양대학교 2027 수시 수능최저학력기준은?</h3><p class="faq-a">건양대학교 2027학년도 수시 수능최저학력기준은 전형별로 교과 · 의학과 일반[최저] (국·수·영·과탐 2과목 평균 중 3과목) 3합 4, 의학과 지역[최저] 3합 6, 의학과 지역[기초] 3합 7, 의학과 농어촌학생전형[면접] 3합 6 / 미적용: 일반[교과], 지역[교과], 지역[기초](간호학과) 외 | 종합 · 지역의사 의학과 3합 6 / 미적용: 학생부종합 | 실기 · 미적용: 특기자전형, 일반[실기]입니다. 탐구 반영 과목 수·영어·한국사 조건은 입학처 모집요강에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 건양대학교 2026 수시 학생부교과 70% 컷은?</h3><p class="faq-a">2026학년도 학생부교과 최종등록자 70% 컷 중위는 4.84등급(공개 모집단위 3.14~6.33, 35개)입니다. 전년도 70% 컷 기준 참고용입니다.</p></div><p class="note">위 답변은 이 페이지에 정리한 공개 자료 기준이며, 최종 확인은 대학 입학처 모집요강 원문에서 하세요.</p></section>
 
-  <section class="card">
+  <section class="card" id="official">
     <h2>공식 자료 · 원문 확인</h2>
     <div class="links"><a href="https://ipsi.konyang.ac.kr/cop/bbs/BBSMSTR_000000000615/selectBoardArticle.do?nttId=289297" target="_blank" rel="noopener nofollow"><span>🏛️ 입학처 공지 · 모집요강 안내</span><span class="k">공식 원문</span></a><a href="https://kychrge.konyang.ac.kr/prog/info/ipsi/sub01_01/susi/list.do" target="_blank" rel="noopener nofollow"><span>📄 2027 모집요강 PDF (입학처 원본)</span><span class="k">공식 원문</span></a><a href="https://youtube.com/shorts/hoIgxCuOP0s" target="_blank" rel="noopener"><span>▶ 1분 요약 쇼츠로 보기</span><span class="k">@susihanip</span></a></div>
     <p class="note">요강 PDF는 복제·재배포하지 않고 대학 입학처 원본 링크로만 연결합니다.</p>
@@ -191,7 +207,7 @@ footer a{color:var(--muted);text-decoration:none}
 </main>
 
 <footer class="wrap">
-  <p>수시한입(@susihanip) · 대학별 2027 수시모집요강 · 기준일 2026-12-27</p>
+  <p>수시한입(@susihanip) · 대학별 2027 수시모집요강 · 기준일 2026-12-28</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 전형 평가기준 및 전년도 결과공개, 각 대학 입학처 공지. 본 사이트는 대학 공식 사이트가 아니며, 대학 로고·요강 PDF를 사용하지 않습니다.</p>
   <p><a href="https://ipsihanip.github.io/susi/">수시한입 홈</a> · <a href="https://ipsihanip.github.io/">입시한입 대문</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>
@@ -236,6 +252,13 @@ footer a{color:var(--muted);text-decoration:none}
       navigator.clipboard.writeText(url).then(done, fallback);
     } else { fallback(); }
   });
+})();
+(function () {
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
+  document.body.appendChild(b);
+  b.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  window.addEventListener("scroll", function () { b.classList.toggle("show", (window.pageYOffset || 0) > 700); }, { passive: true });
 })();
 </script>
 </body>

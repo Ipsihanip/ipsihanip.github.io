@@ -191,6 +191,13 @@ footer a{color:var(--muted);text-decoration:none}
   .col-gap{margin-bottom:14px}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none !important}}
+/* 기능·접근성 보강(건너뛰기 · 포커스 · 구역 이동 · 맨 위로) */
+.skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--panel);border:1px solid var(--line2);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main [id]{scroll-margin-top:66px}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.to-top.show{display:inline-flex}
 """
 
 
@@ -238,6 +245,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
 </script>
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="/jeongsi/" aria-label="정시한입 홈으로">
@@ -254,7 +262,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
     <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 {body}
 </main>
 <footer class="wrap">
@@ -282,6 +290,13 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
     apply(next);
     try {{ localStorage.setItem(KEY, next); }} catch (e) {{}}
   }});
+}})();
+(function () {{
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
+  document.body.appendChild(b);
+  b.addEventListener("click", function () {{ window.scrollTo({{ top: 0, behavior: "smooth" }}); }});
+  window.addEventListener("scroll", function () {{ b.classList.toggle("show", (window.pageYOffset || 0) > 700); }}, {{ passive: true }});
 }})();
 </script>
 </body>
@@ -452,7 +467,17 @@ def build_schedule(unis):
   <h1>2027 정시 원서접수 일정·마감 시간</h1>
   <p class="sub">197개 대학 2027 정시모집요강 정리 기준 · 대부분의 대학이 <b>1월 4일(월) 시작 ~ 1월 7일(목) 마감</b></p>
 
-  <div class="hero-box">⏰ 2027 정시 원서접수 시작 <b>2027.1.4(월)</b> · 기준일 {today} <b>{dday}</b></div>
+  <div class="hero-box" id="dday-box" data-start="2027-01-04T09:00:00+09:00" data-end="2027-01-07T23:59:00+09:00"><span id="dday-status">⏰ 2027 정시 원서접수</span> <b>2027.1.4(월) ~ 1.7(목)</b> · <span id="dday-text">기준일 {today} <b>{dday}</b></span></div>
+  <p class="note" style="margin:0 0 10px">자료 기준: 2027학년도 정시모집요강·각 대학 입학처 원서접수 공지(기준일 {today}) · 날짜 표시는 지금 보고 있는 날짜를 기준으로 자동 계산됩니다.</p>
+
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#end6">1.6(수) 마감 {n_end6}곳</a>
+    <a href="#start4">1.4(월) 시작 {n_start4}곳</a>
+    <a href="#start5">1.5(화) 시작 {n_start5}곳</a>
+    <a href="#notime">마감 시각 상이 {n_notime}곳</a>
+    <a href="#missing">일정 미표기 {n_missing}곳</a>
+    <a href="#faq">FAQ</a>
+  </nav>
 
   <div class="stat-grid">
     <div class="stat"><span class="k">1.4(월) 시작</span><span class="v">{n_start4}<small>곳</small></span></div>
@@ -461,35 +486,35 @@ def build_schedule(unis):
     <div class="stat"><span class="k">1.7(목) 마감</span><span class="v">{n_end7}<small>곳</small></span></div>
   </div>
 
-  <section class="card">
+  <section class="card" id="end6">
     <h2>⚠️ 1월 6일(수)에 먼저 마감하는 {n_end6}곳</h2>
     {end6_html}
     <p class="note">이 6곳은 다른 대학보다 하루 먼저 마감합니다. 마감 시각은 대학마다 다르니 꼭 확인하세요.</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="start4">
     <h2>1월 4일(월) 시작 · 1월 7일(목) 마감 대학 {n_start4}곳</h2>
     {tbl_start4}
     <p class="note">마감 시각이 ‘시각 미표기’인 대학은 모집요강에 마감 시각이 ‘대학별 상이’로만 안내된 곳입니다. 입학처 요강에서 확인하세요.</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="start5">
     <h2>1월 5일(화) 시작 대학 {n_start5}곳</h2>
     {tbl_start5}
   </section>
 
-  <details class="card">
+  <details class="card" id="notime">
     <summary>마감 시각이 대학별로 다른 곳 ({n_notime}곳) 보기</summary>
     {notime_html}
   </details>
 
-  <details class="card">
+  <details class="card" id="missing">
     <summary>원서접수 일정이 표기되지 않은 대학 ({n_missing}곳) 보기</summary>
     {missing_html}
     <p class="note">공개 데이터에 원서접수 일정이 표기되지 않은 대학입니다. 각 대학 입학처 모집요강에서 확인하세요.</p>
   </details>
 
-  <section class="card">
+  <section class="card" id="faq">
     <h2>자주 묻는 질문 (FAQ)</h2>
     {faq_html}
   </section>
@@ -505,6 +530,27 @@ def build_schedule(unis):
   </section>
 
   <p class="disc">{disc}</p>
+  <script>
+  (function () {{
+    var box = document.getElementById("dday-box");
+    if (!box) return;
+    var start = new Date(box.getAttribute("data-start"));
+    var end = new Date(box.getAttribute("data-end"));
+    var now = new Date(), DAY = 86400000;
+    var st = document.getElementById("dday-status"), tx = document.getElementById("dday-text");
+    function kst(d) {{ return new Intl.DateTimeFormat("ko-KR", {{ timeZone: "Asia/Seoul", month: "long", day: "numeric" }}).format(d); }}
+    if (now < start) {{
+      st.textContent = "⏰ 2027 정시 원서접수 · 접수 시작 전";
+      tx.innerHTML = "지금 " + kst(now) + " 기준 · 접수 시작까지 <b>D-" + Math.ceil((start - now) / DAY) + "</b>";
+    }} else if (now <= end) {{
+      st.textContent = "⏰ 2027 정시 원서접수 · 접수 기간";
+      tx.innerHTML = "지금 " + kst(now) + " 기준 · <b>1.7(목) 마감</b> (대학별 마감 시각은 아래 표 참조)";
+    }} else {{
+      st.textContent = "⏰ 2027 정시 원서접수 · 마감";
+      tx.innerHTML = "지금 " + kst(now) + " 기준 · 2027 정시 원서접수가 마감되었습니다";
+    }}
+  }})();
+  </script>
 """.format(today=TODAY, dday=dday, n_start4=len(start4), n_start5=len(start5), n_end6=len(end6), n_end7=len(end7),
            end6_html=end6_html, tbl_start4=sched_table(start4, "1월 4일(월) 시작 대학 — 마감이 빠른 순 정렬"),
            tbl_start5=sched_table(start5, "1월 5일(화) 시작 대학"),

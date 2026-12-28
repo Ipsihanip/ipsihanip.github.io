@@ -126,8 +126,17 @@ footer a{color:var(--muted);text-decoration:none}
   .two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none !important}}
+/* 기능·접근성 보강(건너뛰기 · 포커스 · 구역 이동 · 맨 위로) */
+.skip{position:absolute;left:-9999px;top:12px;z-index:60;background:var(--panel);border:1px solid var(--line2);padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--text)}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main [id]{scroll-margin-top:66px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.chips a{text-decoration:none;font-size:12px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--body);background:var(--panel)}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.to-top.show{display:inline-flex}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "가천대학교 2027 수시 수능최저학력기준", "url": "https://ipsihanip.github.io/susi/suneung/gachon.html", "inLanguage": "ko", "dateModified": "2026-12-27", "about": {"@type": "CollegeOrUniversity", "name": "가천대학교"}, "description": "가천대학교 2027학년도 수시모집 전형 유형별 수능최저학력기준 정리와 조합 계산기.", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "가천대학교 2027 수시 수능최저학력기준", "url": "https://ipsihanip.github.io/susi/suneung/gachon.html", "inLanguage": "ko", "dateModified": "2026-12-28", "about": {"@type": "CollegeOrUniversity", "name": "가천대학교"}, "description": "가천대학교 2027학년도 수시모집 전형 유형별 수능최저학력기준 정리와 조합 계산기.", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "입시한입", "item": "https://ipsihanip.github.io/"}, {"@type": "ListItem", "position": 2, "name": "수시한입", "item": "https://ipsihanip.github.io/susi/"}, {"@type": "ListItem", "position": 3, "name": "2027 수시 수능최저학력기준", "item": "https://ipsihanip.github.io/susi/suneung.html"}, {"@type": "ListItem", "position": 4, "name": "가천대학교", "item": "https://ipsihanip.github.io/susi/suneung/gachon.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "가천대학교 2027 수시 수능최저학력기준은?", "acceptedAnswer": {"@type": "Answer", "text": "가천대학교 2027학년도 수시 수능최저학력기준은 전형 유형별로 다음과 같습니다. 학생부교과: 2개 영역 합 6(학생부우수자 인문·자연) / 2개 영역 합 5(학생부우수자 바이오로직스학과) / 1등급 3개 이상(학생부우수자 의예과) / 1등급 2개 이상(학생부우수자 한의예과) / 3개 영역 합 5(학생부우수자 약학과) / 1등급 3개 이상(지역의사선발 의예과) / 3개 영역 합 4(농어촌(교과) 의예과) / 1등급 2개 이상(농어촌(교과) 한의예과) / 3개 영역 합 6(농어촌(교과) 약학과); 학생부종합: 1등급 3개 이상(가천의약학 의예과) / 3개 영역 합 5(가천의약학 약학과) / 3개 영역 합 6(교육기회균형 약학과); 논술: 3등급 1개 이상(논술 인문·자연(의·한의·약학·바이오로…) / 2개 영역 합 5(논술 바이오로직스학과) / 1등급 3개 이상(논술 의예과) / 1등급 2개 이상(논술 한의예과) / 3개 영역 합 5(논술 약학과). 전형·모집단위별로 기준이 다를 수 있으니 입학처 모집요강 원문에서 확인하세요."}}, {"@type": "Question", "name": "가천대학교 수시 중 수능최저를 적용하지 않는 전형이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 대입정보포털 어디가 공시 기준으로 지역균형, 특성화고교, 가천바람개비, 기회균형(약학과 외), 농어촌(종합), 특성화고졸재직자, 조기취업형계약학과. 전형은 수능최저학력기준을 적용하지 않습니다."}}, {"@type": "Question", "name": "가천대학교 수시 수능최저에 수학 필수·한국사 같은 추가 조건이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "공시된 기준에는 수학 필수·국·수 중 1개 포함·한국사 등급 조건이 표시되어 있지 않습니다. 다만 탐구 반영 과목 수와 영어·한국사 조건은 요강 원문에서 꼭 확인하세요."}}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -140,6 +149,7 @@ footer a{color:var(--muted);text-decoration:none}
 </script>
 </head>
 <body data-root="../">
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="/susi/" aria-label="수시한입 홈으로">
@@ -156,13 +166,19 @@ footer a{color:var(--muted);text-decoration:none}
     <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 
   <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/susi/">수시한입</a> <span>›</span> <a href="/susi/suneung.html">수능최저학력기준</a> <span>›</span> <span>가천대학교</span></p>
   <h1>가천대학교 2027 수시 수능최저학력기준</h1>
   <p class="sub">가천대학교 · 전형 유형별(학생부교과·학생부종합·논술·실기) 수능최저학력기준 · 대입정보포털 ‘어디가’ 전형별 주요사항 기준</p>
 
-  <section class="card">
+  <nav class="chips" aria-label="이 페이지 구역 바로가기">
+    <a href="#crit-list">수능최저학력기준 전체 보기</a>
+    <a href="#calc">🧮 가천대학교 수능최저 조합 계산기</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <section class="card" id="crit-list">
     <h2>가천대학교 수능최저학력기준 전체 보기</h2>
     <h3>학생부교과</h3><div class="tbl"><table><thead><tr><th>전형·구분</th><th>수능최저학력기준</th></tr></thead><tbody><tr><td>학생부우수자 인문·자연</td><td>2개 영역 합 6(학생부우수자 인문·자연)</td></tr><tr><td>학생부우수자 바이오로직스학과</td><td>2개 영역 합 5(학생부우수자 바이오로직스학과)</td></tr><tr><td>학생부우수자 의예과</td><td>1등급 3개 이상(학생부우수자 의예과)</td></tr><tr><td>학생부우수자 한의예과</td><td>1등급 2개 이상(학생부우수자 한의예과)</td></tr><tr><td>학생부우수자 약학과</td><td>3개 영역 합 5(학생부우수자 약학과)</td></tr><tr><td>지역의사선발 의예과</td><td>1등급 3개 이상(지역의사선발 의예과)</td></tr><tr><td>농어촌(교과) 의예과</td><td>3개 영역 합 4(농어촌(교과) 의예과)</td></tr><tr><td>농어촌(교과) 한의예과</td><td>1등급 2개 이상(농어촌(교과) 한의예과)</td></tr><tr><td>농어촌(교과) 약학과</td><td>3개 영역 합 6(농어촌(교과) 약학과)</td></tr></tbody></table></div><p class="note" style="margin-top:8px"><b>수능최저 미적용 전형</b> — <span class="chip none">지역균형</span><span class="chip none">특성화고교</span></p><h3>학생부종합</h3><div class="tbl"><table><thead><tr><th>전형·구분</th><th>수능최저학력기준</th></tr></thead><tbody><tr><td>가천의약학 의예과</td><td>1등급 3개 이상(가천의약학 의예과)</td></tr><tr><td>가천의약학 약학과</td><td>3개 영역 합 5(가천의약학 약학과)</td></tr><tr><td>교육기회균형 약학과</td><td>3개 영역 합 6(교육기회균형 약학과)</td></tr></tbody></table></div><p class="note" style="margin-top:8px"><b>수능최저 미적용 전형</b> — <span class="chip none">가천바람개비</span><span class="chip none">기회균형(약학과 외)</span><span class="chip none">농어촌(종합)</span><span class="chip none">특성화고졸재직자</span><span class="chip none">조기취업형계약학과</span></p><h3>논술</h3><div class="tbl"><table><thead><tr><th>전형·구분</th><th>수능최저학력기준</th></tr></thead><tbody><tr><td>논술 인문·자연(의·한의·약학·바이오로직스 제외)</td><td>3등급 1개 이상(논술 인문·자연(의·한의·약학·바이오로…)</td></tr><tr><td>논술 바이오로직스학과</td><td>2개 영역 합 5(논술 바이오로직스학과)</td></tr><tr><td>논술 의예과</td><td>1등급 3개 이상(논술 의예과)</td></tr><tr><td>논술 한의예과</td><td>1등급 2개 이상(논술 한의예과)</td></tr><tr><td>논술 약학과</td><td>3개 영역 합 5(논술 약학과)</td></tr></tbody></table></div>
     <p class="note">공시 자료에는 전형·계열별 대표 기준만 담겨 있습니다. 모집단위별 세부 기준·탐구 반영 과목 수·영어/한국사 조건은 <a href="/susi/u/gachon.html">가천대학교 수시 모집요강</a> 또는 입학처 요강 원문에서 확인하세요.</p>
@@ -185,7 +201,7 @@ footer a{color:var(--muted);text-decoration:none}
 </section>
 
 
-  <section class="card">
+  <section class="card" id="faq">
     <h2>자주 묻는 질문 (FAQ)</h2>
     <div class="faq-item"><h3 class="faq-q">Q. 가천대학교 2027 수시 수능최저학력기준은?</h3><p class="faq-a">가천대학교 2027학년도 수시 수능최저학력기준은 전형 유형별로 다음과 같습니다. 학생부교과: 2개 영역 합 6(학생부우수자 인문·자연) / 2개 영역 합 5(학생부우수자 바이오로직스학과) / 1등급 3개 이상(학생부우수자 의예과) / 1등급 2개 이상(학생부우수자 한의예과) / 3개 영역 합 5(학생부우수자 약학과) / 1등급 3개 이상(지역의사선발 의예과) / 3개 영역 합 4(농어촌(교과) 의예과) / 1등급 2개 이상(농어촌(교과) 한의예과) / 3개 영역 합 6(농어촌(교과) 약학과); 학생부종합: 1등급 3개 이상(가천의약학 의예과) / 3개 영역 합 5(가천의약학 약학과) / 3개 영역 합 6(교육기회균형 약학과); 논술: 3등급 1개 이상(논술 인문·자연(의·한의·약학·바이오로…) / 2개 영역 합 5(논술 바이오로직스학과) / 1등급 3개 이상(논술 의예과) / 1등급 2개 이상(논술 한의예과) / 3개 영역 합 5(논술 약학과). 전형·모집단위별로 기준이 다를 수 있으니 입학처 모집요강 원문에서 확인하세요.</p></div><div class="faq-item"><h3 class="faq-q">Q. 가천대학교 수시 중 수능최저를 적용하지 않는 전형이 있나요?</h3><p class="faq-a">네. 대입정보포털 어디가 공시 기준으로 지역균형, 특성화고교, 가천바람개비, 기회균형(약학과 외), 농어촌(종합), 특성화고졸재직자, 조기취업형계약학과. 전형은 수능최저학력기준을 적용하지 않습니다.</p></div><div class="faq-item"><h3 class="faq-q">Q. 가천대학교 수시 수능최저에 수학 필수·한국사 같은 추가 조건이 있나요?</h3><p class="faq-a">공시된 기준에는 수학 필수·국·수 중 1개 포함·한국사 등급 조건이 표시되어 있지 않습니다. 다만 탐구 반영 과목 수와 영어·한국사 조건은 요강 원문에서 꼭 확인하세요.</p></div>
   </section>
@@ -203,7 +219,7 @@ footer a{color:var(--muted);text-decoration:none}
 <script id="suneung-data" type="application/json">{"교과": {"criteria": [{"kind": "sum", "count": 2, "limit": 6, "label": "학생부우수자 인문·자연"}, {"kind": "sum", "count": 2, "limit": 5, "label": "학생부우수자 바이오로직스학과"}, {"kind": "topN", "count": 3, "limit": 1, "label": "학생부우수자 의예과"}, {"kind": "topN", "count": 2, "limit": 1, "label": "학생부우수자 한의예과"}, {"kind": "sum", "count": 3, "limit": 5, "label": "학생부우수자 약학과"}, {"kind": "topN", "count": 3, "limit": 1, "label": "지역의사선발 의예과"}, {"kind": "sum", "count": 3, "limit": 4, "label": "농어촌(교과) 의예과"}, {"kind": "topN", "count": 2, "limit": 1, "label": "농어촌(교과) 한의예과"}, {"kind": "sum", "count": 3, "limit": 6, "label": "농어촌(교과) 약학과"}], "none": ["지역균형", "특성화고교"], "applied": [], "range": [1, 6], "has_any_none": true}, "종합": {"criteria": [{"kind": "topN", "count": 3, "limit": 1, "label": "가천의약학 의예과"}, {"kind": "sum", "count": 3, "limit": 5, "label": "가천의약학 약학과"}, {"kind": "sum", "count": 3, "limit": 6, "label": "교육기회균형 약학과"}], "none": ["가천바람개비", "기회균형(약학과 외)", "농어촌(종합)", "특성화고졸재직자", "조기취업형계약학과"], "applied": [], "range": [1, 6], "has_any_none": true}, "논술": {"criteria": [{"kind": "topN", "count": 1, "limit": 3, "label": "논술 인문·자연(의·한의·약학·바이오로직스 제외)"}, {"kind": "sum", "count": 2, "limit": 5, "label": "논술 바이오로직스학과"}, {"kind": "topN", "count": 3, "limit": 1, "label": "논술 의예과"}, {"kind": "topN", "count": 2, "limit": 1, "label": "논술 한의예과"}, {"kind": "sum", "count": 3, "limit": 5, "label": "논술 약학과"}], "none": [], "applied": [], "range": [1, 5], "has_any_none": false}}</script>
 </main>
 <footer class="wrap">
-  <p>수시한입(@susihanip) · 2027 수시 수능최저학력기준 정적 정리 페이지 · 기준일 2026-12-27</p>
+  <p>수시한입(@susihanip) · 2027 수시 수능최저학력기준 정적 정리 페이지 · 기준일 2026-12-28</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」, 각 대학 입학처 2027 수시모집요강 공지. 전형·모집단위·계열별로 기준이 달라요. 탐구 반영 과목 수와 영어·한국사 조건은 각 대학 요강 원문에서 확인하세요.</p>
   <p><a href="/susi/">수시한입 홈</a> · <a href="/susi/suneung.html">수능최저 대학별 정리</a> · <a href="/jeongsi/">정시한입</a> · <a href="/">입시한입 대문</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>
@@ -226,6 +242,15 @@ footer a{color:var(--muted);text-decoration:none}
     apply(next);
     try { localStorage.setItem(KEY, next); } catch (e) {}
   });
+})();
+</script>
+<script>
+(function () {
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
+  document.body.appendChild(b);
+  b.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  window.addEventListener("scroll", function () { b.classList.toggle("show", (window.pageYOffset || 0) > 700); }, { passive: true });
 })();
 </script>
 <script src="/susi/suneung-calc.js"></script>
