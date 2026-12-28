@@ -873,17 +873,47 @@
     });
   });
 
+  /* ── 내 내신 등급 슬라이더 ↔ 숫자 입력 양방향 동기화 ── */
+  var rangeEl = document.getElementById("grade-range");
+  var rangeVal = document.getElementById("grade-range-val");
+  function rangeFill() {
+    if (!rangeEl) return;
+    var min = parseFloat(rangeEl.min) || 1, max = parseFloat(rangeEl.max) || 9, v = parseFloat(rangeEl.value) || 1;
+    rangeEl.style.setProperty("--pct", Math.max(0, Math.min(100, ((v - min) / (max - min)) * 100)) + "%");
+    if (rangeVal) rangeVal.innerHTML = (Math.round(v * 10) / 10).toFixed(1) + "<small>등급</small>";
+  }
+  function setRangeSilent(g) {
+    if (!rangeEl || g == null) return;
+    rangeEl.value = String(Math.min(9, Math.max(1, Math.round(g * 10) / 10)));
+    rangeFill();
+  }
+  if (rangeEl) {
+    rangeEl.addEventListener("input", function () {
+      var v = parseFloat(rangeEl.value);
+      rangeFill();
+      if (!isFinite(v)) return;
+      var g = Math.min(Math.max(v, 1), 9);
+      scoreEl.value = g.toFixed(1);
+      state.grade = g;
+      clearTimeout(st);
+      updateScoreUI(); render();
+    });
+    rangeFill();
+  }
+
   var st = null;
   scoreEl.addEventListener("input", function () {
     clearTimeout(st);
     st = setTimeout(function () {
       var v = parseFloat(scoreEl.value);
       state.grade = (!isFinite(v) || v <= 0) ? null : Math.min(Math.max(v, 1), 9);
+      if (state.grade != null) setRangeSilent(state.grade);
       updateScoreUI(); render();
     }, 120);
   });
   scoreClear.addEventListener("click", function () {
     scoreEl.value = ""; state.grade = null; state.band = "전체";
+    if (rangeEl) { rangeEl.value = "2.5"; rangeFill(); }
     state.se = { kor: null, mat: null, eng: null, t1: null, t2: null };
     state.seVal = null;
     Array.prototype.forEach.call(document.querySelectorAll("[data-se]"), function (i) { i.value = ""; });
@@ -998,6 +1028,16 @@
     if (clearEl) clearEl.classList.add("show");
     return true;
   }
+  function applyScoreParam() {
+    var sv = null;
+    try { sv = new URLSearchParams(location.search).get("score") || new URLSearchParams(location.search).get("grade"); } catch (e) { return; }
+    if (sv == null) return;
+    var v = parseFloat(sv);
+    if (!isFinite(v) || v < 1 || v > 9) return;
+    state.grade = v;
+    scoreEl.value = v.toFixed(1);
+    setRangeSilent(v);
+  }
   function syncUrl() {
     if (!window.history || !history.replaceState) return;
     try {
@@ -1106,6 +1146,7 @@
       document.getElementById("stat-updated").textContent =
         d.length === 3 ? d[0] + "." + Number(d[1]) + "." + Number(d[2]) : data.updated;
     }
+    applyScoreParam();
     updateScoreUI();
     var qParam = applyQParam();
     var uidParam = applyUParam();

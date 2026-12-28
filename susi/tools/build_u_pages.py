@@ -94,20 +94,31 @@ def stats_for(mode, cut_entry):
 
 CSS = """
 :root{
-  --bg:#09090b;--panel:#141417;--panel2:#18181b;--line:rgba(255,255,255,.11);--line2:rgba(255,255,255,.18);
-  --text:#EAF1F8;--body:#cbdcec;--muted:#9FB0C3;--dim:#8295aa;
-  --accent:%(accent)s;--gold:%(gold)s;--accent-soft:%(accent_soft)s;--accent-line:%(accent_line)s;
-  --btn-ink:#0D1B2A;--chip:rgba(255,255,255,.06);
+  --bg:#0B1226;--panel:#131C36;--panel2:#182444;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.2);
+  --text:#EEF3FF;--body:#C3D0E8;--muted:#94A5C4;--dim:#6C7EA0;
+  --accent:#2B57E8;--gold:#FBBF24;--accent-soft:rgba(59,130,246,.16);--accent-line:rgba(126,166,255,.34);
+  --btn-ink:#FFFFFF;--chip:rgba(255,255,255,.06);
+  --cobalt:#1B45C0;--cobalt-deep:#12266B;--amber:#F59E0B;
+  --ok:#4ade80;--ok-soft:rgba(74,222,128,.14);--ok-line:rgba(74,222,128,.42);
+  --fit:#60A5FA;--fit-soft:rgba(96,165,250,.16);--fit-line:rgba(96,165,250,.46);
+  --bold:#F59E0B;--bold-soft:rgba(245,158,11,.16);--bold-line:rgba(245,158,11,.46);
+  --hard:#f87171;--hard-soft:rgba(248,113,113,.13);--hard-line:rgba(248,113,113,.4);
 }
 html[data-theme="light"]{
-  --bg:#f8fafc;--panel:#ffffff;--panel2:#ffffff;--line:rgba(15,23,42,.12);--line2:rgba(15,23,42,.2);
-  --text:#0f172a;--body:#22344a;--muted:#526075;--dim:#64748b;--chip:rgba(15,23,42,.05);
-  --accent-soft:%(accent_soft_light)s;--accent-line:%(accent_line_light)s;
+  --bg:#F3F6FE;--panel:#FFFFFF;--panel2:#FFFFFF;--line:rgba(15,23,42,.07);--line2:rgba(15,23,42,.16);
+  --text:#0F172A;--body:#334155;--muted:#64748B;--dim:#94A3B8;--chip:rgba(15,23,42,.05);
+  --accent:#1D4ED8;--gold:#B45309;--accent-soft:rgba(29,78,216,.08);--accent-line:rgba(29,78,216,.26);
+  --btn-ink:#FFFFFF;
+  --cobalt:#1D4ED8;--cobalt-deep:#1A45C4;--amber:#F59E0B;
+  --ok:#15803D;--ok-soft:rgba(22,163,74,.10);--ok-line:rgba(22,163,74,.32);
+  --fit:#1D4ED8;--fit-soft:rgba(29,78,216,.09);--fit-line:rgba(29,78,216,.30);
+  --bold:#B45309;--bold-soft:rgba(245,158,11,.12);--bold-line:rgba(245,158,11,.36);
+  --hard:#b91c1c;--hard-soft:rgba(220,38,38,.08);--hard-line:rgba(220,38,38,.30);
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{
-  background:radial-gradient(900px 520px at 50%% -200px, %(glow)s, transparent 70%%),var(--bg);
+  background:var(--bg);
   color:var(--text);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;line-height:1.62;word-break:keep-all;overflow-wrap:anywhere;
 }
@@ -200,24 +211,80 @@ main [id]{scroll-margin-top:66px}
 .chips a{text-decoration:none;font-size:11.5px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--body);background:var(--panel)}
 .to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .to-top.show{display:inline-flex}
+
+/* ═════════════════════════════════════════════
+   07. 다이내믹 코발트 테마 레이어 (2026-12-29) — 생성 페이지 공용
+   풀블리드 코발트 히어로 #1D4ED8 · 화이트 시트 · 컬러 소형 태그 · 앰버 포인트
+   ═════════════════════════════════════════════ */
+html{-webkit-text-size-adjust:100%%}
+body{background:var(--bg);background-image:none;background-attachment:scroll;color:var(--text)}
+/* 헤더 — 코발트 바 (흰 링 학사모 아이콘) */
+header.top{background:var(--cobalt-deep);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.10);color:#fff}
+header.top .brand{color:#fff}
+header.top .brand small{color:rgba(255,255,255,.78)}
+header.top .brand .brand-ic{box-shadow:0 0 0 2px rgba(255,255,255,.92), 0 2px 8px rgba(6,18,60,.28)}
+header.top .nav a{color:rgba(255,255,255,.9);border-color:rgba(255,255,255,.24);background:rgba(255,255,255,.10);font-weight:800}
+header.top .nav a:hover{background:rgba(255,255,255,.2);color:#fff}
+header.top .nav a.on{background:#fff;color:var(--cobalt);border-color:transparent}
+header.top .theme{color:#fff;border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.12)}
+/* 풀블리드 코발트 히어로 (wrap 안에서도 화면 끝까지 번지도록) */
+html,body{overflow-x:clip}
+.hero-band{position:relative;z-index:0;color:#fff;padding:16px 0 30px;margin:0 0 18px}
+.hero-band::before{content:"";position:absolute;z-index:-2;top:0;bottom:0;left:50%%;width:100vw;transform:translateX(-50%%);background:linear-gradient(180deg,var(--cobalt-deep) 0%%,var(--cobalt) 100%%)}
+.hero-band::after{content:"";position:absolute;z-index:-1;bottom:-1px;left:50%%;width:100vw;height:22px;transform:translateX(-50%%);background:var(--bg);border-radius:22px 22px 0 0;pointer-events:none}
+.hero-band .crumb{color:rgba(255,255,255,.78);margin-top:0}
+.hero-band .crumb a{color:#fff}
+.hero-band .crumb span{color:rgba(255,255,255,.82)}
+.hero-band h1{color:#fff}
+.hero-band .sub{color:rgba(255,255,255,.88)}
+.hero-band .sub b{color:#fff}
+.hero-band .note{color:rgba(255,255,255,.78)}
+.hero-band .note b{color:#fff}
+.hero-band .badge,html[data-theme="light"] .hero-band .badges .badge:not(.ga):not(.na):not(.da){background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.26);color:#fff;border-radius:999px;font-weight:800}
+.hero-band .badges .badge.ga,html[data-theme="light"] .hero-band .badges .badge.ga{background:#F59E0B;border-color:transparent;color:#fff}
+.hero-band .badges .badge.na,html[data-theme="light"] .hero-band .badges .badge.na{background:#3B82F6;border-color:transparent;color:#fff}
+.hero-band .badges .badge.da,html[data-theme="light"] .hero-band .badges .badge.da{background:#EC4899;border-color:transparent;color:#fff}
+.hero-band .chips a{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.24);color:#fff}
+.hero-band .chips a:hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.42);color:#fff}
+.hero-band .hero-box{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.26);color:#fff}
+.hero-band .hero-box b{color:#fff}
+.hero-band .stat{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.24);color:rgba(255,255,255,.9)}
+.hero-band .stat .k{color:rgba(255,255,255,.8)}
+.hero-band .stat .v{color:#fff}
+.hero-band .hero-box b{color:#FDE68A}
+/* 시트 위 카드 · 배지 · 버튼 */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 22px rgba(29,78,216,.05)}
+.badge{border-radius:999px;font-weight:800}
+.badge.ga{background:#F59E0B;border-color:transparent;color:#fff}
+.badge.na{background:#3B82F6;border-color:transparent;color:#fff}
+.badge.da{background:#EC4899;border-color:transparent;color:#fff}
+.btn.primary{background:var(--cobalt);border-color:transparent;color:#fff;box-shadow:0 8px 18px rgba(29,78,216,.22)}
+.btn.ghost{background:var(--panel);border-color:var(--line2);color:var(--text)}
+.chips a{background:var(--panel);border-color:var(--line);color:var(--body)}
+.chips a:hover{color:var(--cobalt);border-color:var(--accent-line)}
+.chips a.on{color:#fff;background:var(--cobalt);border-color:transparent}
+td a:hover{color:var(--cobalt)}
+.stat .v{color:var(--text)}
+.stat{background:var(--panel);border-color:var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 22px rgba(29,78,216,.05)}
+.stat.warn{border-color:rgba(245,158,11,.38);background:rgba(245,158,11,.10)}
+.stat.warn .v{color:#B45309}
+html[data-theme="dark"] .stat.warn .v{color:#FBBF24}
+.to-top{background:var(--panel);border-color:var(--line2);color:var(--cobalt);box-shadow:0 6px 18px rgba(29,78,216,.16)}
+.disc,.empty{background:var(--panel);border-color:var(--line2)}
+footer{border-top-color:var(--line)}
+:focus-visible{outline-color:var(--cobalt)}
+
 """
 
 
 def page_css(cfg):
-    if cfg["mode"] == "jeongsi":
-        accent, gold = "#38BDF8", "#E9C46A"
-        accent_soft = "rgba(56,189,248,.12)"
-        accent_line = "rgba(56,189,248,.34)"
-        accent_soft_light = "rgba(2,132,199,.10)"
-        accent_line_light = "rgba(2,132,199,.28)"
-        glow = "rgba(56,189,248,.16)"
-    else:
-        accent, gold = "#FACC15", "#F59E0B"
-        accent_soft = "rgba(250,204,21,.14)"
-        accent_line = "rgba(250,204,21,.36)"
-        accent_soft_light = "rgba(202,138,4,.12)"
-        accent_line_light = "rgba(202,138,4,.30)"
-        glow = "rgba(250,204,21,.14)"
+    # 07. 다이내믹 코발트 — 정시·수시 공통 팔레트
+    accent, gold = "#1D4ED8", "#F59E0B"
+    accent_soft = "rgba(29,78,216,.10)"
+    accent_line = "rgba(29,78,216,.28)"
+    accent_soft_light = "rgba(29,78,216,.08)"
+    accent_line_light = "rgba(29,78,216,.26)"
+    glow = "rgba(29,78,216,.14)"
     return CSS % {
         "accent": accent, "gold": gold, "accent_soft": accent_soft, "accent_line": accent_line,
         "accent_soft_light": accent_soft_light, "accent_line_light": accent_line_light, "glow": glow,
@@ -637,6 +704,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 </header>
 
 <main class="wrap" id="main">
+  <div class="hero-band">
   <p class="crumb"><a href="{base}/">{brand}</a> <span>›</span> <a href="{base}/">대학별 {modelabel}모집요강</a> <span>›</span> <span>{name}</span></p>
   <h1>{name} 2027 {modelabel} 모집요강</h1>
   <p class="sub">{sub}</p>
@@ -647,6 +715,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
     <a href="#faq">FAQ</a>
     <a href="#official">공식 자료</a>
   </nav>
+  </div>
 
   <div class="cta">
     <a class="btn primary" href="{calclink}">내 점수로 소신·적정 계산하기 →</a>

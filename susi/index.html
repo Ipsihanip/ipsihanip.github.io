@@ -78,6 +78,7 @@
   </div>
 </header>
 
+<div class="hero-band">
 <div class="wrap hero">
   <h1>2027학년도<br><em>대학별 수시모집요강</em> 한 곳에</h1>
   <p>내신·수능 등급을 넣으면 <b>갈 수 있는 대학</b>과 <b>왜 안 되는지</b>까지.<br>전형(교과·종합·논술)·모집인원·수능최저·원서접수 일정부터 입학처 공지와 요강 PDF까지.</p>
@@ -93,6 +94,7 @@
     <a class="hub-link" href="/susi/suneung.html#calc"><span aria-hidden="true">🧮</span> 수능최저 조합 계산기</a>
   </div>
   <p class="src-line">자료 기준 — 모집요강 <b>2027학년도</b> 각 대학 입학처 · 입결 <b>2026학년도</b> 최종등록자 70% 컷(대입정보포털 ‘어디가’) · 수능최저 <b>2027학년도</b> 전형별 주요사항(어디가) · <b>참고용</b>, 최종 확인은 입학처 요강</p>
+</div>
 </div>
 
 <section class="wrap score-card" id="calculator" aria-labelledby="score-title">
@@ -110,6 +112,15 @@
       <span class="score-unit" id="score-unit">등급</span>
     </div>
     <button type="button" class="score-clear" id="score-clear" hidden>초기화</button>
+  </div>
+
+  <div class="score-slider" id="score-slider">
+    <div class="ss-head">
+      <label class="ss-label" for="grade-range">내 내신 등급 슬라이더<small>끌면 바로 196개 대학 판정</small></label>
+      <output class="ss-val" id="grade-range-val" for="grade-range">2.5<small>등급</small></output>
+    </div>
+    <input class="slider" id="grade-range" type="range" min="1" max="9" step="0.1" value="2.5" aria-label="내 내신 등급 슬라이더" />
+    <div class="range-ends"><span>1.0 (좋음)</span><span>9.0</span></div>
   </div>
 
   <div class="se-block" id="se-block">

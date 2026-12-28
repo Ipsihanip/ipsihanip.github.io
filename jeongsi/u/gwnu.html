@@ -30,20 +30,31 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>
 :root{
-  --bg:#09090b;--panel:#141417;--panel2:#18181b;--line:rgba(255,255,255,.11);--line2:rgba(255,255,255,.18);
-  --text:#EAF1F8;--body:#cbdcec;--muted:#9FB0C3;--dim:#8295aa;
-  --accent:#38BDF8;--gold:#E9C46A;--accent-soft:rgba(56,189,248,.12);--accent-line:rgba(56,189,248,.34);
-  --btn-ink:#0D1B2A;--chip:rgba(255,255,255,.06);
+  --bg:#0B1226;--panel:#131C36;--panel2:#182444;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.2);
+  --text:#EEF3FF;--body:#C3D0E8;--muted:#94A5C4;--dim:#6C7EA0;
+  --accent:#2B57E8;--gold:#FBBF24;--accent-soft:rgba(59,130,246,.16);--accent-line:rgba(126,166,255,.34);
+  --btn-ink:#FFFFFF;--chip:rgba(255,255,255,.06);
+  --cobalt:#1B45C0;--cobalt-deep:#12266B;--amber:#F59E0B;
+  --ok:#4ade80;--ok-soft:rgba(74,222,128,.14);--ok-line:rgba(74,222,128,.42);
+  --fit:#60A5FA;--fit-soft:rgba(96,165,250,.16);--fit-line:rgba(96,165,250,.46);
+  --bold:#F59E0B;--bold-soft:rgba(245,158,11,.16);--bold-line:rgba(245,158,11,.46);
+  --hard:#f87171;--hard-soft:rgba(248,113,113,.13);--hard-line:rgba(248,113,113,.4);
 }
 html[data-theme="light"]{
-  --bg:#f8fafc;--panel:#ffffff;--panel2:#ffffff;--line:rgba(15,23,42,.12);--line2:rgba(15,23,42,.2);
-  --text:#0f172a;--body:#22344a;--muted:#526075;--dim:#64748b;--chip:rgba(15,23,42,.05);
-  --accent-soft:rgba(2,132,199,.10);--accent-line:rgba(2,132,199,.28);
+  --bg:#F3F6FE;--panel:#FFFFFF;--panel2:#FFFFFF;--line:rgba(15,23,42,.07);--line2:rgba(15,23,42,.16);
+  --text:#0F172A;--body:#334155;--muted:#64748B;--dim:#94A3B8;--chip:rgba(15,23,42,.05);
+  --accent:#1D4ED8;--gold:#B45309;--accent-soft:rgba(29,78,216,.08);--accent-line:rgba(29,78,216,.26);
+  --btn-ink:#FFFFFF;
+  --cobalt:#1D4ED8;--cobalt-deep:#1A45C4;--amber:#F59E0B;
+  --ok:#15803D;--ok-soft:rgba(22,163,74,.10);--ok-line:rgba(22,163,74,.32);
+  --fit:#1D4ED8;--fit-soft:rgba(29,78,216,.09);--fit-line:rgba(29,78,216,.30);
+  --bold:#B45309;--bold-soft:rgba(245,158,11,.12);--bold-line:rgba(245,158,11,.36);
+  --hard:#b91c1c;--hard-soft:rgba(220,38,38,.08);--hard-line:rgba(220,38,38,.30);
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{
-  background:radial-gradient(900px 520px at 50% -200px, rgba(56,189,248,.16), transparent 70%),var(--bg);
+  background:var(--bg);
   color:var(--text);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;line-height:1.62;word-break:keep-all;overflow-wrap:anywhere;
 }
@@ -53,6 +64,7 @@ header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .top-in{display:flex;align-items:center;gap:10px;min-height:56px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
 .brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.3px}
 .brand svg{width:22px;height:22px;flex:0 0 auto}
+.brand .brand-ic{width:28px;height:28px;flex:0 0 28px;border-radius:7px;display:block;object-fit:cover}
 .brand small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:-.2px}
 @media(max-width:460px){.brand small{display:none}.top-in{min-height:52px}}
 .nav{margin-left:auto;display:flex;align-items:center;gap:5px}
@@ -75,7 +87,7 @@ html[data-theme="light"] .badge.da{color:#166534;border-color:rgba(22,163,74,.30
 html[data-theme="light"] .badge:not(.ga):not(.na):not(.da){color:#334155;border-color:rgba(15,23,42,.22)}
 .cta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
 .btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font:inherit;font-size:13px;font-weight:800;border-radius:12px;padding:11px 15px;border:1px solid var(--line2);background:var(--panel2);color:var(--text);cursor:pointer}
-.btn.primary{background:var(--accent);border-color:transparent;color:var(--btn-ink);box-shadow:0 6px 18px rgba(56,189,248,.16)}
+.btn.primary{background:var(--accent);border-color:transparent;color:var(--btn-ink);box-shadow:0 6px 18px rgba(29,78,216,.14)}
 .btn.ghost{background:transparent}
 .btn:active{transform:scale(.99)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 14px;margin-bottom:12px}
@@ -108,7 +120,7 @@ tr.grp td{border-bottom:1px solid var(--line2)}
 .note{font-size:11px;line-height:1.65;color:var(--dim);margin:8px 0 0}
 .more-link{color:var(--link);text-decoration:none;font-weight:800}
 html[data-theme="light"]{--link:#b45309}
-:root{--link:#38BDF8}
+:root{--link:#1D4ED8}
 .disc{border:1px dashed var(--line2);border-radius:12px;padding:11px 12px;font-size:11px;line-height:1.65;color:var(--muted);background:var(--chip)}
 .faq-item{padding:9px 0;border-top:1px dashed var(--line)}
 .faq-item:first-of-type{border-top:0;padding-top:0}
@@ -135,9 +147,71 @@ main [id]{scroll-margin-top:66px}
 .chips a{text-decoration:none;font-size:11.5px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--body);background:var(--panel)}
 .to-top{position:fixed;right:16px;bottom:18px;z-index:35;display:none;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:800;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:8px 12px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .to-top.show{display:inline-flex}
-.brand .brand-ic{width:28px;height:28px;flex:0 0 28px;border-radius:7px;display:block;object-fit:cover}
+
+/* ═════════════════════════════════════════════
+   07. 다이내믹 코발트 테마 레이어 (2026-12-29) — 생성 페이지 공용
+   풀블리드 코발트 히어로 #1D4ED8 · 화이트 시트 · 컬러 소형 태그 · 앰버 포인트
+   ═════════════════════════════════════════════ */
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);background-image:none;background-attachment:scroll;color:var(--text)}
+/* 헤더 — 코발트 바 (흰 링 학사모 아이콘) */
+header.top{background:var(--cobalt-deep);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.10);color:#fff}
+header.top .brand{color:#fff}
+header.top .brand small{color:rgba(255,255,255,.78)}
+header.top .brand .brand-ic{box-shadow:0 0 0 2px rgba(255,255,255,.92), 0 2px 8px rgba(6,18,60,.28)}
+header.top .nav a{color:rgba(255,255,255,.9);border-color:rgba(255,255,255,.24);background:rgba(255,255,255,.10);font-weight:800}
+header.top .nav a:hover{background:rgba(255,255,255,.2);color:#fff}
+header.top .nav a.on{background:#fff;color:var(--cobalt);border-color:transparent}
+header.top .theme{color:#fff;border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.12)}
+/* 풀블리드 코발트 히어로 (wrap 안에서도 화면 끝까지 번지도록) */
+html,body{overflow-x:clip}
+.hero-band{position:relative;z-index:0;color:#fff;padding:16px 0 30px;margin:0 0 18px}
+.hero-band::before{content:"";position:absolute;z-index:-2;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(180deg,var(--cobalt-deep) 0%,var(--cobalt) 100%)}
+.hero-band::after{content:"";position:absolute;z-index:-1;bottom:-1px;left:50%;width:100vw;height:22px;transform:translateX(-50%);background:var(--bg);border-radius:22px 22px 0 0;pointer-events:none}
+.hero-band .crumb{color:rgba(255,255,255,.78);margin-top:0}
+.hero-band .crumb a{color:#fff}
+.hero-band .crumb span{color:rgba(255,255,255,.82)}
+.hero-band h1{color:#fff}
+.hero-band .sub{color:rgba(255,255,255,.88)}
+.hero-band .sub b{color:#fff}
+.hero-band .note{color:rgba(255,255,255,.78)}
+.hero-band .note b{color:#fff}
+.hero-band .badge,html[data-theme="light"] .hero-band .badges .badge:not(.ga):not(.na):not(.da){background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.26);color:#fff;border-radius:999px;font-weight:800}
+.hero-band .badges .badge.ga,html[data-theme="light"] .hero-band .badges .badge.ga{background:#F59E0B;border-color:transparent;color:#fff}
+.hero-band .badges .badge.na,html[data-theme="light"] .hero-band .badges .badge.na{background:#3B82F6;border-color:transparent;color:#fff}
+.hero-band .badges .badge.da,html[data-theme="light"] .hero-band .badges .badge.da{background:#EC4899;border-color:transparent;color:#fff}
+.hero-band .chips a{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.24);color:#fff}
+.hero-band .chips a:hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.42);color:#fff}
+.hero-band .hero-box{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.26);color:#fff}
+.hero-band .hero-box b{color:#fff}
+.hero-band .stat{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.24);color:rgba(255,255,255,.9)}
+.hero-band .stat .k{color:rgba(255,255,255,.8)}
+.hero-band .stat .v{color:#fff}
+.hero-band .hero-box b{color:#FDE68A}
+/* 시트 위 카드 · 배지 · 버튼 */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 22px rgba(29,78,216,.05)}
+.badge{border-radius:999px;font-weight:800}
+.badge.ga{background:#F59E0B;border-color:transparent;color:#fff}
+.badge.na{background:#3B82F6;border-color:transparent;color:#fff}
+.badge.da{background:#EC4899;border-color:transparent;color:#fff}
+.btn.primary{background:var(--cobalt);border-color:transparent;color:#fff;box-shadow:0 8px 18px rgba(29,78,216,.22)}
+.btn.ghost{background:var(--panel);border-color:var(--line2);color:var(--text)}
+.chips a{background:var(--panel);border-color:var(--line);color:var(--body)}
+.chips a:hover{color:var(--cobalt);border-color:var(--accent-line)}
+.chips a.on{color:#fff;background:var(--cobalt);border-color:transparent}
+td a:hover{color:var(--cobalt)}
+.stat .v{color:var(--text)}
+.stat{background:var(--panel);border-color:var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 22px rgba(29,78,216,.05)}
+.stat.warn{border-color:rgba(245,158,11,.38);background:rgba(245,158,11,.10)}
+.stat.warn .v{color:#B45309}
+html[data-theme="dark"] .stat.warn .v{color:#FBBF24}
+.to-top{background:var(--panel);border-color:var(--line2);color:var(--cobalt);box-shadow:0 6px 18px rgba(29,78,216,.16)}
+.disc,.empty{background:var(--panel);border-color:var(--line2)}
+footer{border-top-color:var(--line)}
+:focus-visible{outline-color:var(--cobalt)}
+
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "국립강릉원주대학교 2027 정시 모집요강", "url": "https://ipsihanip.github.io/jeongsi/u/gwnu.html", "description": "국립강릉원주대학교 2027학년도 정시 모집요강 요약 — 모집군 가군·나군·다군, 정시 92명 · 2027학년도 총 1,829명 중, 2026 정시 70% 컷 중위 60백분위(41~75). 학과(모집단위) 72곳의 전형·모집인원·70% 컷을 한 표에 정리했고, 내 수능 백분위로 소신·적정을 바로 계산할 수 있습니다. (정시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "정시한입", "url": "https://ipsihanip.github.io/jeongsi/"}, "about": {"@type": "CollegeOrUniversity", "name": "국립강릉원주대학교"}, "dateModified": "2026-12-28"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "국립강릉원주대학교 2027 정시 모집요강", "url": "https://ipsihanip.github.io/jeongsi/u/gwnu.html", "description": "국립강릉원주대학교 2027학년도 정시 모집요강 요약 — 모집군 가군·나군·다군, 정시 92명 · 2027학년도 총 1,829명 중, 2026 정시 70% 컷 중위 60백분위(41~75). 학과(모집단위) 72곳의 전형·모집인원·70% 컷을 한 표에 정리했고, 내 수능 백분위로 소신·적정을 바로 계산할 수 있습니다. (정시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "정시한입", "url": "https://ipsihanip.github.io/jeongsi/"}, "about": {"@type": "CollegeOrUniversity", "name": "국립강릉원주대학교"}, "dateModified": "2026-12-29"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "정시한입", "item": "https://ipsihanip.github.io/jeongsi/"}, {"@type": "ListItem", "position": 2, "name": "국립강릉원주대학교 2027 정시 모집요강", "item": "https://ipsihanip.github.io/jeongsi/u/gwnu.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "국립강릉원주대학교 2027 정시 원서접수 기간은?", "acceptedAnswer": {"@type": "Answer", "text": "2027학년도 국립강릉원주대학교 정시 원서접수 일정은 ‘2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)’입니다. 마감 시각과 세부 일정은 대학 입학처 모집요강 원문에서 확인하세요."}}, {"@type": "Question", "name": "국립강릉원주대학교 2027 정시 모집인원은?", "acceptedAnswer": {"@type": "Answer", "text": "국립강릉원주대학교의 2027학년도 정시 모집인원은 ‘정시 92명 · 2027학년도 총 1,829명 중’입니다(수시 이월 반영 전 값으로, 최종 인원은 입학처 공지에서 확인하세요)."}}, {"@type": "Question", "name": "국립강릉원주대학교 2026 정시 70% 컷은?", "acceptedAnswer": {"@type": "Answer", "text": "2026학년도 최종등록자 70% 컷 중위는 60백분위(공개 모집단위 41~75, 25개)입니다. 전년도 70% 컷 기준 참고용이며 합격을 보장하지 않습니다."}}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -163,6 +237,7 @@ main [id]{scroll-margin-top:66px}
 </header>
 
 <main class="wrap" id="main">
+  <div class="hero-band">
   <p class="crumb"><a href="https://ipsihanip.github.io/jeongsi/">정시한입</a> <span>›</span> <a href="https://ipsihanip.github.io/jeongsi/">대학별 정시모집요강</a> <span>›</span> <span>국립강릉원주대학교</span></p>
   <h1>국립강릉원주대학교 2027 정시 모집요강</h1>
   <p class="sub">강릉·원주캠퍼스 · 지방 · 수능위주 중심(강릉·원주 캠퍼스) | 수시 이월 반영 전</p>
@@ -173,6 +248,7 @@ main [id]{scroll-margin-top:66px}
     <a href="#faq">FAQ</a>
     <a href="#official">공식 자료</a>
   </nav>
+  </div>
 
   <div class="cta">
     <a class="btn primary" href="https://ipsihanip.github.io/jeongsi/?u=gwnu">내 점수로 소신·적정 계산하기 →</a>
@@ -212,7 +288,7 @@ main [id]{scroll-margin-top:66px}
 </main>
 
 <footer class="wrap">
-  <p>정시한입(@jeongsihanip) · 대학별 2027 정시모집요강 · 기준일 2026-12-28</p>
+  <p>정시한입(@jeongsihanip) · 대학별 2027 정시모집요강 · 기준일 2026-12-29</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 전형 평가기준 및 전년도 결과공개, 각 대학 입학처 공지. 본 사이트는 대학 공식 사이트가 아니며, 대학 로고·요강 PDF를 사용하지 않습니다.</p>
   <p><a href="https://ipsihanip.github.io/jeongsi/">정시한입 홈</a> · <a href="https://ipsihanip.github.io/">입시한입 대문</a> · <a href="https://www.youtube.com/@jeongsihanip">@jeongsihanip 유튜브</a></p>
 </footer>

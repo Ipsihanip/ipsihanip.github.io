@@ -47,99 +47,144 @@
 <body>
 <a class="skip" href="#tiles">입시 구분 바로가기</a>
 
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="./" aria-label="입시한입 홈">
-      <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
-      <span>
-        <b>입시한입</b>
-        <span>정시 · 수시 · 편입 · 대학원</span>
-      </span>
-    </a>
-    <div class="theme-switch" role="group" aria-label="화면 테마 선택">
-      <button type="button" data-theme-set="light" aria-pressed="true" title="화이트 모드">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
-        <span>라이트</span>
-      </button>
-      <button type="button" data-theme-set="dark" aria-pressed="false" title="다크 모드">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.5 14.6A8.5 8.5 0 1 1 9.4 3.5a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
-        <span>다크</span>
-      </button>
+<div class="hero-band">
+  <div class="wrap hero-in">
+    <div class="top">
+      <a class="brand" href="./" aria-label="입시한입 홈">
+        <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="30" height="30" />
+        <span class="brand-txt">
+          <b>입시한입</b>
+          <small>정시 · 수시 · 편입 · 대학원</small>
+        </span>
+      </a>
+      <div class="theme-switch" role="group" aria-label="화면 테마 선택">
+        <button type="button" data-theme-set="light" aria-pressed="true" title="라이트 모드" aria-label="라이트 모드">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.5 1.5M16.9 16.9l1.5 1.5M18.4 5.6l-1.5 1.5M7.1 16.9l-1.5 1.5"/></svg>
+        </button>
+        <button type="button" data-theme-set="dark" aria-pressed="false" title="다크 모드" aria-label="다크 모드">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 0 1 9.4 3.8a6.8 6.8 0 1 0 10.8 10.8Z"/></svg>
+        </button>
+      </div>
     </div>
+
+    <h1 class="hero-title">2027학년도<br>대학별 모집요강 <span>한 곳에</span></h1>
+    <p class="hero-sub">정시·수시·편입·대학원 2027 모집요강과 전년도 70% 컷을 한 화면에서.</p>
+
+    <form class="home-search" id="home-search" role="search" aria-label="대학·학과 검색">
+      <label class="sr-only" for="hs-q">대학·학과 검색</label>
+      <div class="hs-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4.2 4.2"/></svg>
+        <input id="hs-q" name="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="대학명·학과·전형 검색 (예: 서울대, 컴퓨터, 건국대 경영)" aria-label="대학명 또는 학과명 검색" />
+      </div>
+      <div class="hs-actions">
+        <button type="submit" class="hs-btn hs-btn-primary">정시에서 찾기</button>
+        <button type="button" class="hs-btn" id="hs-susi">수시에서 찾기</button>
+      </div>
+      <div class="hs-kw" role="group" aria-label="인기 검색어">
+        <span>인기</span>
+        <button type="button" data-hskw="서울대">서울대</button>
+        <button type="button" data-hskw="건국대">건국대</button>
+        <button type="button" data-hskw="컴퓨터">컴퓨터</button>
+        <button type="button" data-hskw="간호">간호</button>
+        <button type="button" data-hskw="의예">의예</button>
+        <button type="button" data-hskw="경영">경영</button>
+      </div>
+    </form>
+
+    <nav class="hero-chips" aria-label="입시 갈래 바로가기">
+      <a class="hchip" href="/jeongsi/">정시</a>
+      <a class="hchip" href="/susi/">수시</a>
+      <a class="hchip" href="/transfer/">편입</a>
+      <a class="hchip" href="/graduate/">대학원</a>
+    </nav>
   </div>
-</header>
+</div>
 
-<main class="home">
-  <h1 class="sr-only">입시한입 — 정시, 수시, 편입, 대학원</h1>
-
-  <nav class="tiles" id="tiles" aria-label="입시 갈래 선택">
-    <a class="tile t-jeongsi" href="/jeongsi/" aria-label="정시 — 2027 정시모집요강 197개 대학">
-      <span class="t-top"><span class="t-kicker">정시모집</span><span class="t-num">197개 대학</span></span>
-      <span>
-        <strong class="t-title">정시</strong>
-        <span class="t-sub">2027 정시 모집요강 · 학과별 70% 컷<br>원서접수 일정 · 백분위 계산기</span>
-        <span class="t-go">정시한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
-      </span>
-    </a>
-
-    <a class="tile t-susi" href="/susi/" aria-label="수시 — 2027 수시모집요강 196개 대학">
-      <span class="t-top"><span class="t-kicker">수시모집</span><span class="t-num">196개 대학</span></span>
-      <span>
-        <strong class="t-title">수시</strong>
-        <span class="t-sub">2027 수시 모집요강 · 내신 70% 컷<br>수능최저학력기준 · 조합 계산기</span>
-        <span class="t-go">수시한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
-      </span>
-    </a>
-
-    <a class="tile t-transfer" href="/transfer/" aria-label="편입 — 2027 편입 모집요강 29개 대학 비교">
-      <span class="t-top"><span class="t-kicker">편입</span><span class="t-num">29개 대학</span></span>
-      <span>
-        <strong class="t-title">편입</strong>
-        <span class="t-sub">2027 편입 모집요강 · 일반·학사 인원<br>전형 요소 · 공인영어 · 일정 · 경쟁률</span>
-        <span class="t-go">편입한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
-      </span>
-    </a>
-
-    <a class="tile t-grad" href="/graduate/" aria-label="대학원 — 대학원 제도와 2027 전기 모집요강 22개 대학">
-      <span class="t-top"><span class="t-kicker">대학원</span><span class="t-num">22개 대학</span></span>
-      <span>
-        <strong class="t-title">대학원</strong>
-        <span class="t-sub">대학원 제도 개요 · 2027 전기 모집요강<br>일정 · 전형 요소 · 영어 요건 · 학비</span>
-        <span class="t-go">대학원한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
-      </span>
-    </a>
-  </nav>
-
-  <form class="home-search" id="home-search" role="search" aria-label="대학·학과 검색">
-    <label class="hs-label" for="hs-q">대학·학과 검색</label>
-    <div class="hs-row">
-      <input id="hs-q" name="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="예: 서울대, 컴퓨터, 건국대 경영" aria-label="대학명 또는 학과명 검색" />
-      <button type="submit" class="hs-btn">정시에서 찾기</button>
-      <button type="button" class="hs-btn" id="hs-susi">수시에서 찾기</button>
+<main class="sheet">
+  <div class="wrap sheet-in">
+    <div class="sheet-head">
+      <h2 class="sheet-title">입시 갈래</h2>
+      <span class="sheet-meta">정시 197 · 수시 196 · 편입 29 · 대학원 22개 대학</span>
     </div>
-    <div class="hs-kw" role="group" aria-label="인기 검색어">
-      <span>인기</span>
-      <button type="button" data-hskw="서울대">서울대</button>
-      <button type="button" data-hskw="건국대">건국대</button>
-      <button type="button" data-hskw="컴퓨터">컴퓨터</button>
-      <button type="button" data-hskw="간호">간호</button>
-      <button type="button" data-hskw="의예">의예</button>
-      <button type="button" data-hskw="경영">경영</button>
-    </div>
-  </form>
 
-  <nav class="quick" aria-label="정적 안내 페이지 바로가기">
-    <b>바로가기</b>
-    <a href="/jeongsi/schedule.html">2027 정시 원서접수 일정·마감 시간</a>
-    <a href="/jeongsi/score-85.html">백분위별 갈 수 있는 대학</a>
-    <a href="/susi/suneung.html">2027 수시 수능최저학력기준</a>
-  </nav>
-  <nav class="quick calc-quick" aria-label="성적·수능최저 계산기 바로가기">
-    <b>계산기</b>
-    <a href="/jeongsi/#calculator">정시 백분위 계산기</a>
-    <a href="/susi/#calculator">수시 내신 판정</a>
-    <a href="/susi/suneung.html#calc">수능최저 조합 계산기</a>
-  </nav>
+    <nav class="tiles" id="tiles" aria-label="입시 갈래 선택">
+      <a class="tile t-jeongsi" href="/jeongsi/" aria-label="정시 — 2027 정시모집요강 197개 대학">
+        <span class="t-top"><span class="t-kicker">정시모집</span><span class="t-num">197개 대학</span></span>
+        <span>
+          <strong class="t-title">정시</strong>
+          <span class="t-sub">2027 정시 모집요강 · 학과별 70% 컷<br>원서접수 일정 · 백분위 계산기</span>
+          <span class="t-go">정시한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
+        </span>
+      </a>
+
+      <a class="tile t-susi" href="/susi/" aria-label="수시 — 2027 수시모집요강 196개 대학">
+        <span class="t-top"><span class="t-kicker">수시모집</span><span class="t-num">196개 대학</span></span>
+        <span>
+          <strong class="t-title">수시</strong>
+          <span class="t-sub">2027 수시 모집요강 · 내신 70% 컷<br>수능최저학력기준 · 조합 계산기</span>
+          <span class="t-go">수시한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
+        </span>
+      </a>
+
+      <a class="tile t-transfer" href="/transfer/" aria-label="편입 — 2027 편입 모집요강 29개 대학 비교">
+        <span class="t-top"><span class="t-kicker">편입</span><span class="t-num">29개 대학</span></span>
+        <span>
+          <strong class="t-title">편입</strong>
+          <span class="t-sub">2027 편입 모집요강 · 일반·학사 인원<br>전형 요소 · 공인영어 · 일정 · 경쟁률</span>
+          <span class="t-go">편입한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
+        </span>
+      </a>
+
+      <a class="tile t-grad" href="/graduate/" aria-label="대학원 — 대학원 제도와 2027 전기 모집요강 22개 대학">
+        <span class="t-top"><span class="t-kicker">대학원</span><span class="t-num">22개 대학</span></span>
+        <span>
+          <strong class="t-title">대학원</strong>
+          <span class="t-sub">대학원 제도 개요 · 2027 전기 모집요강<br>일정 · 전형 요소 · 영어 요건 · 학비</span>
+          <span class="t-go">대학원한입 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span>
+        </span>
+      </a>
+    </nav>
+
+    <section class="score-mini" aria-labelledby="mini-title">
+      <div class="mini-head">
+        <h2 id="mini-title">내 백분위·내신 바로 추리기</h2>
+        <span class="mini-tag">2026 70% 컷 기준</span>
+      </div>
+      <div class="mini-grid">
+        <div class="mini-col">
+          <div class="ss-head">
+            <label class="ss-label" for="p-range">내 백분위</label>
+            <output class="ss-val" id="p-range-val" for="p-range">85</output>
+          </div>
+          <input class="slider" id="p-range" type="range" min="0" max="100" step="1" value="85" aria-label="내 평균 백분위 슬라이더" />
+          <div class="range-ends"><span>0</span><span>100</span></div>
+          <a class="mini-btn" id="p-go-jeongsi" href="/jeongsi/?score=85">정시 대학 보기</a>
+        </div>
+        <div class="mini-col">
+          <div class="ss-head">
+            <label class="ss-label" for="g-range">내 내신 등급 <small>낮을수록 좋아요</small></label>
+            <output class="ss-val" id="g-range-val" for="g-range">2.5</output>
+          </div>
+          <input class="slider" id="g-range" type="range" min="1" max="9" step="0.1" value="2.5" aria-label="내 내신 등급 슬라이더" />
+          <div class="range-ends"><span>1.0</span><span>9.0</span></div>
+          <a class="mini-btn" id="p-go-susi" href="/susi/?score=2.5">수시 대학 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="quick" aria-label="정적 안내 페이지 바로가기">
+      <b>바로가기</b>
+      <a href="/jeongsi/schedule.html">2027 정시 원서접수 일정·마감 시간</a>
+      <a href="/jeongsi/score-85.html">백분위별 갈 수 있는 대학</a>
+      <a href="/susi/suneung.html">2027 수시 수능최저학력기준</a>
+    </nav>
+    <nav class="quick calc-quick" aria-label="성적·수능최저 계산기 바로가기">
+      <b>계산기</b>
+      <a href="/jeongsi/#calculator">정시 백분위 계산기</a>
+      <a href="/susi/#calculator">수시 내신 판정</a>
+      <a href="/susi/suneung.html#calc">수능최저 조합 계산기</a>
+    </nav>
+  </div>
 </main>
 
 <footer class="foot">
@@ -205,6 +250,30 @@
     if(!b) return;
     q.value=b.getAttribute('data-hskw');
     q.focus();
+  });
+})();
+(function(){
+  function bind(id, outId, fmt, onChange){
+    var r=document.getElementById(id);
+    if(!r) return;
+    var out=document.getElementById(outId);
+    function fill(){
+      var min=parseFloat(r.min), max=parseFloat(r.max), v=parseFloat(r.value);
+      var pct=((v-min)/(max-min))*100;
+      r.style.setProperty('--pct', Math.max(0,Math.min(100,pct))+'%');
+      if(out) out.textContent=fmt(v);
+      if(onChange) onChange(v);
+    }
+    r.addEventListener('input', fill);
+    fill();
+  }
+  bind('p-range','p-range-val', function(x){return String(Math.round(x));}, function(x){
+    var a=document.getElementById('p-go-jeongsi');
+    if(a) a.setAttribute('href','/jeongsi/?score='+Math.round(x));
+  });
+  bind('g-range','g-range-val', function(x){return x.toFixed(1);}, function(x){
+    var a=document.getElementById('p-go-susi');
+    if(a) a.setAttribute('href','/susi/?score='+x.toFixed(1));
   });
 })();
 </script>
