@@ -47,28 +47,43 @@
   <div class="wrap top-in">
     <a class="brand" href="/" aria-label="입시한입 홈으로 이동">
       <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
-      <span>입시한입<small>정시 · 수시 · 편입 · 대학원</small></span>
+      <span><b>편입한입</b><small>대학별 2027 편입모집요강</small></span>
     </a>
-    <nav class="nav" aria-label="입시 시기 전환">
-      <a href="/jeongsi/">정시</a>
-      <a href="/susi/">수시</a>
-      <a class="on" href="/transfer/" aria-current="page">편입</a>
-      <a href="/graduate/">대학원</a>
+    <nav class="site-switch" aria-label="입시 시기 전환">
+      <a class="ss-item" href="/jeongsi/" aria-label="정시한입(정시모집) 사이트로 이동">정시</a>
+      <a class="ss-item" href="/susi/" aria-label="수시한입(수시모집) 사이트로 이동">수시</a>
+      <span class="ss-item is-on" aria-current="page">편입</span>
+      <a class="ss-item" href="/graduate/" aria-label="대학원한입(대학원 제도·2027 전기 모집요강 비교)으로 이동">대학원</a>
     </nav>
-    <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
+    <div class="theme-switch" role="group" aria-label="화면 테마 선택">
+      <button type="button" data-theme-set="light" aria-pressed="true" title="화이트 모드">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+        <span>라이트</span>
+      </button>
+      <button type="button" data-theme-set="dark" id="theme-btn" aria-pressed="false" title="다크 모드">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.5 14.6A8.5 8.5 0 1 1 9.4 3.5a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
+        <span>다크</span>
+      </button>
+    </div>
+    <a class="ch-link" href="https://www.youtube.com/@jeongsihanip" target="_blank" rel="noopener" aria-label="정시한입 유튜브 채널">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.1 5 12 5 12 5s-6.1 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.9 2 12 2 12s0 3.1.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.9 19 12 19 12 19s6.1 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.1 22 12 22 12s0-3.1-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
+      <span>유튜브</span>
+    </a>
   </div>
 </header>
-<main class="wrap" id="main">
-  <div class="hero-band">
-  <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/transfer/">편입한입</a> <span>›</span> <span>충북대학교</span></p>
-  <h1>충북대학교 2027학년도 편입학 모집요강 요약</h1>
-  <p class="sub">청주(개신)·오송·세종 · 지방 · 기준 2027학년도 전기(2026년 12월 공개분) · 기준일 2026-12-28</p>
-  <div class="badges"><span class="badge">일반편입</span><span class="badge">학사편입</span><span class="badge">그 외 전형(정원 외·군위탁 등)</span><span class="badge strong">공인영어 필수</span></div>
-  <nav class="chips" aria-label="이 페이지 구역 바로가기">
-    <a href="#summary">핵심 요약</a><a href="#eligibility">지원자격·선수학점</a><a href="#evaluation">전형 요소·필기</a>
-    <a href="#english">공인영어</a><a href="#schedule">일정</a><a href="#competition">경쟁률</a><a href="#faq">FAQ</a><a href="#official">공식 자료</a>
-  </nav>
+<div class="hero-band">
+  <div class="wrap hero">
+    <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/transfer/">편입한입</a> <span>›</span> <span>충북대학교</span></p>
+    <h1>충북대학교 2027학년도 편입학 모집요강 요약</h1>
+    <p class="sub">청주(개신)·오송·세종 · 지방 · 기준 2027학년도 전기(2026년 12월 공개분) · 기준일 2026-12-28</p>
+    <div class="badges"><span class="badge">일반편입</span><span class="badge">학사편입</span><span class="badge">그 외 전형(정원 외·군위탁 등)</span><span class="badge strong">공인영어 필수</span></div>
+    <nav class="chips" aria-label="이 페이지 구역 바로가기">
+      <a href="#summary">핵심 요약</a><a href="#eligibility">지원자격·선수학점</a><a href="#evaluation">전형 요소·필기</a>
+      <a href="#english">공인영어</a><a href="#schedule">일정</a><a href="#competition">경쟁률</a><a href="#faq">FAQ</a><a href="#official">공식 자료</a>
+    </nav>
   </div>
+</div>
+<main class="wrap" id="main">
 <div class="cta"><a class="btn ghost" href="/jeongsi/u/cbnu.html">📘 정시한입 — 충북대학교 2027 정시 모집요강</a><a class="btn ghost" href="/susi/u/cbnu.html">📗 수시한입 — 충북대학교 2027 수시 모집요강</a><a class="btn ghost" href="/transfer/">← 편입한입 전체 비교표</a></div>
   <section class="card" id="summary">
     <h2>핵심 요약</h2>
@@ -124,12 +139,17 @@
 </footer>
 <script>
 (function(){
-  var KEY='ipsihanip-theme', root=document.documentElement, btn=document.getElementById('theme-btn');
+  var KEY='ipsihanip-theme', root=document.documentElement;
+  var btns=[].slice.call(document.querySelectorAll('[data-theme-set]'));
   var META_LIGHT='#0F766E', META_DARK='#115E59';
-  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT); }
+  function apply(t){
+    root.setAttribute('data-theme',t);
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-theme-set')===t)); });
+    var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT);
+  }
   var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
   apply(saved==='dark'?'dark':'light');
-  btn.addEventListener('click',function(){ var n=root.getAttribute('data-theme')==='light'?'dark':'light'; apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} });
+  btns.forEach(function(b){ b.addEventListener('click',function(){ var n=b.getAttribute('data-theme-set'); apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} }); });
 })();
 (function(){
   var b=document.createElement('button'); b.type='button'; b.className='to-top';

@@ -456,3 +456,151 @@ html[data-theme="light"] body.graduate{
   --header-bg:#4C1D95;--cobalt-deep:#4C1D95;--cobalt:#5B21B6;
   --accent:#5B21B6;--accent-soft:rgba(91,33,182,.08);--accent-line:rgba(91,33,182,.26);--accent-ink:#5B21B6;
 }
+
+/* ═════════════════════════════════════════════
+   4탭 완전 통일 레이어 (2026-12-29) — 정시·수시(07 다이내믹 코발트)와 동일 규격
+   헤더(섹션 브랜드 · [해|달] 세그먼트 · 유튜브) · 히어로 · 오버랩 화이트 시트 ·
+   단일 라운드 카드 목록. 섹션 컬러는 --cobalt / --cobalt-deep / --accent 토큰으로만 바뀐다.
+   ═════════════════════════════════════════════ */
+[hidden]{display:none !important}
+:root{--surface:rgba(255,255,255,.055);--surface-soft:rgba(255,255,255,.035);--surface-strong:rgba(255,255,255,.09)}
+html[data-theme="light"]{--surface:rgba(15,23,42,.045);--surface-soft:rgba(15,23,42,.035);--surface-strong:rgba(15,23,42,.08)}
+
+/* ── 레이아웃 폭: 정시·수시와 동일(모바일 좌우 18px · 560px+ 좌우 16px · 최대 1040px) ── */
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
+@media (min-width:560px){ .wrap{padding:0 16px} }
+main{padding:16px 0 44px}
+
+/* ── 헤더 ── */
+header.top{position:sticky;top:0;z-index:20;background:var(--cobalt-deep);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.10);color:#fff}
+header.top .top-in{display:flex;align-items:center;gap:8px;min-height:0;padding-top:7px;padding-bottom:7px;flex-wrap:nowrap}
+header.top .brand{display:inline-flex;align-items:center;gap:9px;min-width:0;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.3px}
+header.top .brand .brand-ic{width:32px;height:32px;flex:0 0 32px;border-radius:9px;display:block;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.92),0 2px 8px rgba(6,18,60,.28)}
+header.top .brand > span{display:block;min-width:0}
+header.top .brand b{display:block;font-size:16px;font-weight:700;letter-spacing:-.2px;line-height:1.15;white-space:nowrap;color:#fff}
+header.top .brand small{display:block;font-size:11px;font-weight:600;line-height:1.2;letter-spacing:-.1px;color:rgba(255,255,255,.78);white-space:nowrap}
+header.top .site-switch{flex:0 0 auto;display:inline-flex;align-items:center;gap:1px;padding:3px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);border-radius:999px}
+header.top .site-switch .ss-item{display:inline-flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:800;line-height:1;letter-spacing:-.1px;padding:8px 9px;border-radius:999px;color:rgba(255,255,255,.88);text-decoration:none;transition:background .16s,color .16s}
+header.top .site-switch a.ss-item:hover{background:rgba(255,255,255,.2);color:#fff}
+header.top .site-switch .ss-item.is-on{background:#fff;color:var(--cobalt);font-weight:800}
+header.top .theme-switch{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:2px;padding:3px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);border-radius:999px}
+header.top .theme-switch button{display:inline-flex;align-items:center;gap:4px;font-family:inherit;font-size:11.5px;font-weight:700;line-height:1;color:rgba(255,255,255,.75);background:transparent;border:0;border-radius:999px;padding:7px 9px;cursor:pointer;transition:background .16s,color .16s}
+header.top .theme-switch button svg{width:13px;height:13px;flex:0 0 13px}
+header.top .theme-switch button[aria-pressed="true"]{background:rgba(255,255,255,.22);color:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+header.top .theme-switch button:focus-visible{outline:2px solid #fff;outline-offset:1px}
+header.top .ch-link{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;line-height:1.5;color:#fff;text-decoration:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);padding:8px 11px;border-radius:999px;white-space:nowrap;box-shadow:none}
+header.top .ch-link svg{width:13px;height:13px;flex:0 0 13px;color:#fff;opacity:1}
+header.top .ch-link:hover{background:rgba(255,255,255,.24);color:#fff;box-shadow:none}
+@media (max-width:700px){
+  header.top .site-switch{display:none}
+  header.top .brand{gap:7px}
+  header.top .brand .brand-ic{width:28px;height:28px;flex:0 0 28px;border-radius:8px}
+  header.top .brand b{font-size:14px}
+  header.top .theme-switch{padding:3px;gap:2px}
+  header.top .theme-switch button{padding:6px 7px}
+  header.top .theme-switch button svg{width:14px;height:14px}
+  header.top .ch-link{padding:7px 8px;border-radius:999px}
+  header.top .ch-link svg{width:14px;height:14px}
+}
+@media (max-width:560px){
+  header.top .theme-switch button span,
+  header.top .ch-link span{display:none}
+}
+@media (max-width:480px){
+  header.top .brand small{display:none}
+}
+
+/* ── 히어로 밴드(정시·수시와 동일 수치) ── */
+.hero-band,body.hub .hero-band{position:relative;z-index:0;background:linear-gradient(180deg,var(--cobalt-deep) 0%,var(--cobalt) 100%);color:#fff;padding:0 0 20px;margin-top:0}
+.hero-band::before{content:none}
+.hero-band::after,body.hub .hero-band::after{content:"";position:absolute;left:0;right:0;bottom:-1px;width:auto;height:22px;transform:none;background:var(--bg-color);border-radius:22px 22px 0 0;pointer-events:none}
+.hero-band .hero,body.hub .hero-band .hero{padding:12px 18px 16px;margin-bottom:0;text-align:left}
+@media (min-width:560px){ .hero-band .hero,body.hub .hero-band .hero{padding:12px 16px 16px} }
+.hero-band h1,.hero-band .hero h1,body.hub .hero-band h1{margin:0 0 6px;font-size:clamp(21px,5.4vw,28px);line-height:1.22;letter-spacing:-.6px;font-weight:800;color:#fff}
+.hero-band h1 em,.hero-band .hero h1 em{font-style:normal;color:#fff}
+.hero-band .hero-sub,body.hub .hero-band .hero-sub{margin:0;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.82);font-weight:500}
+.hero-band .stats,body.hub .hero-band .stats{display:flex;flex-wrap:wrap;margin:10px 0 0;gap:6px}
+.hero-band .stat,body.hub .hero-band .stats .stat{display:inline-flex;align-items:baseline;gap:4px;font-size:11px;font-weight:400;line-height:1.5;color:rgba(255,255,255,.88);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 9px}
+.hero-band .stat b,body.hub .hero-band .stats .stat b{font-size:11.5px;font-weight:700;color:#fff}
+/* 대학별 상세 히어로 — 브레드크럼(뒤로가기) · 부제 · 배지 · 구역 칩 */
+.hero-band .crumb{font-size:11px;line-height:1.3;margin:0 0 6px;display:flex;gap:6px;flex-wrap:wrap;color:rgba(255,255,255,.82)}
+.hero-band .crumb a{color:#fff;text-decoration:none}
+.hero-band .sub{margin:0 0 10px;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.86);font-weight:500}
+.hero-band .badges{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0 0}
+.hero-band .badges .badge{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.26);color:#fff;font-weight:800;font-size:11px;padding:3px 9px}
+.hero-band .chips{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0 0}
+.hero-band .chips a{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#fff;font-size:11.5px;font-weight:800;padding:6px 11px;border-radius:999px;text-decoration:none}
+.hero-band .chips a:hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.42);color:#fff}
+
+/* ── 히어로 하단에 겹쳐 올라오는 화이트 시트(검색 · 인기 검색 · 필터) ── */
+.hub-sheet{
+  position:relative;z-index:1;width:calc(100% - 32px);max-width:728px;margin:-22px auto 0;
+  padding:14px 14px 13px;background:var(--panel);border:1px solid var(--line);border-radius:22px;
+  box-shadow:0 1px 2px rgba(15,23,42,.04), 0 14px 34px color-mix(in srgb,var(--cobalt) 10%,transparent);
+  display:flex;flex-direction:column;gap:13px;
+}
+html[data-theme="dark"] .hub-sheet{box-shadow:0 1px 2px rgba(0,0,0,.3)}
+@media (max-width:560px){ .hub-sheet{width:calc(100% - 36px);max-width:724px;padding:16px 16px 15px} }
+@media (min-width:1080px){ .hub-sheet{max-width:1040px} }
+.hub-sheet .search{position:relative;display:block;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
+.hub-sheet .search:focus-within{border:0;outline:none}
+.hub-sheet .search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--dim);pointer-events:none}
+.hub-sheet .search input{width:100%;padding:13px 42px 13px 40px;font-family:inherit;font-size:15px;line-height:1.45;color:var(--text);background:var(--surface-soft);border:1px solid var(--line);border-radius:14px;outline:none;box-shadow:none;-webkit-appearance:none;appearance:none;transition:border-color .18s,background .18s}
+.hub-sheet .search input::placeholder{color:var(--dim)}
+.hub-sheet .search input:focus{border-color:var(--cobalt);background:var(--surface-strong)}
+.hub-sheet .search input::-webkit-search-cancel-button{display:none}
+.hub-sheet .search .clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--surface-strong);color:var(--muted);font-family:inherit;font-size:12px;line-height:1;cursor:pointer}
+@media (max-width:560px){ .hub-sheet .search input{padding:14px 42px;font-size:16px} }
+
+/* 필터 그룹: 라벨은 칩 위 한 줄, 칩은 가로 스크롤 1줄(줄바꿈 어긋남 없음) */
+@media (max-width:999px){ .fgrid{display:flex;flex-direction:column;gap:13px} }
+.fgroup{min-width:0}
+.fg-label{display:block;font-size:12px;font-weight:800;letter-spacing:-.2px;color:var(--text-body);margin:0 2px 7px}
+.fg-chips{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 0 2px}
+.fg-chips::-webkit-scrollbar{display:none}
+.fg-chips .chip{flex:0 0 auto;font-family:inherit;font-size:13px;font-weight:700;line-height:1.2;color:var(--muted);background:var(--surface-soft);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap;box-shadow:none;transition:background .16s,color .16s,border-color .16s}
+.fg-chips .chip:hover{border-color:var(--line2);color:var(--text)}
+.fg-chips .chip[aria-pressed="true"]{color:#fff;background:var(--cobalt);border-color:transparent;font-weight:800;box-shadow:0 4px 14px color-mix(in srgb,var(--cobalt) 26%,transparent)}
+.fgroup.kw .fg-chips .chip{font-size:11.5px;padding:6px 11px}
+@media (max-width:560px){
+  .fg-chips{gap:8px}
+  .fg-chips .chip{padding:9px 15px}
+  .fgroup.kw .fg-chips .chip{padding:7px 12px}
+}
+@media (min-width:1000px){
+  .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 24px}
+}
+.hub-sheet .filter-reset-row{display:flex;margin:0}
+.hub-sheet .chip.filter-reset{font-size:11.5px;font-weight:800;padding:7px 12px;color:var(--cobalt);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:999px;box-shadow:none}
+html[data-theme="dark"] .hub-sheet .chip.filter-reset{color:var(--accent-ink)}
+.hub-sheet .chip.filter-reset:hover{border-color:var(--cobalt);color:var(--cobalt)}
+
+/* ── 목록 위 안내·개수 ── */
+.result-note{margin:0 2px 10px;font-size:11px;line-height:1.6;color:var(--muted)}
+.count-row{margin:2px 2px 10px;gap:8px}
+.count{margin:0;font-size:12px;font-weight:400;color:var(--dim)}
+.count b{color:var(--text);font-weight:800}
+
+/* ── 카드 — 화이트 라운드(정시·수시 카드와 동일) ── */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px 15px 14px;margin-bottom:13px;box-shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 22px color-mix(in srgb,var(--cobalt) 6%,transparent)}
+html[data-theme="dark"] .card{box-shadow:0 1px 2px rgba(0,0,0,.3)}
+@media (max-width:560px){ .card{padding:18px 16px 16px;margin-bottom:15px} }
+
+/* ── 모바일 비교표 → 배경 위 개별 라운드 카드(바깥 테두리 박스 없음) ── */
+@media (max-width:860px){
+  .table-wrap{background:transparent;border:0;border-radius:0;box-shadow:none;overflow:visible}
+  table.compare{display:block;min-width:0;border-collapse:collapse}
+  table.compare caption{display:block;font-size:11px;line-height:1.6;color:var(--muted);padding:0 2px 12px;border:0}
+  table.compare tbody{display:grid;gap:13px}
+  table.compare tr{display:block;background:var(--panel);border:1px solid var(--line);border-radius:19px;padding:18px 16px 16px;margin:0;box-shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 22px color-mix(in srgb,var(--cobalt) 7%,transparent)}
+  html[data-theme="dark"] table.compare tr{box-shadow:0 1px 2px rgba(0,0,0,.3)}
+  table.compare td{display:block;border:0;border-bottom:1px dashed var(--line);padding:6px 0 6px 92px}
+  table.compare td::before{content:attr(data-label);left:0;top:8px;width:84px;font-size:10.5px;font-weight:800;color:var(--dim);line-height:1.5}
+  table.compare td:last-child{border-bottom:0}
+  table.compare td.col-name{padding:0 0 10px;border-bottom:1px solid var(--line);margin-bottom:4px}
+  table.compare td.col-name::before{content:none}
+  table.compare .u-link{font-size:18px;font-weight:800;letter-spacing:-.45px;line-height:1.3}
+  table.compare .cell-sub{font-size:12.5px;color:var(--muted);margin-top:2px}
+  table.compare .cell-links{margin-top:7px;gap:5px}
+  table.compare .cell-links a{font-size:11px;font-weight:800;color:var(--text-body);background:var(--chip);border:1px solid var(--line);border-radius:7px;padding:3px 7px}
+}

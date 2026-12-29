@@ -268,24 +268,50 @@ def head_html(title, desc, url, jsonlds, og_type="website", site_name="입시한
 </head>"""
 
 
+BRAND_NAME = "편입한입"
+BRAND_SUB = "대학별 2027 편입모집요강"
+YT_URL = "https://www.youtube.com/@jeongsihanip"
+YT_LABEL = "정시한입 유튜브 채널"
+SITE_ITEMS = [
+    ("jeongsi", "/jeongsi/", "정시", "정시한입(정시모집) 사이트로 이동"),
+    ("susi", "/susi/", "수시", "수시한입(수시모집) 사이트로 이동"),
+    ("transfer", "/transfer/", "편입", "편입한입(2027 편입 모집요강 비교)으로 이동"),
+    ("graduate", "/graduate/", "대학원", "대학원한입(대학원 제도·2027 전기 모집요강 비교)으로 이동"),
+]
+
+
 def header_html(active):
-    def item(href, key, label):
+    """정시·수시(07 다이내믹 코발트)와 동일한 헤더: 섹션 브랜드 + [정시|수시|편입|대학원] 전환 + [해|달] 세그먼트 + 유튜브 원형 버튼."""
+    items = []
+    for key, href, label, aria in SITE_ITEMS:
         if key == active:
-            return f'<a class="on" href="{href}" aria-current="page">{label}</a>'
-        return f'<a href="{href}">{label}</a>'
+            items.append('<span class="ss-item is-on" aria-current="page">%s</span>' % label)
+        else:
+            items.append('<a class="ss-item" href="%s" aria-label="%s">%s</a>' % (href, aria, label))
+    site_switch = "\n      ".join(items)
     return f"""<header class="top">
   <div class="wrap top-in">
     <a class="brand" href="/" aria-label="입시한입 홈으로 이동">
       <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
-      <span>입시한입<small>정시 · 수시 · 편입 · 대학원</small></span>
+      <span><b>{BRAND_NAME}</b><small>{BRAND_SUB}</small></span>
     </a>
-    <nav class="nav" aria-label="입시 시기 전환">
-      {item('/jeongsi/', 'jeongsi', '정시')}
-      {item('/susi/', 'susi', '수시')}
-      {item('/transfer/', 'transfer', '편입')}
-      {item('/graduate/', 'graduate', '대학원')}
+    <nav class="site-switch" aria-label="입시 시기 전환">
+      {site_switch}
     </nav>
-    <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
+    <div class="theme-switch" role="group" aria-label="화면 테마 선택">
+      <button type="button" data-theme-set="light" aria-pressed="true" title="화이트 모드">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+        <span>라이트</span>
+      </button>
+      <button type="button" data-theme-set="dark" id="theme-btn" aria-pressed="false" title="다크 모드">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.5 14.6A8.5 8.5 0 1 1 9.4 3.5a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
+        <span>다크</span>
+      </button>
+    </div>
+    <a class="ch-link" href="{YT_URL}" target="_blank" rel="noopener" aria-label="{YT_LABEL}">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.1 5 12 5 12 5s-6.1 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.9 2 12 2 12s0 3.1.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.9 19 12 19 12 19s6.1 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.1 22 12 22 12s0-3.1-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
+      <span>유튜브</span>
+    </a>
   </div>
 </header>"""
 
@@ -306,12 +332,17 @@ def mnav_html(active):
 
 THEME_SCRIPT = """<script>
 (function(){
-  var KEY='ipsihanip-theme', root=document.documentElement, btn=document.getElementById('theme-btn');
+  var KEY='ipsihanip-theme', root=document.documentElement;
+  var btns=[].slice.call(document.querySelectorAll('[data-theme-set]'));
   var META_LIGHT='#0F766E', META_DARK='#115E59';
-  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT); }
+  function apply(t){
+    root.setAttribute('data-theme',t);
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-theme-set')===t)); });
+    var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT);
+  }
   var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
   apply(saved==='dark'?'dark':'light');
-  btn.addEventListener('click',function(){ var n=root.getAttribute('data-theme')==='light'?'dark':'light'; apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} });
+  btns.forEach(function(b){ b.addEventListener('click',function(){ var n=b.getAttribute('data-theme-set'); apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} }); });
 })();
 (function(){
   var b=document.createElement('button'); b.type='button'; b.className='to-top';
@@ -332,6 +363,7 @@ HUB_FILTER_JS = r"""<script>
   var clearBtn=document.getElementById('clear');
   var countEl=document.getElementById('count');
   var resetBtn=document.getElementById('filter-reset');
+  var resetRow=resetBtn?resetBtn.closest('.filter-reset-row'):null;
   var emptyEl=document.getElementById('empty');
   var tableEl=document.getElementById('compare-table');
   var rows=[].slice.call(document.querySelectorAll('#compare-table tbody tr'));
@@ -376,6 +408,7 @@ HUB_FILTER_JS = r"""<script>
     if(emptyEl) emptyEl.hidden = shown>0;
     if(tableEl) tableEl.style.display = shown>0 ? '' : 'none';
     if(resetBtn) resetBtn.hidden = !hasCond;
+    if(resetRow) resetRow.hidden = !hasCond;
     chips.forEach(function(c){
       var f=c.getAttribute('data-filter');
       c.setAttribute('aria-pressed', String(state[f]===c.getAttribute('data-value')));
@@ -527,22 +560,22 @@ def build_hub(data):
         '<body class="transfer hub">',
         '<a class="skip" href="#list">대학 비교표로 바로가기</a>',
         header_html("transfer"),
-        '<main class="wrap hub-wrap" id="main">',
-        '  <div class="hero-band">',
-        '  <p class="crumb"><a href="/">입시한입</a> <span>›</span> <span>편입한입</span></p>',
-        '  <div class="hero">',
-        '    <h1>편입한입 — 2027학년도 편입 모집요강 비교</h1>',
-        '    <p class="hero-sub">%d개 대학 편입 모집요강을 항목별로 나란히 비교</p>' % n,
-        '    <div class="stats"><span class="stat"><b>%d</b>개 대학</span><span class="stat">기준일 <b>%s</b></span><span class="stat"><b>2027학년도 전기</b></span></div>' % (n, esc(updated)),
+        '<div class="hero-band">',
+        '  <div class="wrap hero">',
+        '    <h1>2027학년도<br><em>대학별 편입모집요강</em> 한 곳에</h1>',
+        '    <p class="hero-sub">%d개 대학 편입 전형·공인영어·인원 한눈에</p>' % n,
+        '    <div class="stats"><span class="stat"><b>%d</b>개 대학</span><span class="stat">기준일 <b>%s</b></span></div>' % (n, esc(str(updated).replace("-", "."))),
         '  </div>',
+        '</div>',
+        '<section class="wrap hub-sheet" id="search-top" aria-label="대학 검색·필터">',
+        '  <div class="search">',
+        '    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+        '    <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" aria-keyshortcuts="/" title="‘/’ 키로 검색창에 바로 입력" placeholder="대학명·지역·전형 검색 (예: 건국대, 공인영어, 학사편입)" aria-label="대학명 또는 전형 검색" aria-controls="compare-table" />',
+        '    <button class="clear" id="clear" type="button" aria-label="검색어 지우기" hidden>✕</button>',
         '  </div>',
-        '  <div class="controls" id="search-top">',
-        '    <div class="search">',
-        '      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
-        '      <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" aria-keyshortcuts="/" title="‘/’ 키로 검색창에 바로 입력" placeholder="대학명·지역·전형 검색 (예: 건국대, 공인영어, 학사편입)" aria-label="대학명 또는 전형 검색" aria-controls="compare-table" />',
-        '      <button class="clear" id="clear" type="button" aria-label="검색어 지우기" hidden>✕</button>',
-        '    </div>',
-        '    <div class="filters" role="group" aria-label="인기 검색어"><span class="kw-label">인기 검색</span>',
+        '  <div class="fgroup kw" role="group" aria-label="인기 검색어">',
+        '    <span class="fg-label">인기 검색</span>',
+        '    <div class="fg-chips">',
         '      <button class="chip" type="button" data-kw="건국대">건국대</button>',
         '      <button class="chip" type="button" data-kw="서울대">서울대</button>',
         '      <button class="chip" type="button" data-kw="부산대">부산대</button>',
@@ -550,11 +583,24 @@ def build_hub(data):
         '      <button class="chip" type="button" data-kw="공인영어">공인영어</button>',
         '      <button class="chip" type="button" data-kw="군위탁">군위탁</button>',
         '    </div>',
-        '    <div class="filters" role="group" aria-label="지역 필터"><span class="kw-label">지역</span>%s</div>' % region_chips(),
-        '    <div class="filters" role="group" aria-label="전형 유형 필터"><span class="kw-label">전형 유형</span>%s</div>' % track_chips(),
-        '    <div class="filters" role="group" aria-label="공인영어 반영 여부 필터"><span class="kw-label">공인영어</span>%s</div>' % eng_chips(),
-        '    <div class="filters filter-reset-row"><button class="chip filter-reset" type="button" id="filter-reset" hidden>검색·필터 초기화</button></div>',
         '  </div>',
+        '  <div class="fgrid">',
+        '    <div class="fgroup" role="group" aria-label="지역 필터">',
+        '      <span class="fg-label">지역</span>',
+        '      <div class="fg-chips">%s</div>' % region_chips(),
+        '    </div>',
+        '    <div class="fgroup" role="group" aria-label="전형 유형 필터">',
+        '      <span class="fg-label">전형 유형</span>',
+        '      <div class="fg-chips">%s</div>' % track_chips(),
+        '    </div>',
+        '    <div class="fgroup" role="group" aria-label="공인영어 반영 여부 필터">',
+        '      <span class="fg-label">공인영어</span>',
+        '      <div class="fg-chips">%s</div>' % eng_chips(),
+        '    </div>',
+        '  </div>',
+        '  <div class="fgroup filter-reset-row"><button class="chip filter-reset" type="button" id="filter-reset" hidden>검색·필터 초기화</button></div>',
+        '</section>',
+        '<main class="wrap" id="main">',
         '  <section id="list" aria-label="대학 비교표">',
         '  <p class="result-note">대학 표시 순서는 권역·자료 정리 순서이며 대학 서열이 아닙니다. 모집요강 원문을 요약한 참고용 정보이므로 지원 전 각 대학 입학처 원문을 확인하세요.</p>',
         '  <div class="count-row"><div class="count" id="count" role="status" aria-live="polite"><b>%d</b>개 대학</div></div>' % n,
@@ -800,18 +846,20 @@ def build_u(u, data, all_unis, grad_ids, jeongsi_ids, susi_ids, today):
         '<body class="transfer">',
         '<a class="skip" href="#main">본문 바로가기</a>',
         header_html("transfer"),
-        '<main class="wrap" id="main">',
-        '  <div class="hero-band">',
-        '  <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/transfer/">편입한입</a> <span>›</span> <span>%s</span></p>' % esc(name),
-        '  <h1>%s 2027학년도 편입학 모집요강 요약</h1>' % esc(name),
-        '  <p class="sub">%s · 기준 2027학년도 전기(2026년 12월 공개분) · 기준일 %s</p>' % (
+        '<div class="hero-band">',
+        '  <div class="wrap hero">',
+        '    <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/transfer/">편입한입</a> <span>›</span> <span>%s</span></p>' % esc(name),
+        '    <h1>%s 2027학년도 편입학 모집요강 요약</h1>' % esc(name),
+        '    <p class="sub">%s · 기준 2027학년도 전기(2026년 12월 공개분) · 기준일 %s</p>' % (
             esc(" · ".join([x for x in [u.get("campus"), u.get("region")] if x])), esc(updated)),
-        '  <div class="badges">%s<span class="badge %s">공인영어 %s</span></div>' % ("".join(quota_badges), eng_cls, esc(eng)),
-        '  <nav class="chips" aria-label="이 페이지 구역 바로가기">',
-        '    <a href="#summary">핵심 요약</a><a href="#eligibility">지원자격·선수학점</a><a href="#evaluation">전형 요소·필기</a>',
-        '    <a href="#english">공인영어</a><a href="#schedule">일정</a><a href="#competition">경쟁률</a><a href="#faq">FAQ</a><a href="#official">공식 자료</a>',
-        '  </nav>',
+        '    <div class="badges">%s<span class="badge %s">공인영어 %s</span></div>' % ("".join(quota_badges), eng_cls, esc(eng)),
+        '    <nav class="chips" aria-label="이 페이지 구역 바로가기">',
+        '      <a href="#summary">핵심 요약</a><a href="#eligibility">지원자격·선수학점</a><a href="#evaluation">전형 요소·필기</a>',
+        '      <a href="#english">공인영어</a><a href="#schedule">일정</a><a href="#competition">경쟁률</a><a href="#faq">FAQ</a><a href="#official">공식 자료</a>',
+        '    </nav>',
         '  </div>',
+        '</div>',
+        '<main class="wrap" id="main">',
         related_html,
         '  <section class="card" id="summary">',
         '    <h2>핵심 요약</h2>',
