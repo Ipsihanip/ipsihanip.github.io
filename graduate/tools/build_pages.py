@@ -387,14 +387,42 @@ HUB_FILTER_JS = r"""<script>
   var resetBtn=document.getElementById('filter-reset');
   var resetRow=resetBtn?resetBtn.closest('.filter-reset-row'):null;
   var emptyEl=document.getElementById('empty');
+  var suggestEl=document.getElementById('suggest');
   var tableEl=document.getElementById('compare-table');
+  var tbodyEl=tableEl?tableEl.querySelector('tbody'):null;
   var rows=[].slice.call(document.querySelectorAll('#compare-table tbody tr'));
   var chips=[].slice.call(document.querySelectorAll('.chip[data-filter]'));
   var total=rows.length;
   var KEYS=["division","term","eng"];
   var state={q:''};
   KEYS.forEach(function(k){ state[k]='전체'; });
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function norm(s){ return String(s||'').toLowerCase().replace(/\s+/g,' ').trim(); }
+  /* 약칭 검색(search.js): 대학명 별칭(건대·연대·SNU…) + 행의 data-text(전형·일정·영어 등 키워드) */
+  var items=rows.map(function(tr){
+    var a=tr.querySelector('.u-link');
+    return { id:tr.getAttribute('data-id')||'', row:tr, name:a?a.textContent.trim():'', departments:[tr.getAttribute('data-text')||''] };
+  });
+  var searchCache={q:null,res:null};
+  function searchMap(q){
+    var key=String(q||'').trim().toLowerCase();
+    if(searchCache.q===key && searchCache.res) return searchCache.res;
+    var map={};
+    if(key && window.IpsihanipSearch){
+      IpsihanipSearch.searchUniversities(items,key).forEach(function(r){ map[r.item.id]=r; });
+    }
+    searchCache={q:key,res:map};
+    return map;
+  }
+  function suggestFor(q){
+    if(!window.IpsihanipSearch) return null;
+    return IpsihanipSearch.suggestQuery(items,q);
+  }
+  function reorder(list){
+    if(!tbodyEl) return;
+    var rest=rows.filter(function(tr){ return list.indexOf(tr)<0; });
+    list.concat(rest).forEach(function(tr){ tbodyEl.appendChild(tr); });
+  }
   function applyUrl(){
     try{
       var p=new URLSearchParams();
@@ -405,8 +433,9 @@ HUB_FILTER_JS = r"""<script>
     }catch(e){}
   }
   function render(){
-    var tokens=norm(state.q).split(' ').filter(Boolean);
-    var shown=0;
+    var q=state.q.trim();
+    var smap=q?searchMap(q):null;
+    var shown=0, matched=[];
     rows.forEach(function(tr){
       var ok=true;
       for(var i=0;i<KEYS.length && ok;i++){
@@ -415,19 +444,34 @@ HUB_FILTER_JS = r"""<script>
         if(k==='track'){ if((tr.getAttribute('data-track')||'').split(' ').indexOf(v)<0) ok=false; }
         else if(tr.getAttribute('data-'+k)!==v) ok=false;
       }
-      if(ok && tokens.length){
-        var hay=norm(tr.getAttribute('data-text'));
-        for(var j=0;j<tokens.length;j++){ if(hay.indexOf(tokens[j])<0){ ok=false; break; } }
-      }
+      if(ok && q && !smap[tr.getAttribute('data-id')||'']) ok=false;
       tr.hidden=!ok;
-      if(ok) shown++;
+      if(ok){ shown++; matched.push(tr); }
     });
-    var hasCond=!!state.q;
+    /* 검색어가 있으면 추천순 = search.js 점수 순(동점은 원래 표 순서), 없으면 원래 표 순서로 되돌림 */
+    if(q && matched.length>1){
+      matched=matched.slice().sort(function(a,b){
+        var sa=smap[a.getAttribute('data-id')||''].score, sb=smap[b.getAttribute('data-id')||''].score;
+        return sb-sa;
+      });
+      reorder(matched);
+    } else if(!q){
+      reorder(rows);
+    }
+    var hasCond=!!q;
     KEYS.forEach(function(k){ if(state[k]!=='전체') hasCond=true; });
     countEl.innerHTML = shown===total
       ? '<b>'+total+'</b>개 대학'
       : '<b>'+shown+'</b> / '+total+'개 대학 <span class="muted">(조건에 맞는 대학)</span>';
     if(emptyEl) emptyEl.hidden = shown>0;
+    if(suggestEl){
+      var hasAny = q ? Object.keys(smap).length>0 : false;
+      var sug = (shown===0 && q && !hasAny) ? suggestFor(q) : null;
+      if(sug){
+        suggestEl.innerHTML='<button type="button" class="chip suggest" data-suggest="'+esc(sug)+'">‘'+esc(sug)+'’를 찾으셨나요?</button>';
+        suggestEl.hidden=false;
+      } else { suggestEl.hidden=true; suggestEl.innerHTML=''; }
+    }
     if(tableEl) tableEl.style.display = shown>0 ? '' : 'none';
     if(resetBtn) resetBtn.hidden = !hasCond;
     if(resetRow) resetRow.hidden = !hasCond;
@@ -446,6 +490,11 @@ HUB_FILTER_JS = r"""<script>
   if(clearBtn) clearBtn.addEventListener('click',function(){ qEl.value=''; state.q=''; applyUrl(); render(); qEl.focus(); });
   [].forEach.call(document.querySelectorAll('[data-kw]'),function(b){
     b.addEventListener('click',function(){ qEl.value=b.getAttribute('data-kw'); state.q=qEl.value; applyUrl(); render(); });
+  });
+  document.addEventListener('click',function(e){
+    var s=e.target.closest?e.target.closest('[data-suggest]'):null;
+    if(!s) return;
+    qEl.value=s.getAttribute('data-suggest'); state.q=qEl.value; applyUrl(); render();
   });
   function resetAll(){
     qEl.value=''; state.q='';
@@ -744,7 +793,7 @@ def build_hub(data):
         '    </tbody>',
         '  </table>',
         '  </div>',
-        '  <div class="empty" id="empty" hidden>조건에 맞는 대학이 없습니다. 검색어나 필터를 바꾸거나 초기화해 보세요.<br><button class="btn" type="button" data-reset-filters>검색·필터 초기화</button></div>',
+        '  <div class="empty" id="empty" hidden>조건에 맞는 대학이 없습니다. 검색어나 필터를 바꾸거나 초기화해 보세요.<div id="suggest" class="suggest-row" hidden></div><br><button class="btn" type="button" data-reset-filters>검색·필터 초기화</button></div>',
         '  <details class="acc" style="margin-top:12px"><summary>공인영어 요건 구분 기준</summary><div class="acc-body"><ul class="notice-list">%s</ul></div></details>' % eng_legend,
         '</section>',
         '<details class="u-links"><summary>대학별 대학원 모집요강 바로가기 · <b>%d개 대학</b></summary><ul>%s</ul></details>' % (n, u_links),
@@ -769,6 +818,7 @@ def build_hub(data):
         '    <p>자료 출처: 각 대학 대학원 입학처 2027학년도 전기 모집요강·공지, 고등교육법·시행령, KARIC, 대학알리미·교육부·한국장학재단 공공데이터(2차 인용 포함). 본 사이트는 대학 공식 사이트가 아니며 대학 로고·모집요강 원문을 복제하지 않습니다. · 기준일 %s</p>' % esc(updated),
         '  </div>',
         '</footer>',
+        '<script src="/search.js"></script>',
         HUB_FILTER_JS,
         THEME_SCRIPT,
         mnav_html("graduate"),

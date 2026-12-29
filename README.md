@@ -11,6 +11,7 @@ ipsihanip.github.io/
 ├─ style.css / landing.css   대문 스타일 / 편입·대학원 허브·대학별 페이지 공용 스타일
 ├─ og/og-ipsi.png
 ├─ manifest.webmanifest  앱 매니페스트(name 입시한입, theme/background #0d152a, icons 192/512)
+├─ search.js             약칭 검색 공용 스크립트(건대·연대·SNU·의예·컴공… 대학·학과 별칭, 0건 오타 제안) — 정시·수시·편입·대학원 허브가 모두 로드
 ├─ apple-touch-icon.png · favicon.ico · favicon-32x32.png · icons/icon-192.png · icons/icon-512.png
 ├─ robots.txt            /stats/ 만 차단, 전체 허용 + Sitemap
 ├─ sitemap.xml           전체 URL 564개 (tools/build_sitemap.py 생성)
@@ -82,4 +83,5 @@ git add -A && git commit -m "..." && git push origin main   # → https://ipsiha
 ```bash
 export LD_LIBRARY_PATH=/workspace/work/chromium-libs/usr/lib/x86_64-linux-gnu:/workspace/work/chromium-libs/lib/x86_64-linux-gnu
 python3 tests/verify_site.py        # sitemap 전 URL 200·주요 페이지 렌더·모바일 넘침·콘솔 오류·허브 검색/필터/초기화 점검
+python3 tests/test_search_aliases.py  # search.js 단위 테스트 + 정시·수시·편입·대학원 약칭 검색·0건 제안 E2E (2026-12-30)
 ```
