@@ -92,12 +92,18 @@ def main():
                 html_files.append(os.path.join(dirpath, fn))
     need = ['rel="icon" href="/favicon.ico"', 'rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"',
             'rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"', 'rel="manifest" href="/manifest.webmanifest"',
-            'name="apple-mobile-web-app-title" content="입시한입"', 'name="theme-color" content="#0d152a"']
+            'name="apple-mobile-web-app-title" content="입시한입"']
+    # 섹션별 시그니처 컬러 theme-color (2026-12-29): 대문·정시 #1D4ED8 / 수시 #B45309 / 편입 #0F766E / 대학원 #5B21B6
+    SECTION_THEME = [("susi/", "#B45309"), ("transfer/", "#0F766E"), ("graduate/", "#5B21B6"), ("jeongsi/", "#1D4ED8")]
     for fp in html_files:
         h = open(fp, encoding="utf-8").read()
-        miss = [n for n in need if n not in h]
+        rel = os.path.relpath(fp, ROOT).replace(os.sep, "/")
+        exp_theme = "#1D4ED8" if rel == "index.html" else "#0d152a"  # 대문=코발트, 통계 대시보드(stats/)는 기존 네이비 유지
+        exp_theme = next((col for pre, col in SECTION_THEME if rel.startswith(pre)), exp_theme)
+        theme_tag = 'name="theme-color" content="%s"' % exp_theme
+        miss = [n for n in need if n not in h] + ([theme_tag] if theme_tag not in h else [])
         if miss:
-            head_bad.append((os.path.relpath(fp, ROOT), miss))
+            head_bad.append((rel, miss))
     check("전 HTML %d개 페이지 아이콘·매니페스트·theme-color 태그" % len(html_files), not head_bad, head_bad[:4])
 
     with sync_playwright() as p:

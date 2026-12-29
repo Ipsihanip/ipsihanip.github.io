@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>대학원한입 — 대학원 제도와 2027 전기 모집요강 비교 (22개 대학) | 입시한입</title>
 <meta name="description" content="대학원 제도 개요(일반·전문·특수대학원, 수업연한, 모집 시기, 표준 지표 12개, 등록금·장학 통계)와 2027학년도 전기 일반대학원 모집요강을 공개한 22개 대학의 원서 접수 일정·전형 요소·영어 요건·학비·비고를 비교합니다. 공개 자료 참고용이며 합격을 보장하지 않습니다." />
-<meta name="theme-color" content="#0d152a" id="meta-theme" />
+<meta name="theme-color" content="#5B21B6" id="meta-theme" />
 <link rel="canonical" href="https://ipsihanip.github.io/graduate/" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="website" />
@@ -268,7 +268,8 @@
 <script>
 (function(){
   var KEY='ipsihanip-theme', root=document.documentElement, btn=document.getElementById('theme-btn');
-  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; }
+  var META_LIGHT='#5B21B6', META_DARK='#4C1D95';
+  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT); }
   var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
   apply(saved==='dark'?'dark':'light');
   btn.addEventListener('click',function(){ var n=root.getAttribute('data-theme')==='light'?'dark':'light'; apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} });

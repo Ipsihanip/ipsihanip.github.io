@@ -28,7 +28,7 @@ SECTION_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.path.dirname(SECTION_DIR)
 BASE = "https://ipsihanip.github.io/graduate"
 GA = "G-MZ5B4J0HXY"
-NAVY = "#0d152a"
+NAVY = "#5B21B6"  # 섹션 시그니처 컬러(라이트) — theme-color·헤더 대표색
 OG_IMAGE = "https://ipsihanip.github.io/og/og-ipsi.png"
 
 DEFAULT_DISCLAIMER = ("본 데이터는 각 대학이 공개한 모집요강과 법령·공공 통계를 요약한 참고 자료이며 공식 모집요강 원문을 대체하지 않습니다. "
@@ -272,7 +272,8 @@ def mnav_html(active):
 THEME_SCRIPT = """<script>
 (function(){
   var KEY='ipsihanip-theme', root=document.documentElement, btn=document.getElementById('theme-btn');
-  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; }
+  var META_LIGHT='#5B21B6', META_DARK='#4C1D95';
+  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT); }
   var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
   apply(saved==='dark'?'dark':'light');
   btn.addEventListener('click',function(){ var n=root.getAttribute('data-theme')==='light'?'dark':'light'; apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} });

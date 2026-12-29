@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>부산대학교 2027학년도 전기 대학원 모집요강 요약 | 대학원한입</title>
 <meta name="description" content="부산대학교 2027학년도 전기 대학원(모집 구분: 일반대학원) 모집요강 요약 — 모집 일정, 지원 자격, 전형 요소, 영어 요건, 제출 서류, 등록금·장학, 졸업요건·연구실 안내. 각 대학 대학원 입학처 공개 자료를 요약한 참고용이며 공식 모집요강 원문을 대체하지 않습니다." />
-<meta name="theme-color" content="#0d152a" id="meta-theme" />
+<meta name="theme-color" content="#5B21B6" id="meta-theme" />
 <link rel="canonical" href="https://ipsihanip.github.io/graduate/u/pusan.html" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -135,7 +135,8 @@
 <script>
 (function(){
   var KEY='ipsihanip-theme', root=document.documentElement, btn=document.getElementById('theme-btn');
-  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; }
+  var META_LIGHT='#5B21B6', META_DARK='#4C1D95';
+  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT); }
   var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
   apply(saved==='dark'?'dark':'light');
   btn.addEventListener('click',function(){ var n=root.getAttribute('data-theme')==='light'?'dark':'light'; apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} });

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>편입한입 — 2027 편입 모집요강 비교 (29개 대학) | 입시한입</title>
 <meta name="description" content="2027학년도 전기 편입학 모집요강을 29개 대학 기준으로 비교합니다. 일반·학사편입 모집인원, 선수학점, 전형 요소, 공인영어 요건, 원서 마감·고사·합격 발표 일정, 경쟁률(기준 연도 표기)을 한 표에서 확인하고 대학별 상세 페이지와 공식 모집요강 원문으로 이어집니다. 공개 자료 참고용이며 합격을 보장하지 않습니다." />
-<meta name="theme-color" content="#0d152a" id="meta-theme" />
+<meta name="theme-color" content="#0F766E" id="meta-theme" />
 <link rel="canonical" href="https://ipsihanip.github.io/transfer/" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="website" />
@@ -249,7 +249,8 @@
 <script>
 (function(){
   var KEY='ipsihanip-theme', root=document.documentElement, btn=document.getElementById('theme-btn');
-  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; }
+  var META_LIGHT='#0F766E', META_DARK='#115E59';
+  function apply(t){ root.setAttribute('data-theme',t); btn.textContent=t==='light'?'🌙':'☀'; var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT); }
   var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
   apply(saved==='dark'?'dark':'light');
   btn.addEventListener('click',function(){ var n=root.getAttribute('data-theme')==='light'?'dark':'light'; apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} });

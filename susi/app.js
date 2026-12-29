@@ -1057,7 +1057,7 @@
       b.setAttribute("aria-pressed", String(b.dataset.themeSet === theme));
     });
     var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", "#0d152a");
+    if (m) m.setAttribute("content", theme === "dark" ? "#78350F" : "#B45309");
   }
   var savedTheme = null;
   try { savedTheme = localStorage.getItem(THEME_KEY); } catch (e) {}

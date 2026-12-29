@@ -105,11 +105,11 @@ CSS = """
   --hard:#f87171;--hard-soft:rgba(248,113,113,.13);--hard-line:rgba(248,113,113,.4);
 }
 html[data-theme="light"]{
-  --bg:#F3F6FE;--panel:#FFFFFF;--panel2:#FFFFFF;--line:rgba(15,23,42,.07);--line2:rgba(15,23,42,.16);
+  --bg:#EFF6FF;--panel:#FFFFFF;--panel2:#FFFFFF;--line:rgba(15,23,42,.07);--line2:rgba(15,23,42,.16);
   --text:#0F172A;--body:#334155;--muted:#64748B;--dim:#94A3B8;--chip:rgba(15,23,42,.05);
   --accent:#1D4ED8;--gold:#B45309;--accent-soft:rgba(29,78,216,.08);--accent-line:rgba(29,78,216,.26);
   --btn-ink:#FFFFFF;
-  --cobalt:#1D4ED8;--cobalt-deep:#1A45C4;--amber:#F59E0B;
+  --cobalt:#1D4ED8;--cobalt-deep:#1E40AF;--amber:#F59E0B;
   --ok:#15803D;--ok-soft:rgba(22,163,74,.10);--ok-line:rgba(22,163,74,.32);
   --fit:#1D4ED8;--fit-soft:rgba(29,78,216,.09);--fit-line:rgba(29,78,216,.30);
   --bold:#B45309;--bold-soft:rgba(245,158,11,.12);--bold-line:rgba(245,158,11,.36);
@@ -671,7 +671,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>{title}</title>
 <meta name="description" content="{desc}" />
-<meta name="theme-color" content="#0d152a" id="meta-theme" />
+<meta name="theme-color" content="#1D4ED8" id="meta-theme" />
 <link rel="canonical" href="{url}" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -786,7 +786,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
     root.setAttribute("data-theme", t);
     btn.textContent = t === "light" ? "🌙" : "☀";
     var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", "#0d152a");
+    if (m) m.setAttribute("content", t === "dark" ? "#12266B" : "#1D4ED8");
   }}
   var saved = null;
   try {{ saved = localStorage.getItem(KEY); }} catch (e) {{}}
