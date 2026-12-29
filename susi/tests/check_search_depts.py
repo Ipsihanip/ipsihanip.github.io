@@ -119,6 +119,19 @@ def main():
         check('컴퓨터 검색: 표시 학과가 전부 "컴퓨터" 포함', names and all('컴퓨터' in n for n in names), names[:5])
         pg.screenshot(path=os.path.join(ROOT, 'tests', 'shot_search_computer.png'), full_page=False)
 
+        # 4) '대학명 + 학과명' 다중 검색어(공백) — 플레이스홀더 예시 '서울대 경영'
+        search(pg, '서울대 경영')
+        uids = pg.eval_on_selector_all('.card', 'els => els.map(e => e.dataset.uid)')
+        mnames = pg.eval_on_selector_all('.dept-item .dept-name', 'els => els.map(e => e.textContent)')
+        check('서울대 경영: 서울대 카드 표시', 'snu' in uids and pg.locator('.card').count() >= 1, uids[:5])
+        check('서울대 경영: 학과가 모두 "경영" 포함·자동 펼침',
+              mnames and all('경영' in n for n in mnames) and pg.locator('.dept-list').count() >= 1, mnames[:5])
+        search(pg, '건국대 경영')
+        mnames2 = pg.eval_on_selector_all('.dept-item .dept-name', 'els => els.map(e => e.textContent)')
+        check('건국대 경영: 카드 1곳·학과 2개(경영)',
+              pg.locator('.card').count() == 1 and pg.locator('.card').first.get_attribute('data-uid') == 'konkuk'
+              and mnames2 and all('경영' in n for n in mnames2), (pg.locator('.card').count(), mnames2))
+
         check('콘솔 오류 0', len(cons) == 0, cons[:3])
         pg.close(); ctx.close()
         b.close()

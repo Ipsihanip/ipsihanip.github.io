@@ -393,33 +393,48 @@
     if (d >= -0.6) return "소신";
     return "어려움";
   }
-  function deptQueryHit(uid, q) {
-    if (!q) return false;
+  // 검색어를 공백 단위 토큰으로 나눈다 ('서울대 경영'처럼 대학명+학과명을 함께 입력해도 찾도록)
+  function qTokens() {
+    var q = state.q.trim().toLowerCase();
+    return q ? q.split(/\s+/).filter(Boolean) : [];
+  }
+  // 이 대학 학과명에 그 토큰이 걸리는지
+  function deptNameHit(uid, t) {
+    if (!t) return false;
     var rows = deptRows(uid);
     if (!rows) return false;
     for (var i = 0; i < rows.length; i++) {
-      if (String(rows[i][0]).toLowerCase().indexOf(q) !== -1) return true;
+      if (String(rows[i][0]).toLowerCase().indexOf(t) !== -1) return true;
     }
     return false;
   }
-  // 검색어가 학과명에 하나라도 걸리는지(전체 학과 기준, 검색어별 캐시).
-  // 대학명에만 걸리는 검색어('건국대')로 학과 목록을 0개로 만들지 않기 위한 구분
-  var deptQCache = { q: null, v: "" };
-  function deptSearchQ() {
-    var q = state.q.trim().toLowerCase();
-    if (deptQCache.q === q) return deptQCache.v;
-    var v = "";
-    if (q) {
-      var ids = Object.keys(DEPTS);
-      for (var a = 0; a < ids.length && !v; a++) {
-        var rows = deptRows(ids[a]);
-        if (!rows) continue;
-        for (var b = 0; b < rows.length; b++) {
-          if (String(rows[b][0]).toLowerCase().indexOf(q) !== -1) { v = q; break; }
-        }
-      }
+  // 토큰이 모두 들어간 학과가 이 대학에 있는지 (토큰이 비면 false)
+  function deptQueryHit(uid, tokens) {
+    var ts = tokens || [];
+    if (!ts.length) return false;
+    var rows = deptRows(uid);
+    if (!rows) return false;
+    for (var i = 0; i < rows.length; i++) {
+      var name = String(rows[i][0]).toLowerCase(), ok = true;
+      for (var j = 0; j < ts.length; j++) { if (name.indexOf(ts[j]) === -1) { ok = false; break; } }
+      if (ok) return true;
     }
-    deptQCache = { q: q, v: v };
+    return false;
+  }
+  // 학과명에 하나라도 걸리는 검색 토큰만 학과 목록을 거른다(전체 학과 기준, 검색어별 캐시).
+  // 대학명에만 걸리는 검색어('건국대')로 학과 목록을 0개로 만들지 않기 위한 구분
+  var deptQCache = { q: null, v: [] };
+  function deptSearchQ() {
+    var ts = qTokens();
+    var key = ts.join(" ");
+    if (deptQCache.q === key) return deptQCache.v;
+    var ids = Object.keys(DEPTS), v = [];
+    ts.forEach(function (t) {
+      for (var a = 0; a < ids.length; a++) {
+        if (deptNameHit(ids[a], t)) { v.push(t); break; }
+      }
+    });
+    deptQCache = { q: key, v: v };
     return v;
   }
   function deptFilterOn() {
@@ -433,7 +448,10 @@
     var out = [];
     pool.forEach(function (o) {
       if (state.cat !== "전체" && o.cat !== state.cat) return;
-      if (dq && String(o.name).toLowerCase().indexOf(dq) === -1) return;
+      if (dq && dq.length) {
+        var nm = String(o.name).toLowerCase();
+        for (var i = 0; i < dq.length; i++) { if (nm.indexOf(dq[i]) === -1) return; }
+      }
       if (state.vband !== "전체" && deptBand(deptRep(o), g) !== state.vband) return;
       out.push(o);
     });
@@ -448,12 +466,15 @@
 
   function filtered() {
     var q = state.q.trim().toLowerCase();
+    var tokens = qTokens();
     var g = state.grade;
     var rows = state.items.filter(function (u) {
       if (state.focusUid && u.id !== state.focusUid) return false;
       var okType = state.type === "전체" || (u.types || []).indexOf(state.type) !== -1;
       var okRegion = state.region === "전체" || u.region === state.region;
-      var okQuery = !q || haystack(u).indexOf(q) !== -1 || deptQueryHit(u.id, q);
+      var okQuery = !tokens.length || tokens.every(function (t) {
+        return haystack(u).indexOf(t) !== -1 || deptQueryHit(u.id, [t]);
+      });
       var b = bandOf(u);
       var okBand = state.band === "전체" || b === state.band || b === "미등록";
       if (!okType || !okRegion || !okQuery || !okBand) return false;
@@ -478,10 +499,10 @@
         var da = ca ? Math.abs(ca.median - state.grade) : 99, db = cb ? Math.abs(cb.median - state.grade) : 99;
         return da - db;
       });
-    } else if (q) {
+    } else if (tokens.length) {
       rows.sort(function (a, b) {
-        var an = String(a.name || "").toLowerCase().indexOf(q) !== -1 ? 0 : 1;
-        var bn = String(b.name || "").toLowerCase().indexOf(q) !== -1 ? 0 : 1;
+        var an = tokens.some(function (t) { return String(a.name || "").toLowerCase().indexOf(t) !== -1; }) ? 0 : 1;
+        var bn = tokens.some(function (t) { return String(b.name || "").toLowerCase().indexOf(t) !== -1; }) ? 0 : 1;
         return an - bn;
       });
     }
@@ -606,12 +627,15 @@
     var filterOn = deptFilterOn();
     // 학과명에 실제로 걸린 검색어만 학과 목록을 거른다 (대학명 검색 시 '학과 0개'가 되던 문제)
     var dq = deptSearchQ();
-    var qHit = !!dq && deptQueryHit(u.id, q);
-    var focus = filterOn || !!dq;
+    var qHit = dq.length > 0 && deptQueryHit(u.id, dq);
+    var focus = filterOn || dq.length > 0;
     var open = typeof state.open[u.id] === "boolean" ? state.open[u.id] : qHit;
     var list = pool.filter(function (o) {
       if (state.cat !== "전체" && o.cat !== state.cat) return false;
-      if (dq && String(o.name).toLowerCase().indexOf(dq) === -1) return false;
+      if (dq && dq.length) {
+        var nm = String(o.name).toLowerCase();
+        for (var i = 0; i < dq.length; i++) { if (nm.indexOf(dq[i]) === -1) return false; }
+      }
       if (state.vband !== "전체" && deptBand(deptRep(o), g) !== state.vband) return false;
       return true;
     });
