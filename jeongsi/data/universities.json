@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -22,6 +22,21 @@
    "pdfUrl": "https://admission.konkuk.ac.kr/bbs/admission/6282/1224860/download.do",
    "shortsUrl": "https://youtube.com/shorts/OEZeBpUk8yc",
    "region": "서울"
+  },
+  {
+   "id": "konkuk-glocal",
+   "name": "건국대학교 글로컬캠퍼스",
+   "campus": "충북 충주 글로컬캠퍼스",
+   "group": [
+    "다군"
+   ],
+   "quota": "정시 279명 (수능 일반 142 · 지역인재 22 · 실기 115, 수시 이월 전) · 의예과 26명(일반 10·지역인재 16)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 19:00",
+   "summary": "전 모집단위 다군 수능 100%(디자인 수능40+실기60, 스포츠건강·골프산업 수능30+실기70) | 의예 제외 우수 2개 영역 각 50%(백분위) · 의예 국20·수30·영20·과탐30(표준점수)",
+   "noticeUrl": "https://enter.kku.ac.kr",
+   "pdfUrl": "https://enter.kku.ac.kr/upload_data/mojib/20260918113050_6.pdf",
+   "region": "지방",
+   "updated": "2026-12-30"
   },
   {
    "id": "snu",
@@ -55,6 +70,22 @@
    "region": "서울"
   },
   {
+   "id": "yonsei-mirae",
+   "name": "연세대학교 미래캠퍼스",
+   "campus": "강원 원주 미래캠퍼스",
+   "group": [
+    "가군",
+    "나군"
+   ],
+   "quota": "정시 316명 (가군 150 · 나군 166, 수시 이월 전) · 의예과 나군 21명",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 17:00",
+   "summary": "일반 수능 100%(1,000점+한국사 10) · 디자인예술학부 실기 | 의예 국200·수300·영100·과탐2과목300 | 강원인재(의예·지역의사)는 수시 이월 시에만",
+   "noticeUrl": "https://admission.yonsei.ac.kr/mirae",
+   "pdfUrl": "https://admission.yonsei.ac.kr/mirae/upload/guide/202609010938064GNJCJ.PDF",
+   "region": "지방",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "korea",
    "name": "고려대학교",
    "campus": "서울캠퍼스",
@@ -68,6 +99,23 @@
    "pdfUrl": "https://oku.korea.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&SITE_GROUP_NO=2&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1806&FILE_SEQ=2",
    "shortsUrl": "https://youtube.com/shorts/kaPeaNozlAQ",
    "region": "서울"
+  },
+  {
+   "id": "korea-sejong",
+   "name": "고려대학교 세종캠퍼스",
+   "campus": "세종특별자치시 세종캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 621명 (일반 525 · 지역인재 10 · 농어촌 55 · 사회배려자 26 · 특수교육 5, 수시 이월 전) · 약학과 가군 15명",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "전 전형 수능 100%(국제스포츠학부 수능60+실기40) · 수능최저 없음 | 자연·약학 국20·수35·영20·탐25",
+   "noticeUrl": "https://oku.korea.ac.kr/sejong/cms/FR_CON/index.do?MENU_ID=570&CONTENTS_NO=10",
+   "pdfUrl": "https://oku.korea.ac.kr/attach/202608/1788166269039_0.pdf",
+   "region": "지방",
+   "updated": "2026-12-30"
   },
   {
    "id": "kaist",
@@ -168,7 +216,7 @@
   {
    "id": "cau",
    "name": "중앙대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울캠퍼스 · 다빈치(안성)캠퍼스",
    "group": [
     "가군",
     "나군",
@@ -266,6 +314,22 @@
    "region": "서울"
   },
   {
+   "id": "dongguk-wise",
+   "name": "동국대학교 WISE캠퍼스",
+   "campus": "경북 경주 WISE캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 108명 + 정원외 특수교육 4명 (수시 이월 전) · 한의예과 다군 11명 · 의예과 다군 3명 · 간호학과 다군 20명",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%(디자인미술·스포츠건강·뷰티아트 수능30+실기70) · 일반 수능최저 없음 | 한의예·의예·간호 국25·수35·영20·탐20, 그 외 상위 2개 영역 각 50%(백분위)",
+   "noticeUrl": "https://ipsi.dongguk.ac.kr",
+   "pdfUrl": "https://ipsi.dongguk.ac.kr/resources/files/jungsi_2027.pdf",
+   "region": "지방",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "hongik",
    "name": "홍익대학교",
    "campus": "서울캠퍼스",
@@ -280,6 +344,22 @@
    "pdfUrl": "https://www.hongik.ac.kr/kr/admission/recruitment-regular.do?mode=download&articleNo=155914&attachNo=94256",
    "shortsUrl": "https://youtube.com/shorts/gw0V0EQQMHg",
    "region": "서울"
+  },
+  {
+   "id": "hongik-sejong",
+   "name": "홍익대학교 세종캠퍼스",
+   "campus": "세종특별자치시 세종캠퍼스",
+   "group": [
+    "가군",
+    "다군"
+   ],
+   "quota": "정시 427명 (인문·자연·자율전공 다군 · 미술계열 가군, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능우수자 수능 100%(미술 1단계 수능100 4배수→2단계 60+서류40) · 수능최저 전 전형 없음 | 인문 국/수 택1 40+탐40+영20 · 자연 국20·수35·탐30·영15",
+   "noticeUrl": "https://www.hongik.ac.kr/kr/admission",
+   "pdfUrl": "https://file.megastudy.net/FileServer/UNI_HWP/non_file/27jungsi/X27E01043.pdf",
+   "region": "지방",
+   "updated": "2026-12-30"
   },
   {
    "id": "sookmyung",
