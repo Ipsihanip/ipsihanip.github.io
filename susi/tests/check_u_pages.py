@@ -21,7 +21,9 @@ BASE = None
 SITE = os.path.basename(ROOT)
 LIVE_BASE = {
     'jeongsihanip-repo': 'https://ipsihanip.github.io/jeongsi',
+    'jeongsi': 'https://ipsihanip.github.io/jeongsi',
     'susihanip-web': 'https://ipsihanip.github.io/susi',
+    'susi': 'https://ipsihanip.github.io/susi',
 }[SITE]
 
 from playwright.sync_api import sync_playwright
