@@ -20,6 +20,8 @@ BASE = "https://ipsihanip.github.io/susi"
 ORIGIN = "https://ipsihanip.github.io"
 GA = "G-S9MYLSQM1V"
 TODAY = date.today().isoformat()
+# 화면에 표시하는 ‘기준일’은 빌드한 날짜가 아니라 데이터가 수집·갱신된 날짜(_meta.collected_at)로 고정한다.
+DATA_DATE = TODAY
 KINDS = ["교과", "종합", "논술", "실기"]
 KIND_FULL = {"교과": "학생부교과", "종합": "학생부종합", "논술": "논술", "실기": "실기"}
 
@@ -48,7 +50,10 @@ def crit_text(c):
         if c.get("count") == 1:
             return "1개 영역 %s등급 이내%s" % (c.get("limit"), lab)
         return "%d개 영역 합 %s%s" % (c.get("count") or 0, c.get("limit"), lab)
-    return "%s등급 %d개 이상%s" % (c.get("limit"), c.get("count") or 0, lab)
+    # topN = 영역 ‘각각’ limit등급 이내 (예: 3개 영역 각 1등급 이내)
+    if c.get("count") == 1:
+        return "1개 영역 %s등급 이내%s" % (c.get("limit"), lab)
+    return "%d개 영역 각 %s등급 이내%s" % (c.get("count") or 0, c.get("limit"), lab)
 
 
 def crit_extra(c):
@@ -279,6 +284,15 @@ footer{border-top-color:var(--line)}
   .to-top{bottom:calc(64px + env(safe-area-inset-bottom, 0px))}
   .toast{bottom:calc(74px + env(safe-area-inset-bottom, 0px))}
 }
+/* ── 종료 전형 상태 배너 · 개인정보 안내 (2026-12-29) ── */
+.status-banner{max-width:960px;margin:0 auto 6px;padding:11px 16px;border-radius:14px;border:1px solid rgba(245,158,11,.45);background:rgba(245,158,11,.12);color:var(--text);font-size:12.5px;line-height:1.6;text-align:center}
+.status-banner b{color:#B45309}
+html[data-theme="dark"] .status-banner b{color:#FBBF24}
+@media (min-width:900px){.status-banner{max-width:984px}}
+.privacy-line{margin:6px 0 0;color:var(--body);font-weight:700}
+.score-err{margin:8px 0 0;font-size:12px;font-weight:700;line-height:1.6;color:#fecaca;background:rgba(248,113,113,.14);border:1px solid rgba(248,113,113,.45);border-radius:9px;padding:8px 10px}
+html[data-theme="light"] .score-err{color:#991b1b;background:rgba(220,38,38,.07);border-color:rgba(220,38,38,.35)}
+input.invalid{border-color:#dc2626 !important;box-shadow:0 0 0 2px rgba(220,38,38,.22) !important;background:rgba(220,38,38,.06) !important}
 
 """
 
@@ -351,7 +365,8 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
 {body}
 </main>
 <footer class="wrap">
-  <p>수시한입(@susihanip) · 2027 수시 수능최저학력기준 정적 정리 페이지 · 기준일 {today}</p>
+  <p>수시한입(@susihanip) · 2027 수시 수능최저학력기준 정적 정리 페이지 · 자료 기준일 {today}</p>
+  <p class="privacy-line">🔒 입력한 성적은 서버로 전송되지 않고 기기 브라우저에서만 계산됩니다.</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」, 각 대학 입학처 2027 수시모집요강 공지. 전형·모집단위·계열별로 기준이 달라요. 탐구 반영 과목 수와 영어·한국사 조건은 각 대학 요강 원문에서 확인하세요.</p>
   <p><a href="/susi/">수시한입 홈</a> · <a href="/susi/suneung.html">수능최저 대학별 정리</a> · <a href="/jeongsi/">정시한입</a> · <a href="/">입시한입 홈</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>
@@ -396,7 +411,7 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
 </body>
 </html>
 """.format(title=esc(title), desc=esc(desc), url=url, ogt=esc(ogt), ogd=esc(ogd), ogimg=ogimg,
-           css=CSS, ld=ld, ga=GA, body=body, today=TODAY, extra_js=extra_js)
+           css=CSS, ld=ld, ga=GA, body=body, today=DATA_DATE, extra_js=extra_js)
 
 
 CALC_HTML = """
@@ -411,6 +426,7 @@ CALC_HTML = """
     <label>탐구2<input id="se-t2" type="number" inputmode="numeric" min="1" max="9" step="1" placeholder="-" /></label>
   </div>
   <button type="button" class="btn primary" id="se-run">계산하기</button>
+  <p class="score-err" id="se-err" role="alert" hidden></p>
   <div id="se-out" aria-live="polite"></div>
   <p class="note">수학 필수 여부·탐구 반영 과목 수·영어/한국사 조건은 대학마다 다릅니다. 계산 결과는 공개된 대표 기준(어디가 전형별 주요사항) 기준 <b>참고용</b>이며, 최종 확인은 각 대학 입학처 요강 원문에서 하세요.</p>
 </section>
@@ -423,6 +439,7 @@ HUB_JS_TMPL = """
 (function(){
   var H = window.HanipSuneung;
   var out = document.getElementById("se-out"), btn = document.getElementById("se-run");
+  [].forEach.call(document.querySelectorAll(".calc-grid input"), function(inp){ inp.addEventListener("input", function(){ H.readInputs(document); }); });
   var NAMES = window.HANIP_NAMES || {}, data = null;
   function load(){
     if (data) return Promise.resolve(data);
@@ -431,7 +448,7 @@ HUB_JS_TMPL = """
   }
   function render(){
     var areas = H.readInputs(document);
-    if (!areas.length) { out.innerHTML = '<p class="note">국어·수학·영어·탐구 중 하나 이상 등급을 입력해 주세요 (1~9등급).</p>'; return; }
+    if (!areas.length) { var eb = document.getElementById("se-err"); out.innerHTML = (eb && !eb.hidden) ? '<p class="note">1~9등급 범위를 벗어난 입력은 계산에서 제외했습니다. 빨간 테두리 칸의 값을 다시 확인해 주세요.</p>' : '<p class="note">국어·수학·영어·탐구 중 하나 이상 등급을 입력해 주세요 (1~9등급).</p>'; return; }
     out.innerHTML = '<p class="note">계산하는 중…</p>';
     load().then(function(d){
       if (!d) { out.innerHTML = '<p class="note">수능최저 데이터를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>'; return; }
@@ -481,13 +498,14 @@ UNI_JS = """
 (function(){
   var H = window.HanipSuneung;
   var out = document.getElementById("se-out"), btn = document.getElementById("se-run");
+  [].forEach.call(document.querySelectorAll(".calc-grid input"), function(inp){ inp.addEventListener("input", function(){ H.readInputs(document); }); });
   var raw = document.getElementById("suneung-data");
   if (!H || !out || !raw) return;
   var d = null;
   try { d = JSON.parse(raw.textContent); } catch (e) { return; }
   function render(){
     var areas = H.readInputs(document);
-    if (!areas.length) { out.innerHTML = '<p class="note">국어·수학·영어·탐구 중 하나 이상 등급을 입력해 주세요 (1~9등급).</p>'; return; }
+    if (!areas.length) { var eb = document.getElementById("se-err"); out.innerHTML = (eb && !eb.hidden) ? '<p class="note">1~9등급 범위를 벗어난 입력은 계산에서 제외했습니다. 빨간 테두리 칸의 값을 다시 확인해 주세요.</p>' : '<p class="note">국어·수학·영어·탐구 중 하나 이상 등급을 입력해 주세요 (1~9등급).</p>'; return; }
     var h = "";
     H.KINDS.forEach(function(kind){
       var kd = d[kind]; if (!kd) return;
@@ -540,11 +558,11 @@ def build_hub(suneung, unis):
 
     faqs = [
         ("2027 수시 수능최저학력기준은 대학마다 다른가요?",
-         "네. 같은 대학 안에서도 전형(학생부교과·학생부종합·논술·실기)과 계열·모집단위별로 기준이 다르고, ‘2개 영역 합 5’, ‘3개 영역 합 6’, ‘2등급 1개 이상’처럼 표현 방식도 다릅니다. "
+         "네. 같은 대학 안에서도 전형(학생부교과·학생부종합·논술·실기)과 계열·모집단위별로 기준이 다르고, ‘2개 영역 합 5’, ‘3개 영역 합 6’, ‘3개 영역 각 1등급 이내’처럼 표현 방식도 다릅니다. "
          "이 페이지는 대입정보포털 ‘어디가’ 2027학년도 전형별 주요사항과 수시한입 요강 요약을 기준으로 대표 기준을 정리했습니다."),
         ("수능최저학력기준 ‘2합 5’·‘3합 6’은 무슨 뜻인가요?",
          "‘2합 5’는 국어·수학·영어·탐구(한국사 제외) 중 2개 영역 등급 합이 5등급 이내여야 한다는 뜻입니다. ‘3합 6’은 3개 영역 등급 합 6등급 이내입니다. "
-         "‘2등급 1개 이상’처럼 특정 등급을 요구하는 기준(topN)도 있습니다. 수학 필수, 국·수 중 1개 포함, 한국사 등급 조건이 붙는 대학도 있습니다."),
+         "‘3개 영역 각 1등급 이내’처럼 고른 영역마다 등급을 요구하는 기준도 있습니다. 수학 필수, 국·수 중 1개 포함, 한국사 등급 조건이 붙는 대학도 있습니다."),
         ("내 등급으로 어떤 과목 조합이 충족되나요?",
          "위 계산기에 국어·수학·영어·탐구1·탐구2 등급을 넣으면 대학별 기준과 비교해 충족 여부와 사용된 과목 조합을 보여줍니다. "
          "미충족이면 가장 가까운 조합에서 몇 등급 부족한지, 어느 과목을 몇 등급 올려야 하는지도 함께 안내합니다. 탐구는 탐구1·탐구2 중 좋은 등급 하나를 씁니다."),
@@ -570,6 +588,7 @@ def build_hub(suneung, unis):
     ]}
 
     body = """
+  <div class="status-banner" role="note"><b>2027학년도 수시 원서접수 종료</b> · 2026년 9월 7일~11일에 마감되었습니다. 이 페이지는 <b>다음 학년도(2028) 준비용 참고 자료</b>입니다.</div>
   <div class="hero-band">
   <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/susi/">수시한입</a> <span>›</span> <span>2027 수시 수능최저학력기준</span></p>
   <h1>2027 수시 수능최저학력기준 대학별 정리</h1>
@@ -607,7 +626,7 @@ def build_hub(suneung, unis):
   </section>
 
   <p class="disc">{disc}</p>
-""".format(n_uni=len(uids), table=table, faq_html=faq_html, today=TODAY,
+""".format(n_uni=len(uids), table=table, faq_html=faq_html, today=DATA_DATE,
            disc=esc("이 페이지는 대입정보포털 ‘어디가’ 2027학년도 전형평가기준 「전형별 주요사항」과 각 대학 2027 수시모집요강 공지를 정리한 참고용 자료입니다. 전형·모집단위·계열별로 기준이 다르며, 탐구 반영 과목 수·영어 감점·한국사 조건은 표시하지 못했으니 최종 확인은 해당 대학 입학처 모집요강 원문에서 하세요. 합격을 보장하지 않습니다."))
     body = body.replace("[CALC]", CALC_HTML)
 
@@ -718,6 +737,7 @@ def build_uni(uid, name, d, unis_count=196):
     data_ld = '<script id="suneung-data" type="application/json">%s</script>' % json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
 
     body = """
+  <div class="status-banner" role="note"><b>2027학년도 수시 원서접수 종료</b> · 이 페이지는 다음 학년도(2028) 준비용 참고 자료입니다.</div>
   <div class="hero-band">
   <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/susi/">수시한입</a> <span>›</span> <a href="/susi/suneung.html">수능최저학력기준</a> <span>›</span> <span>{name}</span></p>
   <h1>{name} 2027 수시 수능최저학력기준</h1>
@@ -763,7 +783,9 @@ def build_uni(uid, name, d, unis_count=196):
 
 
 def main():
+    global DATA_DATE
     suneung = load("suneung.json")
+    DATA_DATE = (suneung.get("_meta") or {}).get("collected_at") or TODAY
     unis = load("universities.json")["universities"]
     by_id = {u["id"]: u for u in unis}
     n_hub = build_hub(suneung, unis)

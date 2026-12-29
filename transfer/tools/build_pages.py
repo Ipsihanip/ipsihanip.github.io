@@ -78,6 +78,41 @@ def plain(s):
     return str("" if s is None else s).replace("**", "")
 
 
+DATE_TOKEN_RE = re.compile(r"(?:(\d{4})\.\s*)?(\d{1,2})\.\s*(\d{1,2})\.?")
+
+
+def due_iso(text, default_year=2026):
+    """원서접수·마감 문장에서 마감일(마지막 날짜)을 YYYY-MM-DD로 뽑는다. 날짜가 없으면 ''. """
+    if not text:
+        return ""
+    # 괄호 안에 날짜가 들어간 부가 설명(예: ‘계약학과 12.10~12.16’, ‘사전원서 10.13~10.15’, ‘요강 2026.11.25 공개’)은
+    # 마감일 계산에서 제외한다. (요일 표기 ‘(월)’은 숫자가 없어 그대로 남는다.)
+    s = re.sub(r"\([^)]*\d[^)]*\)", "", str(text))
+    toks = DATE_TOKEN_RE.findall(s)
+    if not toks:
+        return ""
+    year = None
+    prev_m = None
+    cands = []
+    for y, m, d in toks:
+        mm, dd = int(m), int(d)
+        if not (1 <= mm <= 12 and 1 <= dd <= 31):
+            continue
+        if y:
+            year = int(y)
+        elif year is None:
+            year = default_year
+        elif prev_m is not None and prev_m >= 11 and mm <= 2:
+            year += 1   # 12월 → 1·2월로 넘어가는 해 넘김만 다음 해로 본다
+        cands.append((year, mm, dd))
+        prev_m = mm
+    if not cands:
+        return ""
+    # 차수가 뒤섞여 적힌 문장(예: 2차 … / 1차 …)도 있으므로 가장 늦은 날짜를 마감일로 본다.
+    last = max(cands)
+    return "%04d-%02d-%02d" % last
+
+
 def load(path):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
@@ -351,6 +386,32 @@ THEME_SCRIPT = """<script>
   b.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
   window.addEventListener('scroll',function(){ b.classList.toggle('show',(window.pageYOffset||0)>700); },{passive:true});
 })();
+/* 2026-12-29: 원서접수 마감일 기준으로 ‘마감 / D-n’ 배지 — 오늘 날짜(Asia/Seoul)로 클라이언트에서 계산 */
+(function(){
+  function todayISO(){
+    try{ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }
+    catch(e){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
+  }
+  var today = todayISO();
+  function days(a,b){ return Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/86400000); }
+  function badge(due){
+    var d = days(today, due);
+    if (d < 0) return '<span class="due-badge closed" title="원서 마감일 '+due+' (지난 일정 · 여러 차수면 마지막 차수 기준)">마감</span>';
+    if (d === 0) return '<span class="due-badge open today" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">오늘 마감</span>';
+    return '<span class="due-badge open" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">D-'+d+'</span>';
+  }
+  [].forEach.call(document.querySelectorAll('tr[data-due]'), function(tr){
+    var due = tr.getAttribute('data-due'); if(!due) return;
+    var td = tr.querySelector('td[data-label="원서 마감"], td[data-label="원서 접수"]'); if(!td) return;
+    var host = td.querySelector('.clamp') || td;
+    host.insertAdjacentHTML('afterend', ' ' + badge(due));
+  });
+  [].forEach.call(document.querySelectorAll('.fact[data-due]'), function(f){
+    var due = f.getAttribute('data-due'); if(!due) return;
+    var dd = f.querySelector('dd'); if(!dd) return;
+    dd.insertAdjacentHTML('beforeend', ' ' + badge(due));
+  });
+})();
 </script>"""
 
 
@@ -480,11 +541,11 @@ def build_hub(data):
         if csub:
             comp_cell += '<span class="cell-sub">%s</span>' % esc(csub)
         rows_html.append(
-            '<tr data-id="{id}" data-region="{region}" data-track="{tracks}" data-eng="{eng}" data-text="{text}">'
+            '<tr data-id="{id}" data-region="{region}" data-track="{tracks}" data-eng="{eng}" data-text="{text}" data-due="{due}">'
             '<td class="col-name" data-label="대학">'
             '<a class="u-link" href="u/{id}.html">{name}</a>'
             '<span class="cell-sub">{campus} · {region}</span>'
-            '<span class="cell-links"><a href="/jeongsi/u/{id}.html">정시</a><a href="/susi/u/{id}.html">수시</a></span>'
+            '<span class="cell-links"><a href="/jeongsi/u/{id}.html" aria-label="{name} 정시한입 모집요강">정시</a><a href="/susi/u/{id}.html" aria-label="{name} 수시한입 모집요강">수시</a></span>'
             '</td>'
             '<td data-label="일반/학사 인원">{quota}</td>'
             '<td data-label="선수학점"><div class="clamp">{mincredits}</div></td>'
@@ -497,6 +558,7 @@ def build_hub(data):
             '</tr>'.format(
                 id=esc(u["id"]), region=esc(u.get("region", "")), tracks=esc(" ".join(tracks)), eng=esc(eng),
                 text=esc(haystack(u, meta)), name=esc(u["name"]),
+                due=esc(due_iso((u.get("schedule") or {}).get("application"))),
                 campus=esc(u.get("campus") or ""), quota=quota_cell,
                 mincredits=esc(val((u.get("eligibility") or {}).get("minCredits"), "원문 확인 필요")),
                 ev=rich(ev), engcell=eng_cell,
@@ -624,7 +686,7 @@ def build_hub(data):
         '    <ul class="notice-list">',
         '      <li><b>1차 출처</b> — 각 대학 입학처가 공개한 2027학년도 전기 편입학 모집요강·공지, 대학알리미(대학정보공시) 편입학 선발 결과. 대학별 상세 페이지의 ‘공식 자료’에 원문 링크를 모두 걸어 두었습니다.</li>',
         '      <li><b>2차 참고</b> — 민간 편입정보 사이트는 모집요강 원문과 대조한 경우에만 보조 출처로 사용했고, 출처 목록에 ‘2차’로 표시했습니다. 원문 재확인이 필요한 값은 ‘확인 필요’로 표기했습니다.</li>',
-        '      <li><b>공인영어 구분</b> — 필수·반영·일부 모집단위·기준 없음·확인 필요로 나눈 것은 각 대학 <i>english</i> 요약 문구를 기준으로 정리한 것입니다.</li>',
+        '      <li><b>공인영어 구분</b> — 필수·반영·일부 모집단위·기준 없음·확인 필요로 나눈 것은 각 대학 공개 요강의 <b>공인영어 요건 요약</b>을 기준으로 정리한 것입니다.</li>',
         '      <li><b>경쟁률</b> — 2027학년도는 실제 접수 결과가 확인된 대학(건국대·동국대 등)만, 나머지는 2026학년도 대학알리미 공시·보도 재인용이며 연도를 함께 표기했습니다. 원문 재확인을 권장합니다.</li>',
         '      <li><b>면책</b> — %s</li>' % esc(meta.get("disclaimer") or DEFAULT_DISCLAIMER),
         '    </ul>',
@@ -743,7 +805,9 @@ def build_u(u, data, all_unis, grad_ids, jeongsi_ids, susi_ids, today):
         ("원서 마감", val(sc.get("application"))),
         ("합격 발표", val(sc.get("result"))),
     ]
-    facts_html = "".join('<div class="fact"><dt>%s</dt><dd>%s</dd></div>' % (esc(k), rich(v)) for k, v in facts)
+    due = due_iso(sc.get("application"))
+    facts_html = "".join('<div class="fact"%s><dt>%s</dt><dd>%s</dd></div>' % (
+        (' data-due="%s"' % esc(due)) if (k == "원서 마감" and due) else '', esc(k), rich(v)) for k, v in facts)
     quota_note = q.get("note")
     quota_note_html = ('<p class="note-block">※ 모집인원 상세: %s</p>' % rich(quota_note)) if quota_note else ""
     notes = u.get("notes")
@@ -779,7 +843,8 @@ def build_u(u, data, all_unis, grad_ids, jeongsi_ids, susi_ids, today):
     sch_rows = []
     for key, lab in SCHED_LABEL:
         if sc.get(key):
-            sch_rows.append('<div class="fact"><dt>%s</dt><dd>%s</dd></div>' % (esc(lab), rich(sc.get(key))))
+            att = ' data-due="%s"' % esc(due) if (key == "application" and due) else ''
+            sch_rows.append('<div class="fact"%s><dt>%s</dt><dd>%s</dd></div>' % (att, esc(lab), rich(sc.get(key))))
     for key, vv in sc.items():
         if key not in dict(SCHED_LABEL) and vv:
             sch_rows.append('<div class="fact"><dt>%s</dt><dd>%s</dd></div>' % (esc(key), rich(vv)))

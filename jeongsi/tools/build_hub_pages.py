@@ -26,6 +26,9 @@ ORIGIN = "https://ipsihanip.github.io"
 GA = "G-MZ5B4J0XHY"
 SCORES = [95, 90, 85, 80, 75, 70]
 TODAY = date.today().isoformat()
+# 화면의 ‘자료 기준일’과 dateModified는 빌드한 날짜가 아니라 데이터 갱신일(universities.json의 updated)로 고정한다.
+# 오늘 날짜(TODAY)는 D-day 계산에만 쓴다.
+DATA_DATE = TODAY
 
 DISCLAIMER = ("전년도 70% 컷(대입정보포털 ‘어디가’ 공시 · 최종등록자 기준)을 참고용으로 보여드립니다. "
               "학과·반영비율·변환표준점수·수능최저에 따라 결과가 달라지니, 최종 지원 전에는 반드시 "
@@ -395,7 +398,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
 </body>
 </html>
 """.format(title=esc(title), desc=esc(desc), url=url, ogt=esc(ogt), ogd=esc(ogd), ogimg=ogimg,
-           css=CSS, ld=ld, ga=GA, body=body, today=TODAY)
+           css=CSS, ld=ld, ga=GA, body=body, today=DATA_DATE)
 
 
 # ───────────────────────────── 원서접수 일정 파서 ─────────────────────────────
@@ -454,6 +457,9 @@ def build_schedule(unis):
 
     days_left = (date(2027, 1, 4) - date.today()).days
     dday = ("D-%d" % days_left) if days_left > 0 else ("D+%d" % (-days_left) if days_left < 0 else "D-DAY")
+    # 1/4 시작 178곳 안에 1/6 마감 6곳이 포함되므로 제목과 실제 건수를 맞춘다.
+    n_start4_end7 = sum(1 for u, ps in start4 if ps[1][:2] == (1, 7))
+    n_start4_end6 = sum(1 for u, ps in start4 if ps[1][:2] == (1, 6))
 
     def uni_link(u):
         return '<a href="/jeongsi/u/%s.html">%s</a>' % (esc(u["id"]), esc(u["name"]))
@@ -514,9 +520,9 @@ def build_schedule(unis):
     end6_names = ", ".join("%s(%s)" % (u["name"], ps[1][2] or "시각 미표기") for u, ps in end6)
     faqs = [
         ("2027 정시 원서접수 기간은 언제인가요?",
-         "2027학년도 정시모집 원서접수는 대부분의 대학(%d곳)이 2027년 1월 4일(월)에 시작하고, %d곳이 1월 7일(목)에 마감합니다. "
-         "나머지 %d곳은 1월 5일(화)에 시작합니다. 대학별 정확한 시작 시각과 마감 시각은 지원 대학 입학처 모집요강에서 확인하세요."
-         % (len(start4), len(end7), len(start5))),
+         "2027학년도 정시모집 원서접수는 1월 4일(월)에 시작하는 대학이 %d곳(이 중 %d곳은 1월 6일(수) 먼저 마감, %d곳은 1월 7일(목) 마감)이고, 1월 5일(화)에 시작하는 대학이 %d곳입니다. "
+         "전체 1월 7일(목) 마감은 %d곳입니다. 대학별 정확한 시작 시각과 마감 시각은 지원 대학 입학처 모집요강에서 확인하세요."
+         % (len(start4), len(end6), n_start4_end7, len(start5), len(end7))),
         ("2027 정시 원서접수 마감일은 언제인가요?",
          "%d곳이 2027년 1월 7일(목)에 마감합니다. 1월 6일(수)에 먼저 마감하는 대학도 %d곳 있습니다 — %s."
          % (len(end7), len(end6), end6_names)),
@@ -547,7 +553,7 @@ def build_schedule(unis):
     web_ld = {"@context": "https://schema.org", "@type": "WebPage",
               "name": "2027 정시 원서접수 일정·마감 시간", "url": BASE + "/schedule.html",
               "description": "2027학년도 정시모집 원서접수 시작일·마감일·마감 시각을 197개 대학 기준으로 정리한 표.",
-              "inLanguage": "ko", "dateModified": TODAY,
+              "inLanguage": "ko", "dateModified": DATA_DATE,
               "isPartOf": {"@type": "WebSite", "name": "정시한입", "url": BASE + "/"}}
     crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "입시한입", "item": ORIGIN + "/"},
@@ -559,10 +565,10 @@ def build_schedule(unis):
   <div class="hero-band">
   <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/jeongsi/">정시한입</a> <span>›</span> <span>2027 정시 원서접수 일정</span></p>
   <h1>2027 정시 원서접수 일정·마감 시간</h1>
-  <p class="sub">197개 대학 2027 정시모집요강 정리 기준 · 대부분의 대학이 <b>1월 4일(월) 시작 ~ 1월 7일(목) 마감</b></p>
+  <p class="sub">197개 대학 2027 정시모집요강 정리 기준 · 1월 4일(월) 시작 178곳 중 172곳은 1월 7일(목), 6곳은 1월 6일(수) 마감</p>
 
-  <div class="hero-box" id="dday-box" data-start="2027-01-04T09:00:00+09:00" data-end="2027-01-07T23:59:00+09:00"><span id="dday-status">⏰ 2027 정시 원서접수</span> <b>2027.1.4(월) ~ 1.7(목)</b> · <span id="dday-text">기준일 {today} <b>{dday}</b></span></div>
-  <p class="note" style="margin:0 0 10px">자료 기준: 2027학년도 정시모집요강·각 대학 입학처 원서접수 공지(기준일 {today}) · 날짜 표시는 지금 보고 있는 날짜를 기준으로 자동 계산됩니다.</p>
+  <div class="hero-box" id="dday-box" data-start="2027-01-04T09:00:00+09:00" data-end="2027-01-07T23:59:00+09:00"><span id="dday-status">⏰ 2027 정시 원서접수</span> <b>2027.1.4(월) ~ 1.7(목)</b> · 자료 기준일 {today} · <span id="dday-text"><b>{dday}</b></span></div>
+  <p class="note" style="margin:0 0 10px">자료 기준: 2027학년도 정시모집요강·각 대학 입학처 원서접수 공지(자료 기준일 {today}) · D-day는 지금 보고 있는 날짜(오늘)를 기준으로 자동 계산됩니다.</p>
   </div>
 
   <nav class="chips" aria-label="이 페이지 구역 바로가기">
@@ -588,7 +594,8 @@ def build_schedule(unis):
   </section>
 
   <section class="card" id="start4">
-    <h2>1월 4일(월) 시작 · 1월 7일(목) 마감 대학 {n_start4}곳</h2>
+    <h2>1월 4일(월) 시작 대학 {n_start4}곳</h2>
+    <p class="note" style="margin:0 0 8px">이 중 <b>{n_start4_end7}곳</b>은 1월 7일(목) 마감, <b>{n_start4_end6}곳</b>은 1월 6일(수)에 먼저 마감합니다(표는 마감이 빠른 순).</p>
     {tbl_start4}
     <p class="note">마감 시각이 ‘시각 미표기’인 대학은 모집요강에 마감 시각이 ‘대학별 상이’로만 안내된 곳입니다. 입학처 요강에서 확인하세요.</p>
   </section>
@@ -636,24 +643,25 @@ def build_schedule(unis):
     function kst(d) {{ return new Intl.DateTimeFormat("ko-KR", {{ timeZone: "Asia/Seoul", month: "long", day: "numeric" }}).format(d); }}
     if (now < start) {{
       st.textContent = "⏰ 2027 정시 원서접수 · 접수 시작 전";
-      tx.innerHTML = "지금 " + kst(now) + " 기준 · 접수 시작까지 <b>D-" + Math.ceil((start - now) / DAY) + "</b>";
+      tx.innerHTML = "오늘(" + kst(now) + ") 기준 · 접수 시작까지 <b>D-" + Math.ceil((start - now) / DAY) + "</b>";
     }} else if (now <= end) {{
       st.textContent = "⏰ 2027 정시 원서접수 · 접수 기간";
-      tx.innerHTML = "지금 " + kst(now) + " 기준 · <b>1.7(목) 마감</b> (대학별 마감 시각은 아래 표 참조)";
+      tx.innerHTML = "오늘(" + kst(now) + ") 기준 · <b>1.7(목) 마감</b> (대학별 마감 시각은 아래 표 참조)";
     }} else {{
       st.textContent = "⏰ 2027 정시 원서접수 · 마감";
-      tx.innerHTML = "지금 " + kst(now) + " 기준 · 2027 정시 원서접수가 마감되었습니다";
+      tx.innerHTML = "오늘(" + kst(now) + ") 기준 · 2027 정시 원서접수가 마감되었습니다";
     }}
   }})();
   </script>
-""".format(today=TODAY, dday=dday, n_start4=len(start4), n_start5=len(start5), n_end6=len(end6), n_end7=len(end7),
-           end6_html=end6_html, tbl_start4=sched_table(start4, "1월 4일(월) 시작 대학 — 마감이 빠른 순 정렬"),
+""".format(today=DATA_DATE, dday=dday, n_start4=len(start4), n_start5=len(start5), n_end6=len(end6), n_end7=len(end7),
+           n_start4_end7=n_start4_end7, n_start4_end6=n_start4_end6,
+           end6_html=end6_html, tbl_start4=sched_table(start4, "1월 4일(월) 시작 대학 %d곳 — 마감이 빠른 순 정렬 (1.6 마감 %d곳 · 1.7 마감 %d곳)" % (len(start4), n_start4_end6, n_start4_end7)),
            tbl_start5=sched_table(start5, "1월 5일(화) 시작 대학"),
            notime_html=notime_html, n_notime=len(no_time), missing_html=missing_html, n_missing=len(missing),
            faq_html=faq_html, disc=esc(DISCLAIMER))
 
     title = "2027 정시 원서접수 일정·마감 시간 총정리 (1월 4일~7일) | 정시한입"
-    desc = ("2027학년도 정시모집 원서접수는 대부분의 대학(178곳)이 1월 4일(월) 시작해 1월 7일(목) 마감합니다. "
+    desc = ("2027학년도 정시모집 원서접수는 178곳이 1월 4일(월)에 시작합니다 — 이 중 172곳은 1월 7일(목), 6곳은 1월 6일(수) 마감합니다. "
             "1월 6일(수) 먼저 마감하는 6곳(서울대·연세대·고려대·서울시립대·이화여대·단국대)과 대학별 마감 시각을 표로 정리했습니다.")
     html = shell(title, desc, "schedule.html", body, [web_ld, crumb_ld, faq_ld, item_list])
     with open(os.path.join(ROOT, "schedule.html"), "w", encoding="utf-8") as f:
@@ -755,13 +763,13 @@ def build_score(N, unis, cuts, depts):
          "이 구분은 전년도 70%% 컷 기준 참고용이며 합격을 보장하지 않습니다. 대학별 반영비율·변환표준점수·영어 가감점에 따라 결과가 달라집니다."
          % (N, len(bands["안정"]), len(bands["적정"]), len(bands["소신"]), len(bands["어려움"]))),
         ("안정·적정·소신·어려움은 어떤 기준인가요?",
-         "정시한입 사이트의 대학 판정과 같은 기준입니다. 내 백분위가 대학의 상위 20%% 컷(p80) 이상이면 안정, 중위 컷 이상이면 적정, 최저 컷 이상이면 소신, 최저 컷 미만이면 어려움입니다. "
-         "여기서 컷은 대학 전체 공개 모집단위 70%% 컷의 최저·최고·중위·상위 20%% 값입니다."),
+         "정시한입 사이트의 대학 판정과 같은 기준입니다. 내 백분위가 대학의 상위 20% 컷(p80) 이상이면 안정, 중위 컷 이상이면 적정, 최저 컷 이상이면 소신, 최저 컷 미만이면 어려움입니다. "
+         "여기서 컷은 대학 전체 공개 모집단위 70% 컷의 최저·최고·중위·상위 20% 값입니다."),
         ("대학 단위 판정과 학과별 컷은 어떻게 다른가요?",
          "표의 ‘70%% 컷 ≤ %d 학과’는 그 대학 공개 학과(모집단위) 중 대표 70%% 컷이 백분위 %d 이하인 학과 수입니다. "
          "같은 대학도 학과별로 컷 차이가 크므로, 자세한 학과별 컷은 대학 이름을 눌러 모집요강 페이지에서 확인하세요." % (N, N)),
         ("이 결과로 지원을 결정해도 되나요?",
-         "아니요. 전년도(2026학년도) 70%% 컷 기준 참고용 자료이며 합격을 보장하지 않습니다. 최종 지원 전에는 반드시 각 대학 입학처의 2027학년도 모집요강 원문에서 모집인원·전형방법·수능최저를 확인하세요."),
+         "아니요. 전년도(2026학년도) 70% 컷 기준 참고용 자료이며 합격을 보장하지 않습니다. 최종 지원 전에는 반드시 각 대학 입학처의 2027학년도 모집요강 원문에서 모집인원·전형방법·수능최저를 확인하세요."),
     ]
     faq_html = "".join(
         '<div class="faq-item"><h3 class="faq-q">Q. %s</h3><p class="faq-a">%s</p></div>' % (esc(q), esc(a))
@@ -784,7 +792,7 @@ def build_score(N, unis, cuts, depts):
     web_ld = {"@context": "https://schema.org", "@type": "WebPage",
               "name": "백분위 %d%s 갈 수 있는 대학" % (N, ro(N)), "url": "%s/score-%d.html" % (BASE, N),
               "description": "2026학년도 정시 70%% 컷 기준으로 평균 백분위 %d의 대학별 안정·적정·소신·어려움 구간을 정리한 참고용 페이지." % N,
-              "inLanguage": "ko", "dateModified": TODAY,
+              "inLanguage": "ko", "dateModified": DATA_DATE,
               "isPartOf": {"@type": "WebSite", "name": "정시한입", "url": BASE + "/"}}
     crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "입시한입", "item": ORIGIN + "/"},
@@ -866,7 +874,10 @@ def build_score(N, unis, cuts, depts):
 
 
 def main():
-    unis = load("universities.json")["universities"]
+    global DATA_DATE
+    udoc = load("universities.json")
+    unis = udoc["universities"]
+    DATA_DATE = udoc.get("updated") or TODAY
     cuts = load("cutoffs.json")["universities"]
     depts = load("depts.json")["universities"]
     n_started, n_missing = build_schedule(unis)

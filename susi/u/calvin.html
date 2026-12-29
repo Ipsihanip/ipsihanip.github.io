@@ -226,6 +226,11 @@ footer{border-top-color:var(--line)}
   .to-top{bottom:calc(64px + env(safe-area-inset-bottom, 0px))}
   .toast{bottom:calc(74px + env(safe-area-inset-bottom, 0px))}
 }
+/* 2026-12-29: 종료된 수시 전형 상태 배너 · 개인정보 안내 */
+.status-banner{max-width:920px;margin:0 auto 10px;padding:10px 14px;border-radius:12px;border:1px solid rgba(245,158,11,.45);background:rgba(245,158,11,.12);font-size:12.5px;line-height:1.55;text-align:center}
+.status-banner b{color:#B45309}
+html[data-theme="dark"] .status-banner b{color:#FBBF24}
+.privacy-line{margin:4px 0 0;font-weight:700;color:var(--text-body)}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "칼빈대학교 2027 수시 모집요강", "url": "https://ipsihanip.github.io/susi/u/calvin.html", "description": "칼빈대학교 2027학년도 수시 모집요강 요약 — 전형 학생부교과, 수시 81명 · 2027학년도 총 99명 중, 교과 70% 컷 8등급. 학과(모집단위) 4곳의 전형·모집인원·내신 70% 컷과 수능최저학력기준을 한눈에 정리했습니다. (수시한입)", "inLanguage": "ko", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}, "about": {"@type": "CollegeOrUniversity", "name": "칼빈대학교"}, "dateModified": "2026-12-29"}</script>
@@ -254,6 +259,7 @@ footer{border-top-color:var(--line)}
 </header>
 
 <main class="wrap" id="main">
+  <div class="status-banner" role="note"><b>2027학년도 수시 원서접수 종료</b> · 2026년 9월 7일~11일에 마감되었습니다 · 이 페이지는 <b>다음 학년도(2028) 준비용 참고 자료</b>입니다.</div>
   <div class="hero-band">
   <p class="crumb"><a href="https://ipsihanip.github.io/susi/">수시한입</a> <span>›</span> <a href="https://ipsihanip.github.io/susi/">대학별 수시모집요강</a> <span>›</span> <span>칼빈대학교</span></p>
   <h1>칼빈대학교 2027 수시 모집요강</h1>
@@ -305,7 +311,8 @@ footer{border-top-color:var(--line)}
 </main>
 
 <footer class="wrap">
-  <p>수시한입(@susihanip) · 대학별 2027 수시모집요강 · 기준일 2026-12-29</p>
+  <p>수시한입(@susihanip) · 대학별 2027 수시모집요강 · 자료 기준일 2026-12-29</p>
+  <p class="privacy-line">🔒 입력한 성적은 서버로 전송되지 않고 기기 브라우저에서만 계산됩니다.</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 전형 평가기준 및 전년도 결과공개, 각 대학 입학처 공지. 본 사이트는 대학 공식 사이트가 아니며, 대학 로고·요강 PDF를 사용하지 않습니다.</p>
   <p><a href="https://ipsihanip.github.io/susi/">수시한입 홈</a> · <a href="/">입시한입 홈</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>

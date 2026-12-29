@@ -158,6 +158,32 @@
   b.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
   window.addEventListener('scroll',function(){ b.classList.toggle('show',(window.pageYOffset||0)>700); },{passive:true});
 })();
+/* 2026-12-29: 원서접수 마감일 기준으로 ‘마감 / D-n’ 배지 — 오늘 날짜(Asia/Seoul)로 클라이언트에서 계산 */
+(function(){
+  function todayISO(){
+    try{ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }
+    catch(e){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
+  }
+  var today = todayISO();
+  function days(a,b){ return Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/86400000); }
+  function badge(due){
+    var d = days(today, due);
+    if (d < 0) return '<span class="due-badge closed" title="원서 마감일 '+due+' (지난 일정 · 여러 차수면 마지막 차수 기준)">마감</span>';
+    if (d === 0) return '<span class="due-badge open today" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">오늘 마감</span>';
+    return '<span class="due-badge open" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">D-'+d+'</span>';
+  }
+  [].forEach.call(document.querySelectorAll('tr[data-due]'), function(tr){
+    var due = tr.getAttribute('data-due'); if(!due) return;
+    var td = tr.querySelector('td[data-label="원서 마감"], td[data-label="원서 접수"]'); if(!td) return;
+    var host = td.querySelector('.clamp') || td;
+    host.insertAdjacentHTML('afterend', ' ' + badge(due));
+  });
+  [].forEach.call(document.querySelectorAll('.fact[data-due]'), function(f){
+    var due = f.getAttribute('data-due'); if(!due) return;
+    var dd = f.querySelector('dd'); if(!dd) return;
+    dd.insertAdjacentHTML('beforeend', ' ' + badge(due));
+  });
+})();
 </script>
 <nav class="m-nav" aria-label="빠른 이동"><a href="/jeongsi/">정시</a><a href="/susi/">수시</a><a class="is-on" href="/transfer/" aria-current="page">편입</a><a href="/graduate/">대학원</a></nav>
 </body>

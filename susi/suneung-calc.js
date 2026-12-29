@@ -51,7 +51,8 @@
       if (c.count === 1) return "1개 영역 " + c.limit + "등급 이내" + lab;
       return c.count + "개 영역 합 " + c.limit + lab;
     }
-    return c.limit + "등급 " + c.count + "개 이상" + lab;
+    if (c.count === 1) return "1개 영역 " + c.limit + "등급 이내" + lab;
+    return c.count + "개 영역 각 " + c.limit + "등급 이내" + lab;
   }
 
   function critExtra(c) {
@@ -90,14 +91,18 @@
   function evalCrit(c, areas) {
     if (c.kind === "topN") {
       if (!areas.length) return { s: "na" };
-      var cnt = 0;
-      areas.forEach(function (a) { if (a.v <= c.limit) cnt++; });
-      if (cnt >= c.count) return { s: "met", mine: c.limit + "등급 " + cnt + "개", gap: cnt - c.count };
-      var need = c.count - cnt;
+      var elig = areas.filter(function (a) { return a.v <= c.limit; });
+      var f = c.flags || {}, reqK = null;
+      if (f.math === "require") reqK = ["수"];
+      else if (f.math === "korormath") reqK = ["국", "수"];
+      var reqOk = !reqK || elig.some(function (a) { return reqK.indexOf(a.k) !== -1; });
+      if (elig.length >= c.count && reqOk) return { s: "met", mine: c.limit + "등급 " + elig.length + "개", gap: elig.length - c.count };
+      var need = Math.max(c.count - elig.length, reqOk ? 0 : 1);
       var cand = areas.filter(function (a) { return a.v > c.limit; })
         .sort(function (a, b) { return (a.v - c.limit) - (b.v - c.limit); }).slice(0, need);
-      return { s: "miss", mine: c.limit + "등급 " + cnt + "개", gap: need, needN: need,
-        advice: "올리면 충족: " + cand.map(function (a) { return a.k + " " + a.v + "→" + c.limit + "등급"; }).join(", ") };
+      var adv = "올리면 충족: " + cand.map(function (a) { return a.k + " " + a.v + "→" + c.limit + "등급"; }).join(", ");
+      if (reqK && !reqOk) adv += " (" + reqK.join("·") + " 중 1개 과목도 " + c.limit + "등급 이내로)";
+      return { s: "miss", mine: c.limit + "등급 " + elig.length + "개", gap: need, needN: need, advice: adv };
     }
     if (c.kind !== "sum") return { s: "na" };
     var combo = bestCombo(areas, c.count, c.flags || {});
@@ -164,15 +169,35 @@
   }
 
   /* 페이지의 입력폼(국·수·영·탐1·탐2) → 등급표 */
+  /* 등급 입력 읽기 — 1~9 범위 밖 입력은 조용히 버리지 않고 빨간 테두리 + 오류 문구(#se-err)로 알린다. */
   function readInputs(root) {
-    function val(id) {
-      var el = root.querySelector("#" + id);
-      if (!el) return null;
-      var v = parseInt(el.value, 10);
-      if (!isFinite(v) || v < 1 || v > 9) return null;
-      return v;
+    var doc = (root && root.getElementById) ? root : document;
+    var map = [["se-kor", "국어"], ["se-mat", "수학"], ["se-eng", "영어"], ["se-t1", "탐구1"], ["se-t2", "탐구2"]];
+    var vals = { kor: null, mat: null, eng: null, t1: null, t2: null };
+    var msgs = [];
+    map.forEach(function (p) {
+      var el = doc.querySelector("#" + p[0]);
+      if (!el) return;
+      var raw = String(el.value).trim();
+      var bad = false;
+      if (raw !== "") {
+        var v = Number(raw);
+        if (!isFinite(v) || v < 1 || v > 9 || Math.floor(v) !== v) {
+          bad = true;
+          msgs.push(p[1] + " 등급은 1~9 사이의 정수여야 합니다. 입력한 " + raw + "은(는) 계산에서 제외했습니다.");
+        } else {
+          vals[p[0].slice(3)] = v;
+        }
+      }
+      if (bad) { el.classList.add("invalid"); el.setAttribute("aria-invalid", "true"); }
+      else { el.classList.remove("invalid"); el.removeAttribute("aria-invalid"); }
+    });
+    var box = doc.getElementById("se-err");
+    if (box) {
+      box.hidden = !msgs.length;
+      box.innerHTML = msgs.length ? "⚠️ " + esc(msgs.join(" ")) + " 범위 안의 값을 다시 입력해 주세요." : "";
     }
-    return seAreas({ kor: val("se-kor"), mat: val("se-mat"), eng: val("se-eng"), t1: val("se-t1"), t2: val("se-t2") });
+    return seAreas(vals);
   }
 
   function esc(s) {

@@ -87,7 +87,7 @@
 <div class="cta"><a class="btn ghost" href="/jeongsi/u/cbnu.html">📘 정시한입 — 충북대학교 2027 정시 모집요강</a><a class="btn ghost" href="/susi/u/cbnu.html">📗 수시한입 — 충북대학교 2027 수시 모집요강</a><a class="btn ghost" href="/transfer/">← 편입한입 전체 비교표</a></div>
   <section class="card" id="summary">
     <h2>핵심 요약</h2>
-    <dl class="facts"><div class="fact"><dt>캠퍼스·지역</dt><dd>청주(개신)·오송·세종 · 지방</dd></div><div class="fact"><dt>일반편입</dt><dd>170명</dd></div><div class="fact"><dt>학사편입</dt><dd>63명</dd></div><div class="fact"><dt>그 외 전형</dt><dd>전문대연계48·농어촌1·기초차상위2·특성화고졸5</dd></div><div class="fact"><dt>선수학점</dt><dd>원문 확인 필요(학점은행제 70학점)</dd></div><div class="fact"><dt>공인영어</dt><dd>필수 — 필수: TOEIC·TEPS·TOEFL iBT(2025.3.1 이후~2026.12.18), 학과별 최소점 상이</dd></div><div class="fact"><dt>원서 마감</dt><dd>2026.12.10(목)09:00~12.16(수)18:00</dd></div><div class="fact"><dt>합격 발표</dt><dd>2027.2.4(목)</dd></div></dl>
+    <dl class="facts"><div class="fact"><dt>캠퍼스·지역</dt><dd>청주(개신)·오송·세종 · 지방</dd></div><div class="fact"><dt>일반편입</dt><dd>170명</dd></div><div class="fact"><dt>학사편입</dt><dd>63명</dd></div><div class="fact"><dt>그 외 전형</dt><dd>전문대연계48·농어촌1·기초차상위2·특성화고졸5</dd></div><div class="fact"><dt>선수학점</dt><dd>원문 확인 필요(학점은행제 70학점)</dd></div><div class="fact"><dt>공인영어</dt><dd>필수 — 필수: TOEIC·TEPS·TOEFL iBT(2025.3.1 이후~2026.12.18), 학과별 최소점 상이</dd></div><div class="fact" data-due="2026-12-16"><dt>원서 마감</dt><dd>2026.12.10(목)09:00~12.16(수)18:00</dd></div><div class="fact"><dt>합격 발표</dt><dd>2027.2.4(목)</dd></div></dl>
     <p class="note-block">※ 모집인원 상세: 3학년(수의학과만 2학년 1학기). 단과별(일반/학사): 인문12/5, 사회과학9/5, 자연과학13/9, 경영15/7, 공과27/12, 전자정보44/11, 농업생명환경18/10, 사범14/2, 생활과학3/-, 수의5/-, 약학3/-</p>
     <h3>전형료 · 기타</h3><p class="note-block" style="font-size:12px;color:var(--body)">전형료: 일반 50,000원, 사범 60,000원, 수의·디자인 70,000원.</p>
   </section>
@@ -109,7 +109,7 @@
   </section>
   <section class="card" id="schedule">
     <h2>전형 일정</h2>
-    <dl class="facts"><div class="fact"><dt>원서접수</dt><dd>2026.12.10(목)09:00~12.16(수)18:00</dd></div><div class="fact"><dt>서류제출</dt><dd>~2026.12.18(금)18:00 도착</dd></div><div class="fact"><dt>필기·고사</dt><dd>면접·필기·실기 2027.1.18(월)</dd></div><div class="fact"><dt>1단계 발표·서류</dt><dd>2027.1.8(금)</dd></div><div class="fact"><dt>합격 발표</dt><dd>2027.2.4(목)</dd></div><div class="fact"><dt>등록</dt><dd>2027.2.4~2.10 / 충원 2.11~2.18 18:00 / 충원등록 2.11~2.19</dd></div></dl>
+    <dl class="facts"><div class="fact" data-due="2026-12-16"><dt>원서접수</dt><dd>2026.12.10(목)09:00~12.16(수)18:00</dd></div><div class="fact"><dt>서류제출</dt><dd>~2026.12.18(금)18:00 도착</dd></div><div class="fact"><dt>필기·고사</dt><dd>면접·필기·실기 2027.1.18(월)</dd></div><div class="fact"><dt>1단계 발표·서류</dt><dd>2027.1.8(금)</dd></div><div class="fact"><dt>합격 발표</dt><dd>2027.2.4(목)</dd></div><div class="fact"><dt>등록</dt><dd>2027.2.4~2.10 / 충원 2.11~2.18 18:00 / 충원등록 2.11~2.19</dd></div></dl>
     <p class="note-block">일정은 2026~2027년 기준이며 대학 사정에 따라 변경될 수 있습니다. 마감 시각·변경 공지는 입학처 원문에서 확인하세요.</p>
   </section>
   <section class="card" id="competition">
@@ -157,6 +157,32 @@
   document.body.appendChild(b);
   b.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
   window.addEventListener('scroll',function(){ b.classList.toggle('show',(window.pageYOffset||0)>700); },{passive:true});
+})();
+/* 2026-12-29: 원서접수 마감일 기준으로 ‘마감 / D-n’ 배지 — 오늘 날짜(Asia/Seoul)로 클라이언트에서 계산 */
+(function(){
+  function todayISO(){
+    try{ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }
+    catch(e){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
+  }
+  var today = todayISO();
+  function days(a,b){ return Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/86400000); }
+  function badge(due){
+    var d = days(today, due);
+    if (d < 0) return '<span class="due-badge closed" title="원서 마감일 '+due+' (지난 일정 · 여러 차수면 마지막 차수 기준)">마감</span>';
+    if (d === 0) return '<span class="due-badge open today" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">오늘 마감</span>';
+    return '<span class="due-badge open" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">D-'+d+'</span>';
+  }
+  [].forEach.call(document.querySelectorAll('tr[data-due]'), function(tr){
+    var due = tr.getAttribute('data-due'); if(!due) return;
+    var td = tr.querySelector('td[data-label="원서 마감"], td[data-label="원서 접수"]'); if(!td) return;
+    var host = td.querySelector('.clamp') || td;
+    host.insertAdjacentHTML('afterend', ' ' + badge(due));
+  });
+  [].forEach.call(document.querySelectorAll('.fact[data-due]'), function(f){
+    var due = f.getAttribute('data-due'); if(!due) return;
+    var dd = f.querySelector('dd'); if(!dd) return;
+    dd.insertAdjacentHTML('beforeend', ' ' + badge(due));
+  });
 })();
 </script>
 <nav class="m-nav" aria-label="빠른 이동"><a href="/jeongsi/">정시</a><a href="/susi/">수시</a><a class="is-on" href="/transfer/" aria-current="page">편입</a><a href="/graduate/">대학원</a></nav>

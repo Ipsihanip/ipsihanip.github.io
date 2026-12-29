@@ -290,6 +290,11 @@ footer{border-top-color:var(--line)}
   .to-top{bottom:calc(64px + env(safe-area-inset-bottom, 0px))}
   .toast{bottom:calc(74px + env(safe-area-inset-bottom, 0px))}
 }
+/* 2026-12-29: 종료된 수시 전형 상태 배너 · 개인정보 안내 */
+.status-banner{max-width:920px;margin:0 auto 10px;padding:10px 14px;border-radius:12px;border:1px solid rgba(245,158,11,.45);background:rgba(245,158,11,.12);font-size:12.5px;line-height:1.55;text-align:center}
+.status-banner b{color:#B45309}
+html[data-theme="dark"] .status-banner b{color:#FBBF24}
+.privacy-line{margin:4px 0 0;font-weight:700;color:var(--text-body)}
 
 """
 
@@ -724,6 +729,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 </header>
 
 <main class="wrap" id="main">
+  <div class="status-banner" role="note"><b>2027학년도 수시 원서접수 종료</b> · 2026년 9월 7일~11일에 마감되었습니다 · 이 페이지는 <b>다음 학년도(2028) 준비용 참고 자료</b>입니다.</div>
   <div class="hero-band">
   <p class="crumb"><a href="{base}/">{brand}</a> <span>›</span> <a href="{base}/">대학별 {modelabel}모집요강</a> <span>›</span> <span>{name}</span></p>
   <h1>{name} 2027 {modelabel} 모집요강</h1>
@@ -775,7 +781,8 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 </main>
 
 <footer class="wrap">
-  <p>{brand}({handle}) · 대학별 2027 {modelabel}모집요강 · 기준일 {today}</p>
+  <p>{brand}({handle}) · 대학별 2027 {modelabel}모집요강 · 자료 기준일 {today}</p>
+  <p class="privacy-line">🔒 입력한 성적은 서버로 전송되지 않고 기기 브라우저에서만 계산됩니다.</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 전형 평가기준 및 전년도 결과공개, 각 대학 입학처 공지. 본 사이트는 대학 공식 사이트가 아니며, 대학 로고·요강 PDF를 사용하지 않습니다.</p>
   <p><a href="{base}/">{brand} 홈</a> · <a href="/">입시한입 홈</a> · <a href="https://www.youtube.com/{handle}">{handle} 유튜브</a></p>
 </footer>
@@ -968,14 +975,16 @@ def build(site, today=None):
             os.remove(os.path.join(outdir, fn))
             removed += 1
 
+    data_date = udata.get("updated") or today
     total_bytes = 0
     for u in unis:
-        html = build_page(cfg, u, depts.get(u["id"]), cuts.get(u["id"]), unis, suneung, today)
+        page_date = u.get("updated") or data_date
+        html = build_page(cfg, u, depts.get(u["id"]), cuts.get(u["id"]), unis, suneung, page_date)
         p = os.path.join(outdir, u["id"] + ".html")
         with open(p, "w", encoding="utf-8") as f:
             f.write(html)
         total_bytes += len(html.encode("utf-8"))
-    n_urls = write_sitemap(cfg, unis, today)
+    n_urls = write_sitemap(cfg, unis, data_date)
     n_links = update_index_links(cfg, unis)
     print("[%s] /u/ pages: %d (removed %d) · sitemap urls: %d · index links: %s · html %.1f MB" % (
         site, len(unis), removed, n_urls, n_links, total_bytes / 1024 / 1024))

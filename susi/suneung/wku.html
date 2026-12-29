@@ -227,6 +227,15 @@ footer{border-top-color:var(--line)}
   .to-top{bottom:calc(64px + env(safe-area-inset-bottom, 0px))}
   .toast{bottom:calc(74px + env(safe-area-inset-bottom, 0px))}
 }
+/* ── 종료 전형 상태 배너 · 개인정보 안내 (2026-12-29) ── */
+.status-banner{max-width:960px;margin:0 auto 6px;padding:11px 16px;border-radius:14px;border:1px solid rgba(245,158,11,.45);background:rgba(245,158,11,.12);color:var(--text);font-size:12.5px;line-height:1.6;text-align:center}
+.status-banner b{color:#B45309}
+html[data-theme="dark"] .status-banner b{color:#FBBF24}
+@media (min-width:900px){.status-banner{max-width:984px}}
+.privacy-line{margin:6px 0 0;color:var(--body);font-weight:700}
+.score-err{margin:8px 0 0;font-size:12px;font-weight:700;line-height:1.6;color:#fecaca;background:rgba(248,113,113,.14);border:1px solid rgba(248,113,113,.45);border-radius:9px;padding:8px 10px}
+html[data-theme="light"] .score-err{color:#991b1b;background:rgba(220,38,38,.07);border-color:rgba(220,38,38,.35)}
+input.invalid{border-color:#dc2626 !important;box-shadow:0 0 0 2px rgba(220,38,38,.22) !important;background:rgba(220,38,38,.06) !important}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "원광대학교 2027 수시 수능최저학력기준", "url": "https://ipsihanip.github.io/susi/suneung/wku.html", "inLanguage": "ko", "dateModified": "2026-12-29", "about": {"@type": "CollegeOrUniversity", "name": "원광대학교"}, "description": "원광대학교 2027학년도 수시모집 전형 유형별 수능최저학력기준 정리와 조합 계산기.", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}}</script>
@@ -260,6 +269,7 @@ footer{border-top-color:var(--line)}
 </header>
 <main class="wrap" id="main">
 
+  <div class="status-banner" role="note"><b>2027학년도 수시 원서접수 종료</b> · 이 페이지는 다음 학년도(2028) 준비용 참고 자료입니다.</div>
   <div class="hero-band">
   <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/susi/">수시한입</a> <span>›</span> <a href="/susi/suneung.html">수능최저학력기준</a> <span>›</span> <span>원광대학교</span></p>
   <h1>원광대학교 2027 수시 수능최저학력기준</h1>
@@ -290,6 +300,7 @@ footer{border-top-color:var(--line)}
     <label>탐구2<input id="se-t2" type="number" inputmode="numeric" min="1" max="9" step="1" placeholder="-" /></label>
   </div>
   <button type="button" class="btn primary" id="se-run">계산하기</button>
+  <p class="score-err" id="se-err" role="alert" hidden></p>
   <div id="se-out" aria-live="polite"></div>
   <p class="note">수학 필수 여부·탐구 반영 과목 수·영어/한국사 조건은 대학마다 다릅니다. 계산 결과는 공개된 대표 기준(어디가 전형별 주요사항) 기준 <b>참고용</b>이며, 최종 확인은 각 대학 입학처 요강 원문에서 하세요.</p>
 </section>
@@ -313,7 +324,8 @@ footer{border-top-color:var(--line)}
 <script id="suneung-data" type="application/json">{"교과": {"criteria": [], "none": ["일반", "지역인재교과", "군사학과", "고른기회", "특성화고교 졸업자"], "applied": ["실기"], "range": null, "has_any_none": true}, "종합": {"criteria": [], "none": ["학생부종합"], "applied": ["지역인재종합"], "range": null, "has_any_none": true}}</script>
 </main>
 <footer class="wrap">
-  <p>수시한입(@susihanip) · 2027 수시 수능최저학력기준 정적 정리 페이지 · 기준일 2026-12-29</p>
+  <p>수시한입(@susihanip) · 2027 수시 수능최저학력기준 정적 정리 페이지 · 자료 기준일 2026-12-29</p>
+  <p class="privacy-line">🔒 입력한 성적은 서버로 전송되지 않고 기기 브라우저에서만 계산됩니다.</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」, 각 대학 입학처 2027 수시모집요강 공지. 전형·모집단위·계열별로 기준이 달라요. 탐구 반영 과목 수와 영어·한국사 조건은 각 대학 요강 원문에서 확인하세요.</p>
   <p><a href="/susi/">수시한입 홈</a> · <a href="/susi/suneung.html">수능최저 대학별 정리</a> · <a href="/jeongsi/">정시한입</a> · <a href="/">입시한입 홈</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>
@@ -353,13 +365,14 @@ footer{border-top-color:var(--line)}
 (function(){
   var H = window.HanipSuneung;
   var out = document.getElementById("se-out"), btn = document.getElementById("se-run");
+  [].forEach.call(document.querySelectorAll(".calc-grid input"), function(inp){ inp.addEventListener("input", function(){ H.readInputs(document); }); });
   var raw = document.getElementById("suneung-data");
   if (!H || !out || !raw) return;
   var d = null;
   try { d = JSON.parse(raw.textContent); } catch (e) { return; }
   function render(){
     var areas = H.readInputs(document);
-    if (!areas.length) { out.innerHTML = '<p class="note">국어·수학·영어·탐구 중 하나 이상 등급을 입력해 주세요 (1~9등급).</p>'; return; }
+    if (!areas.length) { var eb = document.getElementById("se-err"); out.innerHTML = (eb && !eb.hidden) ? '<p class="note">1~9등급 범위를 벗어난 입력은 계산에서 제외했습니다. 빨간 테두리 칸의 값을 다시 확인해 주세요.</p>' : '<p class="note">국어·수학·영어·탐구 중 하나 이상 등급을 입력해 주세요 (1~9등급).</p>'; return; }
     var h = "";
     H.KINDS.forEach(function(kind){
       var kd = d[kind]; if (!kd) return;

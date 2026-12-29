@@ -314,6 +314,14 @@
   }
   .score-warn b{color:var(--gold-ink)}
   html[data-theme="light"] .score-warn{color:#8a5a00;background:rgba(180,83,9,.07);border-color:rgba(180,83,9,.24)}
+  .score-err{
+    margin:8px 0 0;font-size:12px;font-weight:700;line-height:1.6;color:#fecaca;
+    background:rgba(248,113,113,.14);border:1px solid rgba(248,113,113,.45);
+    border-radius:9px;padding:8px 10px;
+  }
+  html[data-theme="light"] .score-err{color:#991b1b;background:rgba(220,38,38,.07);border-color:rgba(220,38,38,.35)}
+  input.invalid,select.invalid{border-color:#dc2626 !important;box-shadow:0 0 0 2px rgba(220,38,38,.22) !important;background:rgba(220,38,38,.06) !important}
+  .score-tag .basis{font-weight:700;opacity:.85}
   .cut-table{margin-top:10px;border-top:1px dashed var(--line);padding-top:9px}
   .cut-table summary{cursor:pointer;font-size:11.5px;font-weight:700;color:var(--text-body);list-style:none}
   .cut-table summary::-webkit-details-marker{display:none}
@@ -904,6 +912,9 @@
   .foot-info .page-desc b{color:var(--text-body);font-weight:700}
   .foot-info .src-line{margin:0;padding:0;border:0;font-size:11px;line-height:1.62;color:var(--muted)}
   .foot-info .src-line b{color:var(--text-body)}
+  /* 2026-12-29: 개인정보 안내 1줄 · 검색창 기본 × 숨김(사이트 자체 ✕만 보이게) */
+  .privacy-line{margin:0 0 8px;font-size:11.5px;font-weight:700;color:var(--text-body);flex:1 1 100%}
+  input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "2027 정시모집요강 모음 | 정시한입", "url": "https://ipsihanip.github.io/jeongsi/", "description": "197개 대학 2027학년도 정시모집요강·학과별 70% 컷·내 수능 백분위로 소신·적정 판정", "inLanguage": "ko", "dateModified": "2026-12-28", "isPartOf": {"@type": "WebSite", "name": "입시한입", "url": "https://ipsihanip.github.io/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "입시한입", "item": "https://ipsihanip.github.io/"}, {"@type": "ListItem", "position": 2, "name": "정시한입 2027 정시모집요강", "item": "https://ipsihanip.github.io/jeongsi/"}]}</script>
@@ -948,7 +959,7 @@
   <p class="hero-sub">원서접수 일정·입학처 공지·요강 PDF까지</p>
   <div class="stats">
     <span class="stat"><b id="stat-count">–</b>개 대학</span>
-    <span class="stat">기준일 <b id="stat-updated">–</b></span>
+    <span class="stat">자료 기준일 <b id="stat-updated">–</b></span>
     <span class="stat">정시한입 <b>@jeongsihanip</b></span>
   </div>
 </div>
@@ -957,7 +968,7 @@
 <section class="score-card" id="calculator" aria-labelledby="score-title">
   <div class="score-head">
     <h2 id="score-title">내 수능 성적으로 대학 추리기</h2>
-    <span class="score-tag">2027 예상 등급컷 + 2026 70% 컷</span>
+    <span class="score-tag">예상 등급컷(2026-11-20) + 2026 70% 컷</span>
   </div>
 
   <div class="mode-row">
@@ -1042,8 +1053,9 @@
     </div>
   </div>
 
-  <p class="score-hint" id="score-hint">원점수를 넣으면 2027 수능 <b>예상 등급컷으로 예상 백분위·등급</b>을 계산해 종합 평균에 반영합니다. 비워둔 과목은 평균에서 제외됩니다.</p>
+  <p class="score-hint" id="score-hint">원점수를 넣으면 2027 수능 <b>예상 등급컷(2026-11-20 기준)으로 예상 백분위·등급</b>을 계산해 종합 평균에 반영합니다. 비워둔 과목은 평균에서 제외됩니다.</p>
   <p class="score-warn" id="eng-warn" hidden></p>
+  <p class="score-err" id="score-err" role="alert" hidden></p>
 
   <div class="filters band-filters" id="band-filters" role="group" aria-label="지원 가능성 필터" hidden>
     <button class="chip" type="button" data-band="전체" aria-pressed="true">전체</button>
@@ -1060,9 +1072,9 @@
     <button class="chip" type="button" data-vband="어려움" aria-pressed="false">어려움 학과</button>
   </div>
   <p class="score-sum" id="score-sum" role="status" aria-live="polite" hidden></p>
-  <p class="score-note">공개된 <b>2027 수능 예상 등급컷 기반 근사 환산</b> 및 <b>전년도 70% 컷 기준 참고용 결과</b>입니다. 대학별 반영비율·변환표준점수·영어 가감점에 따라 달라지므로 반드시 입학처·어디가에서 확인하세요.</p>
+  <p class="score-note"><b>2026-11-20 EBSi 2027 수능 예상 등급컷</b> 기반 근사 환산 및 <b>전년도 70% 컷 기준 참고용 결과</b>입니다. 2026-12-11 성적 통지 이후 <b>평가원 확정 등급컷은 아직 반영하지 않았습니다</b>. 대학별 반영비율·변환표준점수·영어 가감점에 따라 달라지므로 반드시 입학처·어디가에서 확인하세요.</p>
   <details class="cut-table" id="cut-table">
-    <summary>적용한 2027 예상 등급컷 표 보기</summary>
+    <summary>적용한 2027 예상 등급컷 표 보기 (2026-11-20 EBSi 기준)</summary>
     <div class="tbl-wrap" id="cut-table-body"></div>
   </details>
 </section>
@@ -1147,13 +1159,13 @@
   <details class="u-links" id="u-links">
     <!-- U-LINKS:BEGIN -->
     <summary>대학별 2027 정시 모집요강 바로가기 · <b>197개 대학</b></summary>
-    <ul><li><a href="u/konkuk.html">건국대학교</a></li><li><a href="u/snu.html">서울대학교</a></li><li><a href="u/yonsei.html">연세대학교</a></li><li><a href="u/korea.html">고려대학교</a></li><li><a href="u/kaist.html">KAIST</a></li><li><a href="u/postech.html">POSTECH</a></li><li><a href="u/sogang.html">서강대학교</a></li><li><a href="u/skku.html">성균관대학교</a></li><li><a href="u/hanyang.html">한양대학교</a></li><li><a href="u/hanyang-erica.html">한양대학교 ERICA</a></li><li><a href="u/cau.html">중앙대학교</a></li><li><a href="u/khu.html">경희대학교</a></li><li><a href="u/hufs.html">한국외국어대학교</a></li><li><a href="u/uos.html">서울시립대학교</a></li><li><a href="u/ewha.html">이화여자대학교</a></li><li><a href="u/dongguk.html">동국대학교</a></li><li><a href="u/hongik.html">홍익대학교</a></li><li><a href="u/sookmyung.html">숙명여자대학교</a></li><li><a href="u/kookmin.html">국민대학교</a></li><li><a href="u/ssu.html">숭실대학교</a></li><li><a href="u/sejong.html">세종대학교</a></li><li><a href="u/dankook.html">단국대학교</a></li><li><a href="u/ajou.html">아주대학교</a></li><li><a href="u/inha.html">인하대학교</a></li><li><a href="u/gist.html">GIST</a></li><li><a href="u/dgist.html">DGIST</a></li><li><a href="u/unist.html">UNIST</a></li><li><a href="u/pusan.html">부산대학교</a></li><li><a href="u/knu.html">경북대학교</a></li><li><a href="u/jnu.html">전남대학교</a></li><li><a href="u/jbnu.html">전북대학교</a></li><li><a href="u/cnu.html">충남대학교</a></li><li><a href="u/cbnu.html">충북대학교</a></li><li><a href="u/kangwon.html">강원대학교</a></li><li><a href="u/jeju.html">제주대학교</a></li><li><a href="u/gnu.html">경상국립대학교</a></li><li><a href="u/pknu.html">국립부경대학교</a></li><li><a href="u/kmou.html">국립한국해양대학교</a></li><li><a href="u/seoultech.html">서울과학기술대학교</a></li><li><a href="u/kw.html">광운대학교</a></li><li><a href="u/mju.html">명지대학교</a></li><li><a href="u/smu.html">상명대학교</a></li><li><a href="u/gachon.html">가천대학교</a></li><li><a href="u/kyonggi.html">경기대학교</a></li><li><a href="u/sungshin.html">성신여자대학교</a></li><li><a href="u/swu.html">서울여자대학교</a></li><li><a href="u/duksung.html">덕성여자대학교</a></li><li><a href="u/dongduk.html">동덕여자대학교</a></li><li><a href="u/catholic.html">가톨릭대학교</a></li><li><a href="u/kau.html">한국항공대학교</a></li><li><a href="u/inu.html">인천대학교</a></li><li><a href="u/hansung.html">한성대학교</a></li><li><a href="u/skuniv.html">서경대학교</a></li><li><a href="u/syu.html">삼육대학교</a></li><li><a href="u/knue.html">한국교원대학교</a></li><li><a href="u/yu.html">영남대학교</a></li><li><a href="u/kmu.html">계명대학교</a></li><li><a href="u/ulsan.html">울산대학교</a></li><li><a href="u/donga.html">동아대학교</a></li><li><a href="u/chosun.html">조선대학교</a></li><li><a href="u/wku.html">원광대학교</a></li><li><a href="u/kongju.html">국립공주대학교</a></li><li><a href="u/kunsan.html">국립군산대학교</a></li><li><a href="u/kumoh.html">국립금오공과대학교</a></li><li><a href="u/mokpo.html">국립목포대학교</a></li><li><a href="u/mmu.html">국립목포해양대학교</a></li><li><a href="u/sunchon.html">국립순천대학교</a></li><li><a href="u/gyeongguk.html">국립경국대학교</a></li><li><a href="u/changwon.html">국립창원대학교</a></li><li><a href="u/hanbat.html">국립한밭대학교</a></li><li><a href="u/knut.html">국립한국교통대학교</a></li><li><a href="u/gwnu.html">국립강릉원주대학교</a></li><li><a href="u/hknu.html">한경국립대학교</a></li><li><a href="u/koreatech.html">한국기술교육대학교</a></li><li><a href="u/kentech.html">한국에너지공과대학교</a></li><li><a href="u/tue.html">한국공학대학교</a></li><li><a href="u/knsu.html">한국체육대학교</a></li><li><a href="u/karts.html">한국예술종합학교</a></li><li><a href="u/snue.html">서울교육대학교</a></li><li><a href="u/ginue.html">경인교육대학교</a></li><li><a href="u/gjue.html">공주교육대학교</a></li><li><a href="u/gjnue.html">광주교육대학교</a></li><li><a href="u/dnue.html">대구교육대학교</a></li><li><a href="u/bnue.html">부산교육대학교</a></li><li><a href="u/jnue.html">전주교육대학교</a></li><li><a href="u/cue.html">진주교육대학교</a></li><li><a href="u/cjue.html">청주교육대학교</a></li><li><a href="u/cnue.html">춘천교육대학교</a></li><li><a href="u/hallym.html">한림대학교</a></li><li><a href="u/sch.html">순천향대학교</a></li><li><a href="u/hoseo.html">호서대학교</a></li><li><a href="u/baekseok.html">백석대학교</a></li><li><a href="u/sunmoon.html">선문대학교</a></li><li><a href="u/nsu.html">남서울대학교</a></li><li><a href="u/cju.html">청주대학교</a></li><li><a href="u/hannam.html">한남대학교</a></li><li><a href="u/pcu.html">배재대학교</a></li><li><a href="u/mokwon.html">목원대학교</a></li><li><a href="u/dju.html">대전대학교</a></li><li><a href="u/wsu.html">우송대학교</a></li><li><a href="u/konyang.html">건양대학교</a></li><li><a href="u/daegu.html">대구대학교</a></li><li><a href="u/dcatholic.html">대구가톨릭대학교</a></li><li><a href="u/handong.html">한동대학교</a></li><li><a href="u/deu.html">동의대학교</a></li><li><a href="u/ks.html">경성대학교</a></li><li><a href="u/bufs.html">부산외국어대학교</a></li><li><a href="u/silla.html">신라대학교</a></li><li><a href="u/inje.html">인제대학교</a></li><li><a href="u/kyungnam.html">경남대학교</a></li><li><a href="u/jeonju.html">전주대학교</a></li><li><a href="u/suwon.html">수원대학교</a></li><li><a href="u/yongin.html">용인대학교</a></li><li><a href="u/gangnam.html">강남대학교</a></li><li><a href="u/anyang.html">안양대학교</a></li><li><a href="u/sungkyul.html">성결대학교</a></li><li><a href="u/hanse.html">한세대학교</a></li><li><a href="u/hyupsung.html">협성대학교</a></li><li><a href="u/pyeongtaek.html">평택대학교</a></li><li><a href="u/shinhan.html">신한대학교</a></li><li><a href="u/eulji.html">을지대학교</a></li><li><a href="u/cha.html">차의과학대학교</a></li><li><a href="u/daejin.html">대진대학교</a></li><li><a href="u/hwasung.html">화성의과학대학교</a></li><li><a href="u/cku.html">가톨릭관동대학교</a></li><li><a href="u/kyungdong.html">경동대학교</a></li><li><a href="u/sangji.html">상지대학교</a></li><li><a href="u/halla.html">한라대학교</a></li><li><a href="u/semyung.html">세명대학교</a></li><li><a href="u/jungwon.html">중원대학교</a></li><li><a href="u/uwon.html">유원대학교</a></li><li><a href="u/keudong.html">극동대학교</a></li><li><a href="u/seowon.html">서원대학교</a></li><li><a href="u/chungwoon.html">청운대학교</a></li><li><a href="u/joongbu.html">중부대학교</a></li><li><a href="u/nazarene.html">나사렛대학교</a></li><li><a href="u/hanseo.html">한서대학교</a></li><li><a href="u/dhu.html">대구한의대학교</a></li><li><a href="u/kyungwoon.html">경운대학교</a></li><li><a href="u/kiu.html">경일대학교</a></li><li><a href="u/dongyang.html">동양대학교</a></li><li><a href="u/gimcheon.html">김천대학교</a></li><li><a href="u/singyeongju.html">신경주대학교</a></li><li><a href="u/uideok.html">위덕대학교</a></li><li><a href="u/daeguarts.html">대구예술대학교</a></li><li><a href="u/gaya.html">가야대학교</a></li><li><a href="u/changshin.html">창신대학교</a></li><li><a href="u/tongmyong.html">동명대학교</a></li><li><a href="u/dongseo.html">동서대학교</a></li><li><a href="u/kosin.html">고신대학교</a></li><li><a href="u/pusan_catholic.html">부산가톨릭대학교</a></li><li><a href="u/dongshin.html">동신대학교</a></li><li><a href="u/chodang.html">초당대학교</a></li><li><a href="u/sehan.html">세한대학교</a></li><li><a href="u/youngsan.html">영산대학교</a></li><li><a href="u/honam.html">호남대학교</a></li><li><a href="u/gwangjuwomen.html">광주여자대학교</a></li><li><a href="u/nambu.html">남부대학교</a></li><li><a href="u/songwon.html">송원대학교</a></li><li><a href="u/woosuk.html">우석대학교</a></li><li><a href="u/jejuintl.html">제주국제대학교</a></li><li><a href="u/kkotdongne.html">가톨릭꽃동네대학교</a></li><li><a href="u/methodist.html">감리교신학대학교</a></li><li><a href="u/kangseo.html">강서대학교</a></li><li><a href="u/gjcatholic.html">광주가톨릭대학교</a></li><li><a href="u/gwangju.html">광주대학교</a></li><li><a href="u/geumgang.html">금강대학교</a></li><li><a href="u/daeshin.html">대신대학교</a></li><li><a href="u/djcatholic.html">대전가톨릭대학교</a></li><li><a href="u/djtheology.html">대전신학대학교</a></li><li><a href="u/luther.html">루터대학교</a></li><li><a href="u/mpcatholic.html">목포가톨릭대학교</a></li><li><a href="u/bsjangsin.html">부산장신대학교</a></li><li><a href="u/seoulchristian.html">서울기독대학교</a></li><li><a href="u/seoultheology.html">서울신학대학교</a></li><li><a href="u/seouljangsin.html">서울장신대학교</a></li><li><a href="u/hanyoung.html">서울한영대학교</a></li><li><a href="u/skhu.html">성공회대학교</a></li><li><a href="u/swcatholic.html">수원가톨릭대학교</a></li><li><a href="u/asin.html">아신대학교</a></li><li><a href="u/yswbu.html">영산선학대학교</a></li><li><a href="u/yesu.html">예수대학교</a></li><li><a href="u/icatholic.html">인천가톨릭대학교</a></li><li><a href="u/puts.html">장로회신학대학교</a></li><li><a href="u/seungga.html">중앙승가대학교</a></li><li><a href="u/chongshin.html">총신대학교</a></li><li><a href="u/chugye.html">추계예술대학교</a></li><li><a href="u/calvin.html">칼빈대학교</a></li><li><a href="u/kbible.html">한국성서대학교</a></li><li><a href="u/chimrye.html">한국침례신학대학교</a></li><li><a href="u/hanshin.html">한신대학교</a></li><li><a href="u/hnth.html">호남신학대학교</a></li><li><a href="u/howon.html">호원대학교</a></li><li><a href="u/kwangshin.html">광신대학교</a></li><li><a href="u/ytus.html">영남신학대학교</a></li><li><a href="u/hanil.html">한일장신대학교</a></li><li><a href="u/yewon.html">예원예술대학교</a></li></ul>
+    <ul><li><a href="u/konkuk.html">건국대학교</a></li><li><a href="u/snu.html">서울대학교</a></li><li><a href="u/yonsei.html">연세대학교</a></li><li><a href="u/korea.html">고려대학교</a></li><li><a href="u/kaist.html">KAIST</a></li><li><a href="u/postech.html">POSTECH</a></li><li><a href="u/sogang.html">서강대학교</a></li><li><a href="u/skku.html">성균관대학교</a></li><li><a href="u/hanyang.html">한양대학교</a></li><li><a href="u/hanyang-erica.html">한양대학교 ERICA</a></li><li><a href="u/cau.html">중앙대학교</a></li><li><a href="u/khu.html">경희대학교</a></li><li><a href="u/hufs.html">한국외국어대학교</a></li><li><a href="u/uos.html">서울시립대학교</a></li><li><a href="u/ewha.html">이화여자대학교</a></li><li><a href="u/dongguk.html">동국대학교</a></li><li><a href="u/hongik.html">홍익대학교</a></li><li><a href="u/sookmyung.html">숙명여자대학교</a></li><li><a href="u/kookmin.html">국민대학교</a></li><li><a href="u/ssu.html">숭실대학교</a></li><li><a href="u/sejong.html">세종대학교</a></li><li><a href="u/dankook.html">단국대학교</a></li><li><a href="u/ajou.html">아주대학교</a></li><li><a href="u/inha.html">인하대학교</a></li><li><a href="u/gist.html">GIST</a></li><li><a href="u/dgist.html">DGIST</a></li><li><a href="u/unist.html">UNIST</a></li><li><a href="u/pusan.html">부산대학교</a></li><li><a href="u/knu.html">경북대학교</a></li><li><a href="u/jnu.html">전남대학교</a></li><li><a href="u/jbnu.html">전북대학교</a></li><li><a href="u/cnu.html">충남대학교</a></li><li><a href="u/cbnu.html">충북대학교</a></li><li><a href="u/kangwon.html">강원대학교</a></li><li><a href="u/jeju.html">제주대학교</a></li><li><a href="u/gnu.html">경상국립대학교</a></li><li><a href="u/pknu.html">국립부경대학교</a></li><li><a href="u/kmou.html">국립한국해양대학교</a></li><li><a href="u/seoultech.html">서울과학기술대학교</a></li><li><a href="u/kw.html">광운대학교</a></li><li><a href="u/mju.html">명지대학교</a></li><li><a href="u/smu.html">상명대학교</a></li><li><a href="u/gachon.html">가천대학교</a></li><li><a href="u/kyonggi.html">경기대학교</a></li><li><a href="u/sungshin.html">성신여자대학교</a></li><li><a href="u/swu.html">서울여자대학교</a></li><li><a href="u/duksung.html">덕성여자대학교</a></li><li><a href="u/dongduk.html">동덕여자대학교</a></li><li><a href="u/catholic.html">가톨릭대학교</a></li><li><a href="u/kau.html">한국항공대학교</a></li><li><a href="u/inu.html">인천대학교</a></li><li><a href="u/hansung.html">한성대학교</a></li><li><a href="u/skuniv.html">서경대학교</a></li><li><a href="u/syu.html">삼육대학교</a></li><li><a href="u/knue.html">한국교원대학교</a></li><li><a href="u/yu.html">영남대학교</a></li><li><a href="u/kmu.html">계명대학교</a></li><li><a href="u/ulsan.html">울산대학교</a></li><li><a href="u/donga.html">동아대학교</a></li><li><a href="u/chosun.html">조선대학교</a></li><li><a href="u/wku.html">원광대학교</a></li><li><a href="u/kongju.html">국립공주대학교</a></li><li><a href="u/kunsan.html">국립군산대학교</a></li><li><a href="u/kumoh.html">국립금오공과대학교</a></li><li><a href="u/mokpo.html">국립목포대학교</a></li><li><a href="u/mmu.html">국립목포해양대학교</a></li><li><a href="u/sunchon.html">국립순천대학교</a></li><li><a href="u/gyeongguk.html">국립경국대학교</a></li><li><a href="u/changwon.html">국립창원대학교</a></li><li><a href="u/hanbat.html">국립한밭대학교</a></li><li><a href="u/knut.html">국립한국교통대학교</a></li><li><a href="u/gwnu.html">강원대학교 강릉·원주캠퍼스</a></li><li><a href="u/hknu.html">한경국립대학교</a></li><li><a href="u/koreatech.html">한국기술교육대학교</a></li><li><a href="u/kentech.html">한국에너지공과대학교</a></li><li><a href="u/tue.html">한국공학대학교</a></li><li><a href="u/knsu.html">한국체육대학교</a></li><li><a href="u/karts.html">한국예술종합학교</a></li><li><a href="u/snue.html">서울교육대학교</a></li><li><a href="u/ginue.html">경인교육대학교</a></li><li><a href="u/gjue.html">공주교육대학교</a></li><li><a href="u/gjnue.html">광주교육대학교</a></li><li><a href="u/dnue.html">대구교육대학교</a></li><li><a href="u/bnue.html">부산교육대학교</a></li><li><a href="u/jnue.html">전주교육대학교</a></li><li><a href="u/cue.html">진주교육대학교</a></li><li><a href="u/cjue.html">청주교육대학교</a></li><li><a href="u/cnue.html">춘천교육대학교</a></li><li><a href="u/hallym.html">한림대학교</a></li><li><a href="u/sch.html">순천향대학교</a></li><li><a href="u/hoseo.html">호서대학교</a></li><li><a href="u/baekseok.html">백석대학교</a></li><li><a href="u/sunmoon.html">선문대학교</a></li><li><a href="u/nsu.html">남서울대학교</a></li><li><a href="u/cju.html">청주대학교</a></li><li><a href="u/hannam.html">한남대학교</a></li><li><a href="u/pcu.html">배재대학교</a></li><li><a href="u/mokwon.html">목원대학교</a></li><li><a href="u/dju.html">대전대학교</a></li><li><a href="u/wsu.html">우송대학교</a></li><li><a href="u/konyang.html">건양대학교</a></li><li><a href="u/daegu.html">대구대학교</a></li><li><a href="u/dcatholic.html">대구가톨릭대학교</a></li><li><a href="u/handong.html">한동대학교</a></li><li><a href="u/deu.html">동의대학교</a></li><li><a href="u/ks.html">경성대학교</a></li><li><a href="u/bufs.html">부산외국어대학교</a></li><li><a href="u/silla.html">신라대학교</a></li><li><a href="u/inje.html">인제대학교</a></li><li><a href="u/kyungnam.html">경남대학교</a></li><li><a href="u/jeonju.html">전주대학교</a></li><li><a href="u/suwon.html">수원대학교</a></li><li><a href="u/yongin.html">용인대학교</a></li><li><a href="u/gangnam.html">강남대학교</a></li><li><a href="u/anyang.html">안양대학교</a></li><li><a href="u/sungkyul.html">성결대학교</a></li><li><a href="u/hanse.html">한세대학교</a></li><li><a href="u/hyupsung.html">협성대학교</a></li><li><a href="u/pyeongtaek.html">평택대학교</a></li><li><a href="u/shinhan.html">신한대학교</a></li><li><a href="u/eulji.html">을지대학교</a></li><li><a href="u/cha.html">차의과학대학교</a></li><li><a href="u/daejin.html">대진대학교</a></li><li><a href="u/hwasung.html">화성의과학대학교</a></li><li><a href="u/cku.html">가톨릭관동대학교</a></li><li><a href="u/kyungdong.html">경동대학교</a></li><li><a href="u/sangji.html">상지대학교</a></li><li><a href="u/halla.html">한라대학교</a></li><li><a href="u/semyung.html">세명대학교</a></li><li><a href="u/jungwon.html">중원대학교</a></li><li><a href="u/uwon.html">유원대학교</a></li><li><a href="u/keudong.html">극동대학교</a></li><li><a href="u/seowon.html">서원대학교</a></li><li><a href="u/chungwoon.html">청운대학교</a></li><li><a href="u/joongbu.html">중부대학교</a></li><li><a href="u/nazarene.html">나사렛대학교</a></li><li><a href="u/hanseo.html">한서대학교</a></li><li><a href="u/dhu.html">대구한의대학교</a></li><li><a href="u/kyungwoon.html">경운대학교</a></li><li><a href="u/kiu.html">경일대학교</a></li><li><a href="u/dongyang.html">동양대학교</a></li><li><a href="u/gimcheon.html">김천대학교</a></li><li><a href="u/singyeongju.html">신경주대학교</a></li><li><a href="u/uideok.html">위덕대학교</a></li><li><a href="u/daeguarts.html">대구예술대학교</a></li><li><a href="u/gaya.html">가야대학교</a></li><li><a href="u/changshin.html">창신대학교</a></li><li><a href="u/tongmyong.html">동명대학교</a></li><li><a href="u/dongseo.html">동서대학교</a></li><li><a href="u/kosin.html">고신대학교</a></li><li><a href="u/pusan_catholic.html">부산가톨릭대학교</a></li><li><a href="u/dongshin.html">동신대학교</a></li><li><a href="u/chodang.html">초당대학교</a></li><li><a href="u/sehan.html">세한대학교</a></li><li><a href="u/youngsan.html">영산대학교</a></li><li><a href="u/honam.html">호남대학교</a></li><li><a href="u/gwangjuwomen.html">광주여자대학교</a></li><li><a href="u/nambu.html">남부대학교</a></li><li><a href="u/songwon.html">송원대학교</a></li><li><a href="u/woosuk.html">우석대학교</a></li><li><a href="u/jejuintl.html">제주국제대학교</a></li><li><a href="u/kkotdongne.html">가톨릭꽃동네대학교</a></li><li><a href="u/methodist.html">감리교신학대학교</a></li><li><a href="u/kangseo.html">강서대학교</a></li><li><a href="u/gjcatholic.html">광주가톨릭대학교</a></li><li><a href="u/gwangju.html">광주대학교</a></li><li><a href="u/geumgang.html">금강대학교</a></li><li><a href="u/daeshin.html">대신대학교</a></li><li><a href="u/djcatholic.html">대전가톨릭대학교</a></li><li><a href="u/djtheology.html">대전신학대학교</a></li><li><a href="u/luther.html">루터대학교</a></li><li><a href="u/mpcatholic.html">목포가톨릭대학교</a></li><li><a href="u/bsjangsin.html">부산장신대학교</a></li><li><a href="u/seoulchristian.html">서울기독대학교</a></li><li><a href="u/seoultheology.html">서울신학대학교</a></li><li><a href="u/seouljangsin.html">서울장신대학교</a></li><li><a href="u/hanyoung.html">서울한영대학교</a></li><li><a href="u/skhu.html">성공회대학교</a></li><li><a href="u/swcatholic.html">수원가톨릭대학교</a></li><li><a href="u/asin.html">아신대학교</a></li><li><a href="u/yswbu.html">영산선학대학교</a></li><li><a href="u/yesu.html">예수대학교</a></li><li><a href="u/icatholic.html">인천가톨릭대학교</a></li><li><a href="u/puts.html">장로회신학대학교</a></li><li><a href="u/seungga.html">중앙승가대학교</a></li><li><a href="u/chongshin.html">총신대학교</a></li><li><a href="u/chugye.html">추계예술대학교</a></li><li><a href="u/calvin.html">칼빈대학교</a></li><li><a href="u/kbible.html">한국성서대학교</a></li><li><a href="u/chimrye.html">한국침례신학대학교</a></li><li><a href="u/hanshin.html">한신대학교</a></li><li><a href="u/hnth.html">호남신학대학교</a></li><li><a href="u/howon.html">호원대학교</a></li><li><a href="u/kwangshin.html">광신대학교</a></li><li><a href="u/ytus.html">영남신학대학교</a></li><li><a href="u/hanil.html">한일장신대학교</a></li><li><a href="u/yewon.html">예원예술대학교</a></li></ul>
     <!-- U-LINKS:END -->
   </details>
   <div class="foot-info" id="foot-info">
     <b class="foot-info-t">이 페이지 안내</b>
     <p class="page-desc">모집군·모집인원·원서접수 일정부터 입학처 공지와 요강 PDF까지. 1분 요약 쇼츠로 본 내용을 원문에서 바로 확인하세요.</p>
-    <p class="src-line">자료 기준 — 모집요강 <b>2027학년도</b> 각 대학 입학처 · 입결 <b>2026학년도</b> 최종등록자 70% 컷(대입정보포털 ‘어디가’) · 수능 환산 <b>2027 예상 등급컷</b>(EBSi) · <b>참고용</b>, 최종 확인은 입학처 요강</p>
+    <p class="src-line">자료 기준 — 모집요강 <b>2027학년도</b> 각 대학 입학처 · 입결 <b>2026학년도</b> 최종등록자 70% 컷(대입정보포털 ‘어디가’) · 수능 환산 <b>2027 예상 등급컷</b>(EBSi, 2026-11-20) · <b>참고용</b>, 최종 확인은 입학처 요강</p>
   </div>
   <div class="notice">
     <h3>
@@ -1162,14 +1174,17 @@
     </h3>
     <ul>
       <li>표시된 모집인원은 <b>수시 이월 인원 반영 전</b> 값입니다(대교협 전형시행계획·각 대학 2027 정시요강 기준). 최종 모집인원은 원서접수 직전 입학처 공지에서 다시 확인하세요.</li>
+      <li>2026년 3월 1일 강원대학교와 국립강릉원주대학교가 <b>통합 강원대학교(춘천·강릉·삼척·원주 4캠퍼스)</b>로 출범했습니다. 2027 모집요강이 춘천·삼척(도계)캠퍼스와 강릉·원주캠퍼스로 나뉘어 공고되어, 이 사이트도 <b>강원대학교(춘천·삼척)</b>와 <b>강원대학교 강릉·원주캠퍼스</b> 두 항목으로 안내합니다.</li>
       <li>일정·전형방법은 각 대학 입학처의 <b>최종 확정 요강</b>이 기준입니다. 이 페이지는 원문 링크를 모아둔 안내용입니다.</li>
       <li>입결 배지는 <b>2026학년도 최종등록자 70% 컷</b>을 대학 단위로 묶은 참고값입니다. 학과별·전형별 차이가 크고, 대학마다 반영비율이 달라 다른 대학과 직접 비교할 수 없습니다.</li>
       <li>카드 안 <b>학과(모집단위)별 70% 컷</b>은 대교협 ‘어디가’가 공개한 2026학년도 모집단위별 최종등록자 70% 컷입니다. 같은 학과가 여러 전형·군에 있으면 <b>일반전형 가운데 가장 높은 컷</b>을 대표값으로 쓰고, 특별전형(농어촌·기회균형·특성화고 등)만 있는 경우에는 옆에 <b>*</b>를 붙였습니다. 모집인원 3명 이하 등으로 대학이 결과를 내지 않은 학과는 ‘컷 미공개’로 표시합니다. 입시결과를 공개하지 않는 대학(KAIST, POSTECH, GIST, DGIST, UNIST, KENTECH, 한국예술종합학교 등)은 모집단위 이름만 실었습니다.</li>
-      <li><b>성적 입력기의 원점수→백분위 환산</b>은 EBSi가 공개한 <b>2027학년도 수능 예상 등급컷</b>(선택과목별 1~8등급, 2026-11-20 확인)과 등급 구분 백분위(96/89/77/60/40/23/11/4/0) 사이를 선형 보간한 <b>근사값</b>입니다. 12월 11일 성적 통지 후 평가원 확정 등급과 다를 수 있고, 영어는 절대평가라 평균에서 제외했습니다.</li>
+      <li><b>성적 입력기의 원점수→백분위 환산</b>은 EBSi가 공개한 <b>2027학년도 수능 예상 등급컷</b>(선택과목별 1~8등급, 2026-11-20 확인)과 등급 구분 백분위(96/89/77/60/40/23/11/4/0) 사이를 선형 보간한 <b>근사값</b>입니다. 2026-12-11 성적 통지 이후 <b>평가원 확정 등급컷은 아직 반영하지 않았고</b>, 확정 등급과 다를 수 있습니다. 영어는 절대평가라 평균에서 제외했습니다.</li>
+      <li>입력한 성적은 서버로 전송되지 않고 <b>기기 브라우저에서만 계산</b>됩니다.</li>
       <li>모든 링크는 각 대학 입학처와 유튜브로 연결됩니다.</li>
     </ul>
   </div>
   <div class="foot-links">
+    <p class="privacy-line">🔒 입력한 성적은 서버로 전송되지 않고 기기 브라우저에서만 계산됩니다.</p>
     <div class="copy">정시한입 · 2027 정시모집요강 모음<br>수능 끝난 수험생을 위한 1분 대학 요약</div>
     <a class="foot-ch" href="https://www.youtube.com/@jeongsihanip" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.1 5 12 5 12 5s-6.1 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.9 2 12 2 12s0 3.1.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.9 19 12 19 12 19s6.1 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.1 22 12 22 12s0-3.1-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
@@ -1214,6 +1229,27 @@
   var SUBJ_KEYS = ["korean", "math", "inq1", "inq2", "english"];
   var SUBJ_WEIGHT = { korean: 1, math: 1, inq1: 0.5, inq2: 0.5 };
   var SUBJ_MAX = { korean: 100, math: 100, inq1: 50, inq2: 50 };
+  var SUBJ_NAME = { korean: "국어", math: "수학", inq1: "탐구1", inq2: "탐구2" };
+  var scoreErrEl = document.getElementById("score-err");
+  var fieldErrs = {};
+  /* 범위 밖 입력은 조용히 잘라 계산하지 않는다 — 빨간 테두리 + 오류 문구로 알리고 계산에서 제외한다. */
+  function setFieldErr(key, el, msg) {
+    if (msg) {
+      fieldErrs[key] = msg;
+      if (el) { el.classList.add("invalid"); el.setAttribute("aria-invalid", "true"); }
+    } else {
+      delete fieldErrs[key];
+      if (el) { el.classList.remove("invalid"); el.removeAttribute("aria-invalid"); }
+    }
+    if (!scoreErrEl) return;
+    var keys = Object.keys(fieldErrs);
+    scoreErrEl.hidden = !keys.length;
+    scoreErrEl.innerHTML = keys.length ? "⚠️ " + keys.map(function (k) { return esc(fieldErrs[k]); }).join("<br>⚠️ ") + " 범위 안의 값을 다시 입력해 주세요." : "";
+  }
+  function clearAllFieldErrs() {
+    ["korean", "math", "inq1", "inq2"].forEach(function (k) { setFieldErr("subj-" + k, document.getElementById(k + "-score"), null); });
+    setFieldErr("score", scoreEl, null);
+  }
   var DEFAULT_ANCHORS = [96, 89, 77, 60, 40, 23, 11, 4, 0];
   var GRADE_CUTS = null;
 
@@ -1702,7 +1738,7 @@
         "</li>";
     }).join("");
 
-    var more = list.length > LIMIT ? '<div class="dept-more">학과가 ' + list.length + "개 더 있습니다. 학과명을 검색하거나 계열·판정 필터로 좁혀 보세요.</div>" : "";
+    var more = list.length > LIMIT ? '<div class="dept-more">학과가 ' + (list.length - LIMIT) + "개 더 있습니다. 학과명을 검색하거나 계열·판정 필터로 좁혀 보세요.</div>" : "";
     var dn = DEPTS[u.id] || {};
     var note = (dn.note || dn.nj) ? '<p class="dept-note">※ ' + esc(dn.note || dn.nj) + "</p>" : "";
     return '<div class="dept-box">' + head + '<ul class="dept-list">' + items + "</ul>" + more + note + "</div>";
@@ -2019,13 +2055,14 @@
     var when = (GRADE_CUTS.meta && GRADE_CUTS.meta.checked_at) || "";
     cutTableBody.innerHTML = "<table><thead>" + head + "</thead><tbody>" + body + "</tbody></table>" +
       '<p class="src">각 등급의 원점수 컷은 ' + esc(src.replace(/\s*—.*$/, "")) + "(" + esc(when.slice(0, 10)) +
-      " 확인) 값이고, 등급 안쪽의 세부 백분위는 공개되지 않아 등급 구분 백분위(96/89/77/60/40/23/11/4) 사이를 선형 보간한 <b>근사값</b>입니다. 만점은 100, 0점은 0으로 둡니다. 확정 등급은 2026-12-11 성적 통지 후 평가원 발표를 확인하세요.</p>";
+      " 확인) 값이고, 등급 안쪽의 세부 백분위는 공개되지 않아 등급 구분 백분위(96/89/77/60/40/23/11/4) 사이를 선형 보간한 <b>근사값</b>입니다. 만점은 100, 0점은 0으로 둡니다. 이 표는 <b>2026-11-20 EBSi 예상 등급컷</b> 기준이며, 2026-12-11 성적 통지 이후 평가원 확정 등급컷은 아직 반영하지 않았습니다.</p>";
   }
 
   Array.prototype.forEach.call(document.querySelectorAll("[data-input-mode]"), function (btn) {
     btn.addEventListener("click", function () {
       if (state.inputMode === btn.dataset.inputMode) return;
       state.inputMode = btn.dataset.inputMode;
+      clearAllFieldErrs();
       resetBand(); syncModeUI(); updateScoreUI(); render();
     });
   });
@@ -2044,6 +2081,7 @@
         var el = document.getElementById(k + "-score");
         if (el) el.value = "";
       });
+      clearAllFieldErrs();
       resetBand(); applyUnitUI(); renderOuts(); updateScoreUI(); render();
     });
   });
@@ -2066,8 +2104,21 @@
       timer = setTimeout(function () {
         var raw = String(el.value).trim();
         var v = parseFloat(raw);
-        var max = state.unit === "pct" ? 100 : SUBJ_MAX[k];
-        state.subj[k].value = (raw !== "" && isFinite(v)) ? Math.max(0, Math.min(v, max)) : null;
+        var isPct = state.unit === "pct";
+        var max = isPct ? 100 : SUBJ_MAX[k];
+        var nm = SUBJ_NAME[k] || k;
+        var unitTxt = isPct ? "백분위" : (SUBJ_MAX[k] === 50 ? "원점수" : "원점수");
+        if (raw === "") {
+          state.subj[k].value = null; setFieldErr("subj-" + k, el, null);
+        } else if (!isFinite(v)) {
+          state.subj[k].value = null;
+          setFieldErr("subj-" + k, el, nm + " " + unitTxt + "에는 숫자만 입력할 수 있습니다.");
+        } else if (v < 0 || v > max) {
+          state.subj[k].value = null;
+          setFieldErr("subj-" + k, el, nm + " " + unitTxt + "는 " + (isPct ? "0~100" : "0~" + max + "점") + " 범위입니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다.");
+        } else {
+          state.subj[k].value = v; setFieldErr("subj-" + k, el, null);
+        }
         renderOuts(); updateScoreUI(); render();
       }, 140);
     });
@@ -2095,6 +2146,7 @@
       }
       // 입력 방식이 바뀌면 단위가 달라지므로 입력값을 비운다
       scoreEl.value = ""; state.score = null;
+      setFieldErr("score", scoreEl, null);
       resetBand(); updateScoreUI(); render();
     });
   });
@@ -2103,10 +2155,14 @@
   scoreEl.addEventListener("input", function () {
     clearTimeout(st);
     st = setTimeout(function () {
-      var v = parseFloat(scoreEl.value);
-      if (!isFinite(v) || v <= 0) state.score = null;
-      else state.score = state.mode === "pct" ? Math.min(v, 100) : Math.min(v, 9);
-      if (state.mode === "pct" && isFinite(v) && v > 0) setRangeSilent(Math.min(v, 100));
+      var raw = String(scoreEl.value).trim();
+      var v = parseFloat(raw);
+      var isPct = state.mode === "pct";
+      if (raw === "") { state.score = null; setFieldErr("score", scoreEl, null); }
+      else if (!isFinite(v)) { state.score = null; setFieldErr("score", scoreEl, "평균 " + (isPct ? "백분위" : "등급") + "에는 숫자만 입력할 수 있습니다."); }
+      else if (isPct && (v < 0 || v > 100)) { state.score = null; setFieldErr("score", scoreEl, "평균 백분위는 0~100 범위입니다. 입력한 " + v + "은(는) 계산에 반영하지 않았습니다."); }
+      else if (!isPct && (v < 1 || v > 9)) { state.score = null; setFieldErr("score", scoreEl, "평균 등급은 1~9 범위입니다. 입력한 " + v + "은(는) 계산에 반영하지 않았습니다."); }
+      else { state.score = v; setFieldErr("score", scoreEl, null); if (isPct) setRangeSilent(v); }
       updateScoreUI(); render();
     }, 120);
   });
@@ -2118,6 +2174,7 @@
     });
     if (engSel) engSel.value = "";
     scoreEl.value = ""; state.score = null;
+    clearAllFieldErrs();
     resetRange();
     resetBand(); renderOuts(); updateScoreUI(); render();
     var focusEl = state.inputMode === "subject" ? document.getElementById("korean-score") : scoreEl;
@@ -2156,6 +2213,7 @@
         b.setAttribute("aria-pressed", String(b.dataset.scoreMode === "pct"));
       });
       scoreEl.value = String(Math.round(v * 10) / 10);
+      setFieldErr("score", scoreEl, null);
       state.score = Math.min(Math.max(v, 0), 100);
       syncModeUI(); updateScoreUI(); render();
     });

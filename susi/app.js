@@ -23,6 +23,27 @@
   var seSumEl = document.getElementById("se-sum");
   var seNEl = document.getElementById("se-n");
   var seValEl = document.getElementById("se-val");
+  var fieldErrEl = document.getElementById("field-error");
+  var fieldErrs = {};
+  /* 범위 밖 입력은 조용히 잘라 계산하지 않는다 — 빨간 테두리 + 오류 문구로 알리고 계산에서 제외한다. */
+  function setFieldErr(key, el, msg) {
+    if (msg) {
+      fieldErrs[key] = msg;
+      if (el) { el.classList.add("invalid"); el.setAttribute("aria-invalid", "true"); }
+    } else {
+      delete fieldErrs[key];
+      if (el) { el.classList.remove("invalid"); el.removeAttribute("aria-invalid"); }
+    }
+    if (!fieldErrEl) return;
+    var keys = Object.keys(fieldErrs);
+    fieldErrEl.hidden = !keys.length;
+    fieldErrEl.innerHTML = keys.length ? "⚠️ " + keys.map(function (k) { return esc(fieldErrs[k]); }).join("<br>⚠️ ") + " 범위 안의 값을 다시 입력해 주세요." : "";
+  }
+  function clearFieldErrs() {
+    setFieldErr("grade", scoreEl, null);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-se]"), function (i) { setFieldErr("se-" + i.dataset.se, i, null); });
+    if (seValEl) setFieldErr("se-val", seValEl, null);
+  }
 
   var TYPE_CLASS = { "학생부교과": "", "학생부종합": "t2", "논술": "t3" };
   var TRACK_NAME = { gyogwa: "학생부교과", jonghap: "학생부종합" };
@@ -84,8 +105,12 @@
   /* ── 수능 등급 입력 ── */
   function gradeVal(v) {
     var n = parseFloat(v);
-    if (!isFinite(n) || n <= 0) return null;
-    return Math.min(Math.max(n, 1), 9);
+    if (!isFinite(n) || n < 1 || n > 9) return null;
+    return n;
+  }
+  function seSumRange() {
+    var n = state.seN || 2;
+    return { min: n, max: n * 9 };
   }
   function hasSe() {
     if (state.seMode === "sum") return state.seVal != null;
@@ -141,7 +166,8 @@
       if (c.count === 1) return "1개 영역 " + c.limit + "등급 이내" + lab;
       return c.count + "개 영역 합 " + c.limit + lab;
     }
-    return c.limit + "등급 " + c.count + "개 이상" + lab;
+    if (c.count === 1) return "1개 영역 " + c.limit + "등급 이내" + lab;
+    return c.count + "개 영역 각 " + c.limit + "등급 이내" + lab;
   }
   function critExtra(c) {
     var f = c.flags || {}, out = [];
@@ -155,9 +181,13 @@
       var ar = seAreas();
       if (!ar.length) return { s: "na" };
       if (state.seMode === "sum") return { s: "na" };
-      var cnt = 0;
-      ar.forEach(function (a) { if (a.v <= c.limit) cnt++; });
-      return { s: cnt >= c.count ? "met" : "miss", gap: c.count - cnt, mine: c.limit + "등급 " + cnt + "개" };
+      var elig = ar.filter(function (a) { return a.v <= c.limit; });
+      var f = c.flags || {}, reqK = null;
+      if (f.math === "require") reqK = ["수"];
+      else if (f.math === "korormath") reqK = ["국", "수"];
+      var reqOk = !reqK || elig.some(function (a) { return reqK.indexOf(a.k) !== -1; });
+      var need = Math.max(c.count - elig.length, reqOk ? 0 : 1);
+      return { s: (elig.length >= c.count && reqOk) ? "met" : "miss", gap: need, mine: c.limit + "등급 " + elig.length + "개" };
     }
     if (c.kind !== "sum") return { s: "na", why: "subjects" };
     if (state.seMode === "sum") {
@@ -693,7 +723,7 @@
         "</li>";
     }).join("");
 
-    var more = list.length > LIMIT ? '<div class="dept-more">학과가 ' + list.length + "개 더 있습니다. 학과명을 검색하거나 계열·판정 필터로 좁혀 보세요.</div>" : "";
+    var more = list.length > LIMIT ? '<div class="dept-more">학과가 ' + (list.length - LIMIT) + "개 더 있습니다. 학과명을 검색하거나 계열·판정 필터로 좁혀 보세요.</div>" : "";
     var dn = DEPTS[u.id] || {};
     var note = (dn.note || dn.ns) ? '<p class="dept-note">※ ' + esc(dn.note || dn.ns) + "</p>" : "";
     return '<div class="dept-box">' + head + '<ul class="dept-list">' + items + "</ul>" + more + note + "</div>";
@@ -919,6 +949,7 @@
       var g = Math.min(Math.max(v, 1), 9);
       scoreEl.value = g.toFixed(1);
       state.grade = g;
+      setFieldErr("grade", scoreEl, null);
       clearTimeout(st);
       updateScoreUI(); render();
     });
@@ -929,9 +960,12 @@
   scoreEl.addEventListener("input", function () {
     clearTimeout(st);
     st = setTimeout(function () {
-      var v = parseFloat(scoreEl.value);
-      state.grade = (!isFinite(v) || v <= 0) ? null : Math.min(Math.max(v, 1), 9);
-      if (state.grade != null) setRangeSilent(state.grade);
+      var raw = String(scoreEl.value).trim();
+      var v = parseFloat(raw);
+      if (raw === "") { state.grade = null; setFieldErr("grade", scoreEl, null); }
+      else if (!isFinite(v)) { state.grade = null; setFieldErr("grade", scoreEl, "내신 등급에는 숫자만 입력할 수 있습니다."); }
+      else if (v < 1 || v > 9) { state.grade = null; setFieldErr("grade", scoreEl, "내신 등급은 1.00~9.00 범위입니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다."); }
+      else { state.grade = v; setFieldErr("grade", scoreEl, null); setRangeSilent(v); }
       updateScoreUI(); render();
     }, 120);
   });
@@ -942,6 +976,7 @@
     state.seVal = null;
     Array.prototype.forEach.call(document.querySelectorAll("[data-se]"), function (i) { i.value = ""; });
     if (seValEl) seValEl.value = "";
+    clearFieldErrs();
     Array.prototype.forEach.call(bandWrap.querySelectorAll(".chip"), function (c) {
       c.setAttribute("aria-pressed", String(c.dataset.band === "전체"));
     });
@@ -951,16 +986,38 @@
   // 수능 등급 입력
   Array.prototype.forEach.call(document.querySelectorAll("[data-se]"), function (inp) {
     inp.addEventListener("input", function () {
-      state.se[inp.dataset.se] = gradeVal(inp.value);
+      var key = "se-" + inp.dataset.se;
+      var raw = String(inp.value).trim();
+      var nm = (inp.getAttribute("aria-label") || "수능 등급").replace(/\s*등급$/, "");
+      var v = parseFloat(raw);
+      if (raw === "") { state.se[inp.dataset.se] = null; setFieldErr(key, inp, null); }
+      else if (!isFinite(v)) { state.se[inp.dataset.se] = null; setFieldErr(key, inp, nm + " 등급에는 숫자만 입력할 수 있습니다."); }
+      else if (v < 1 || v > 9) { state.se[inp.dataset.se] = null; setFieldErr(key, inp, nm + " 등급은 1~9 사이여야 합니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다."); }
+      else { state.se[inp.dataset.se] = gradeVal(raw); setFieldErr(key, inp, null); }
       updateScoreUI(); render();
     });
   });
   seNEl.addEventListener("change", function () {
     state.seN = parseInt(seNEl.value, 10) || 2;
+    if (seValEl && String(seValEl.value).trim() !== "") validateSeVal();
     updateScoreUI(); render();
   });
+  function validateSeVal() {
+    var raw = String(seValEl.value).trim();
+    var rg = seSumRange();
+    var v = parseFloat(raw);
+    if (raw === "") { state.seVal = null; setFieldErr("se-val", seValEl, null); return; }
+    if (!isFinite(v)) { state.seVal = null; setFieldErr("se-val", seValEl, "등급합에는 숫자만 입력할 수 있습니다."); return; }
+    if (v < rg.min || v > rg.max) {
+      state.seVal = null;
+      setFieldErr("se-val", seValEl, state.seN + "합 등급합은 " + rg.min + "~" + rg.max + " 범위입니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다.");
+      return;
+    }
+    state.seVal = v;
+    setFieldErr("se-val", seValEl, null);
+  }
   seValEl.addEventListener("input", function () {
-    state.seVal = gradeVal(seValEl.value);
+    validateSeVal();
     updateScoreUI(); render();
   });
   Array.prototype.forEach.call(document.querySelectorAll("[data-se-mode]"), function (b) {
@@ -972,6 +1029,7 @@
       var sum = state.seMode === "sum";
       seSubjEl.hidden = sum;
       seSumEl.hidden = !sum;
+      clearFieldErrs();
       updateScoreUI(); render();
     });
   });

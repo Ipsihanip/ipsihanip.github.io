@@ -147,13 +147,15 @@
   "tuitionOverview": {
    "nationalAverage": {
     "amount": 4216103,
-    "unit": "원(연간, 대학알리미 기준으로 스터디인코리아 표기)",
+    "unit": "(연간, 대학알리미 기준으로 스터디인코리아 표기)",
     "national_public": 2481808,
     "private": 4434681,
     "capital_area": 3838912,
     "non_capital": 5306655,
     "source": "https://cdn.studyinkorea.go.kr/in/plan/abroadExpenses.do (출처: 대학알리미)",
-    "note": "연간인지 학기인지 원문 표기 그대로 — '학위과정 연간 등록금' 항목. 대학알리미 원표 재확인 권장."
+    "note": "연간 등록금 항목. 방송통신대·사이버대학 제외(대학알리미 인용). 원자료(스터디인코리아) 표기 그대로이며, 대학원은 수도권 평균(3,838,912원)이 비수도권 평균(5,306,655원)보다 낮게 공시되어 있습니다. 원표는 대학알리미에서 재확인하세요.",
+    "checked_at": "2026-12-29",
+    "check_note": "2026-12-29 원문(https://cdn.studyinkorea.go.kr/in/plan/abroadExpenses.do) 대조 결과 수치·수도권/비수도권 구분 모두 원문과 일치(뒤바뀜 아님)."
    },
    "lawSchool": {
     "year": 2026,
@@ -171,7 +173,7 @@
     "special_national": 2377000,
     "special_private": 3716000,
     "source": "https://tesify.cc/graduate-tuition-statistics/ (한국장학재단 공공데이터를 2차 집계)",
-    "note": "2차 가공 통계(입학금 제외, 석·박사 구분 없음). 공식 발표가 아니므로 참고용. 사이트에는 대학별 공식 일람표 링크를 우선 표시할 것."
+    "note": "2차 가공 통계(입학금 제외, 석·박사 구분 없음). 공식 발표가 아니므로 참고용."
    },
    "universityExamples": [
     {

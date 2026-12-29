@@ -851,3 +851,12 @@ html[data-theme="dark"] .quick-chips .hub-link{background:var(--surface)}
 .foot-info .page-desc b{color:var(--text-body);font-weight:700}
 .foot-info .src-line{margin:0;padding:0;border:0;font-size:11px;line-height:1.62;color:var(--muted)}
 .foot-info .src-line b{color:var(--text-body)}
+
+/* ── 2026-12-29 긴급 수정: 입력 검증 · 종료 배너 · 개인정보 안내 ── */
+.score-err{margin:8px 0 0;font-size:12px;font-weight:700;line-height:1.6;color:#fecaca;background:rgba(248,113,113,.14);border:1px solid rgba(248,113,113,.45);border-radius:9px;padding:8px 10px}
+html[data-theme="light"] .score-err{color:#991b1b;background:rgba(220,38,38,.07);border-color:rgba(220,38,38,.35)}
+input.invalid,select.invalid{border-color:#dc2626 !important;box-shadow:0 0 0 2px rgba(220,38,38,.22) !important;background:rgba(220,38,38,.06) !important}
+.hero-band .status-banner{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);color:#fff;border-radius:12px;padding:9px 12px;font-size:12px;line-height:1.55;margin:0 0 12px;text-align:center}
+.hero-band .status-banner b{color:#FDE68A}
+.privacy-line{margin:0 0 8px;font-size:11.5px;font-weight:700;color:var(--body);flex:1 1 100%}
+input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}

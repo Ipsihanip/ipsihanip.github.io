@@ -76,6 +76,40 @@ def rich(s):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
 
 
+DATE_TOKEN_RE = re.compile(r"(?:(\d{4})\.\s*)?(\d{1,2})\.\s*(\d{1,2})\.?")
+
+
+def due_iso(text, default_year=2026):
+    """원서 접수·마감 문장에서 마감일(마지막 날짜)을 YYYY-MM-DD로 뽑는다. 날짜가 없으면 ''. """
+    if not text:
+        return ""
+    # 괄호 안에 날짜가 들어간 부가 설명(예: ‘사전원서 10.13~10.15’, ‘20시 연장’)은 제외하고 마감일만 계산한다.
+    s = re.sub(r"\([^)]*\d[^)]*\)", "", str(text))
+    toks = DATE_TOKEN_RE.findall(s)
+    if not toks:
+        return ""
+    year = None
+    prev_m = None
+    cands = []
+    for y, m, d in toks:
+        mm, dd = int(m), int(d)
+        if not (1 <= mm <= 12 and 1 <= dd <= 31):
+            continue
+        if y:
+            year = int(y)
+        elif year is None:
+            year = default_year
+        elif prev_m is not None and prev_m >= 11 and mm <= 2:
+            year += 1   # 12월 → 1·2월로 넘어가는 해 넘김만 다음 해로 본다
+        cands.append((year, mm, dd))
+        prev_m = mm
+    if not cands:
+        return ""
+    # 차수가 뒤섞여 적힌 문장(예: 2차 … / 1차 …)도 있으므로 가장 늦은 날짜를 마감일로 본다.
+    last = max(cands)
+    return "%04d-%02d-%02d" % last
+
+
 def plain(s):
     return str("" if s is None else s).replace("**", "")
 
@@ -316,6 +350,32 @@ THEME_SCRIPT = """<script>
   b.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
   window.addEventListener('scroll',function(){ b.classList.toggle('show',(window.pageYOffset||0)>700); },{passive:true});
 })();
+/* 2026-12-29: 원서 접수 마감일 기준으로 ‘마감 / D-n’ 배지 — 오늘 날짜(Asia/Seoul)로 클라이언트에서 계산 */
+(function(){
+  function todayISO(){
+    try{ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }
+    catch(e){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
+  }
+  var today = todayISO();
+  function days(a,b){ return Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/86400000); }
+  function badge(due){
+    var d = days(today, due);
+    if (d < 0) return '<span class="due-badge closed" title="원서 마감일 '+due+' (지난 일정 · 여러 차수면 마지막 차수 기준)">마감</span>';
+    if (d === 0) return '<span class="due-badge open today" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">오늘 마감</span>';
+    return '<span class="due-badge open" title="원서 마감일 '+due+' (여러 차수면 마지막 차수 기준)">D-'+d+'</span>';
+  }
+  [].forEach.call(document.querySelectorAll('tr[data-due]'), function(tr){
+    var due = tr.getAttribute('data-due'); if(!due) return;
+    var td = tr.querySelector('td[data-label="원서 마감"], td[data-label="원서 접수"]'); if(!td) return;
+    var host = td.querySelector('.clamp') || td;
+    host.insertAdjacentHTML('afterend', ' ' + badge(due));
+  });
+  [].forEach.call(document.querySelectorAll('.fact[data-due]'), function(f){
+    var due = f.getAttribute('data-due'); if(!due) return;
+    var dd = f.querySelector('dd'); if(!dd) return;
+    dd.insertAdjacentHTML('beforeend', ' ' + badge(due));
+  });
+})();
 </script>"""
 
 
@@ -454,6 +514,9 @@ def system_html(system, updated):
 
     na_boxes = []
     if na:
+        na_unit = str(na.get("unit") or "")
+        if na_unit.startswith("원"):
+            na_unit = na_unit[1:].lstrip()   # won()이 이미 ‘원’을 붙이므로 단위가 ‘원’으로 시작하면 중복 제거
         na_boxes.append('<div class="stat-grid">'
                         '<div class="stat-box"><b>전국 평균</b><span>%s</span><small>%s</small></div>'
                         '<div class="stat-box"><b>국·공립</b><span>%s</span></div>'
@@ -461,7 +524,7 @@ def system_html(system, updated):
                         '<div class="stat-box"><b>수도권</b><span>%s</span></div>'
                         '<div class="stat-box"><b>비수도권</b><span>%s</span></div>'
                         '</div>' % (
-                            won(na.get("amount")), esc(na.get("unit")), won(na.get("national_public")),
+                            won(na.get("amount")), esc(na_unit), won(na.get("national_public")),
                             won(na.get("private")), won(na.get("capital_area")), won(na.get("non_capital"))))
     ls_boxes = ""
     if ls:
@@ -545,11 +608,11 @@ def build_hub(data):
         tkey = term_key(u.get("term"))
         tsum = tuition_summary(u.get("tuition"))
         links = []
-        links.append('<a href="/transfer/u/%s.html">편입</a>' % esc(u["id"]))
-        links.append('<a href="/jeongsi/u/%s.html">정시</a>' % esc(u["id"]))
-        links.append('<a href="/susi/u/%s.html">수시</a>' % esc(u["id"]))
+        links.append('<a href="/transfer/u/%s.html" aria-label="%s 편입한입 모집요강">편입</a>' % (esc(u["id"]), esc(u["name"])))
+        links.append('<a href="/jeongsi/u/%s.html" aria-label="%s 정시한입 모집요강">정시</a>' % (esc(u["id"]), esc(u["name"])))
+        links.append('<a href="/susi/u/%s.html" aria-label="%s 수시한입 모집요강">수시</a>' % (esc(u["id"]), esc(u["name"])))
         rows_html.append(
-            '<tr data-id="{id}" data-division="{dk}" data-term="{tk}" data-eng="{eng}" data-text="{text}">'
+            '<tr data-id="{id}" data-division="{dk}" data-term="{tk}" data-eng="{eng}" data-text="{text}" data-due="{due}">'
             '<td class="col-name" data-label="대학"><a class="u-link" href="u/{id}.html">{name}</a>'
             '<span class="cell-sub">{term}</span>'
             '<span class="cell-links">{links}</span></td>'
@@ -564,6 +627,7 @@ def build_hub(data):
                 name=esc(u["name"]), term=esc(val(u.get("term"))), links="".join(links),
                 gs=esc(val(u.get("gradSchool"))), dl=esc(dlab),
                 app=esc(val((u.get("schedule") or {}).get("application"))),
+                due=esc(due_iso((u.get("schedule") or {}).get("application"))),
                 ev=rich(eval_summary(u)), ecls=ecls, en=esc(val(u.get("english"))),
                 tu=rich(tsum), notes=rich(val(u.get("notes")))))
 
@@ -808,13 +872,16 @@ def build_u(u, data, all_unis, jeongsi_ids, susi_ids, transfer_ids, today):
     ]
     if u.get("notes"):
         facts.append(("전형료·기타", str(u.get("notes"))))
-    facts_html = "".join('<div class="fact"><dt>%s</dt><dd>%s</dd></div>' % (esc(k), rich(v)) for k, v in facts)
+    due = due_iso(sc.get("application"))
+    facts_html = "".join('<div class="fact"%s><dt>%s</dt><dd>%s</dd></div>' % (
+        (' data-due="%s"' % esc(due)) if (k == "원서 접수" and due) else '', esc(k), rich(v)) for k, v in facts)
 
     # 일정
     sch_rows = []
     for key, lab in GSCHED:
         if sc.get(key):
-            sch_rows.append('<div class="fact"><dt>%s</dt><dd>%s</dd></div>' % (esc(lab), rich(sc.get(key))))
+            att = ' data-due="%s"' % esc(due) if (key == "application" and due) else ''
+            sch_rows.append('<div class="fact"%s><dt>%s</dt><dd>%s</dd></div>' % (att, esc(lab), rich(sc.get(key))))
     for key, vv in sc.items():
         if key not in dict(GSCHED) and vv:
             sch_rows.append('<div class="fact"><dt>%s</dt><dd>%s</dd></div>' % (esc(key), rich(vv)))
