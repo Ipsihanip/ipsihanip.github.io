@@ -179,8 +179,6 @@
   html[data-theme="light"] .site-switch a.ss-item:hover{background:rgba(15,23,42,.07);color:var(--text)}
   .site-switch .ss-item.is-on{background:rgba(56,189,248,.18);color:#d3efff}
   html[data-theme="light"] .site-switch .ss-item.is-on{background:rgba(2,132,199,.10);color:#0369a1}
-  .site-switch .ss-sep{flex:0 0 auto;width:1px;height:13px;background:var(--line);margin-inline:2px}
-  .site-switch a.ss-home{color:var(--muted);font-weight:700}
   .theme-switch{
     margin-left:auto;flex:0 0 auto;display:inline-flex;gap:2px;padding:3px;
     background:var(--switch-bg);border:1px solid var(--line);border-radius:999px;
@@ -613,7 +611,7 @@
     .m-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--header-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom, 0px));gap:4px}
     .m-nav a{flex:1 1 0;text-align:center;text-decoration:none;font-size:11px;font-weight:800;color:var(--muted);padding:8px 2px;border-radius:12px;line-height:1.2}
     .m-nav a.is-on{color:var(--on-accent);background:var(--accent)}
-    body{padding-bottom:62px}
+    body{padding-bottom:calc(62px + env(safe-area-inset-bottom, 0px))}
   }
   /* ── PC 넓은 화면: 여유 있는 여백 + 대학 카드 2단 ── */
   @media (min-width:1080px){
@@ -720,7 +718,6 @@
   header.top .site-switch .ss-item{color:rgba(255,255,255,.88)}
   header.top .site-switch a.ss-item:hover{background:rgba(255,255,255,.2);color:#fff}
   header.top .site-switch .ss-item.is-on{background:#fff;color:var(--cobalt);font-weight:800}
-  header.top .site-switch .ss-sep{background:rgba(255,255,255,.28)}
   header.top .theme-switch{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.26)}
   header.top .theme-switch button{color:rgba(255,255,255,.75);box-shadow:none}
   header.top .theme-switch button[aria-pressed="true"]{background:rgba(255,255,255,.22);color:#fff}
@@ -915,20 +912,18 @@
 <a class="skip" href="#list">대학 목록으로 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="./" aria-label="정시한입 2027 정시모집요강 모음 홈">
+    <a class="brand" href="/" aria-label="입시한입 홈으로 이동">
       <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
       <span>
         <b>정시한입</b>
         <span>대학별 2027 정시모집요강</span>
       </span>
     </a>
-    <nav class="site-switch" aria-label="입시 시기 전환 및 통합 대문">
+    <nav class="site-switch" aria-label="입시 시기 전환">
       <span class="ss-item ss-jeongsi is-on" aria-current="page">정시</span>
       <a class="ss-item ss-susi" href="/susi/" aria-label="수시한입(수시모집) 사이트로 이동">수시</a>
       <a class="ss-item ss-transfer" href="/transfer/" aria-label="편입한입(2027 편입 모집요강 비교)으로 이동">편입</a>
       <a class="ss-item ss-grad" href="/graduate/" aria-label="대학원한입(대학원 제도·2027 전기 모집요강 비교)으로 이동">대학원</a>
-      <span class="ss-sep" aria-hidden="true"></span>
-      <a class="ss-item ss-home" href="/" aria-label="입시한입 통합 대문으로 이동">대문</a>
     </nav>
     <div class="theme-switch" role="group" aria-label="화면 테마 선택">
       <button type="button" data-theme-set="light" aria-pressed="true" title="화이트 모드">
@@ -2409,7 +2404,6 @@
   <a href="/susi/">수시</a>
   <a href="/transfer/">편입</a>
   <a href="/graduate/">대학원</a>
-  <a href="/">대문</a>
 </nav>
 </body>
 </html>

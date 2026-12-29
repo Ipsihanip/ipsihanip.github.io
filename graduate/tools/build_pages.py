@@ -240,7 +240,7 @@ def header_html(active):
         return f'<a href="{href}">{label}</a>'
     return f"""<header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="/" aria-label="입시한입 대문으로">
+    <a class="brand" href="/" aria-label="입시한입 홈으로 이동">
       <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
       <span>입시한입<small>정시 · 수시 · 편입 · 대학원</small></span>
     </a>
@@ -249,11 +249,24 @@ def header_html(active):
       {item('/susi/', 'susi', '수시')}
       {item('/transfer/', 'transfer', '편입')}
       {item('/graduate/', 'graduate', '대학원')}
-      <a href="/">대문</a>
     </nav>
     <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
   </div>
 </header>"""
+
+
+def mnav_html(active):
+    """모바일(≤700px) 하단 고정 탭바 — 정시·수시 허브와 동일한 4칸(대문 없음)."""
+    def item(href, key, label):
+        if key == active:
+            return f'<a class="is-on" href="{href}" aria-current="page">{label}</a>'
+        return f'<a href="{href}">{label}</a>'
+    return ('<nav class="m-nav" aria-label="빠른 이동">'
+            + item('/jeongsi/', 'jeongsi', '정시')
+            + item('/susi/', 'susi', '수시')
+            + item('/transfer/', 'transfer', '편입')
+            + item('/graduate/', 'graduate', '대학원')
+            + '</nav>')
 
 
 THEME_SCRIPT = """<script>
@@ -641,12 +654,13 @@ def build_hub(data):
         '</main>',
         '<footer>',
         '  <div class="wrap">',
-        '    <p>입시한입 · 대학원한입 · <a href="/jeongsi/">정시한입</a> · <a href="/susi/">수시한입</a> · <a href="/transfer/">편입한입</a> · <a href="/">대문</a></p>',
+        '    <p>입시한입 · 대학원한입 · <a href="/jeongsi/">정시한입</a> · <a href="/susi/">수시한입</a> · <a href="/transfer/">편입한입</a> · <a href="/">입시한입 홈</a></p>',
         '    <p>자료 출처: 각 대학 대학원 입학처 2027학년도 전기 모집요강·공지, 고등교육법·시행령, KARIC, 대학알리미·교육부·한국장학재단 공공데이터(2차 인용 포함). 본 사이트는 대학 공식 사이트가 아니며 대학 로고·모집요강 원문을 복제하지 않습니다. · 기준일 %s</p>' % esc(updated),
         '  </div>',
         '</footer>',
         HUB_FILTER_JS,
         THEME_SCRIPT,
+        mnav_html("graduate"),
         '</body>',
         '</html>',
         '',
@@ -915,10 +929,11 @@ def build_u(u, data, all_unis, jeongsi_ids, susi_ids, transfer_ids, today):
         '  <div class="wrap">',
         '    <p>대학원한입 · %s 2027학년도 전기 대학원 모집요강 요약 · 기준일 %s</p>' % (esc(name), esc(updated)),
         '    <p>자료 출처: %s 대학원 입학처 2027학년도 전기 모집요강·공지, 고등교육법·시행령, KARIC. 본 사이트는 대학 공식 사이트가 아니며 대학 로고·모집요강 원문을 사용하지 않습니다.</p>' % esc(name),
-        '    <p><a href="/graduate/">대학원한입 홈</a> · <a href="https://ipsihanip.github.io/">입시한입 대문</a> · <a href="/jeongsi/">정시한입</a> · <a href="/susi/">수시한입</a> · <a href="/transfer/">편입한입</a></p>',
+        '    <p><a href="/graduate/">대학원한입 홈</a> · <a href="/">입시한입 홈</a> · <a href="/jeongsi/">정시한입</a> · <a href="/susi/">수시한입</a> · <a href="/transfer/">편입한입</a></p>',
         '  </div>',
         '</footer>',
         THEME_SCRIPT,
+        mnav_html("graduate"),
         '</body>',
         '</html>',
         '',

@@ -411,3 +411,20 @@ body.hub .hero-band .stats .stat b{font-size:11px}
 @media (min-width:900px){ .hero-band{margin-top:0} }
 body.hub .hero-band{margin-top:0}
 body.hub .hero-band .crumb{color:rgba(255,255,255,.82)}
+
+/* ═════════════════════════════════════════════
+   모바일 하단 탭바 · 상단 섹션 전환 숨김 (2026-12-29)
+   정시·수시 허브와 동일한 4칸 하단 탭바(정시 | 수시 | 편입 | 대학원) · 좌측 상단 로고는 홈(/)
+   ═════════════════════════════════════════════ */
+.m-nav{display:none}
+@media (max-width:700px){
+  header.top .nav{display:none}
+  header.top .theme{margin-left:auto}
+  .m-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(15,23,42,.06);padding:6px 8px calc(6px + env(safe-area-inset-bottom, 0px));gap:4px}
+  html[data-theme="dark"] .m-nav{background:rgba(15,23,42,.95);box-shadow:0 -6px 20px rgba(0,0,0,.35)}
+  .m-nav a{flex:1 1 0;text-align:center;text-decoration:none;font-size:11px;font-weight:800;color:var(--muted);padding:8px 2px;border-radius:12px;line-height:1.2}
+  .m-nav a.is-on{color:#fff;background:var(--cobalt)}
+  html[data-theme="dark"] .m-nav a.is-on{background:#2B57E8}
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom, 0px))}
+  .to-top{bottom:calc(64px + env(safe-area-inset-bottom, 0px))}
+}

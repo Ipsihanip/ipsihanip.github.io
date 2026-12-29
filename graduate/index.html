@@ -45,7 +45,7 @@
 <a class="skip" href="#list">대학원 비교표로 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="/" aria-label="입시한입 대문으로">
+    <a class="brand" href="/" aria-label="입시한입 홈으로 이동">
       <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
       <span>입시한입<small>정시 · 수시 · 편입 · 대학원</small></span>
     </a>
@@ -54,7 +54,6 @@
       <a href="/susi/">수시</a>
       <a href="/transfer/">편입</a>
       <a class="on" href="/graduate/" aria-current="page">대학원</a>
-      <a href="/">대문</a>
     </nav>
     <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
   </div>
@@ -171,7 +170,7 @@
 </main>
 <footer>
   <div class="wrap">
-    <p>입시한입 · 대학원한입 · <a href="/jeongsi/">정시한입</a> · <a href="/susi/">수시한입</a> · <a href="/transfer/">편입한입</a> · <a href="/">대문</a></p>
+    <p>입시한입 · 대학원한입 · <a href="/jeongsi/">정시한입</a> · <a href="/susi/">수시한입</a> · <a href="/transfer/">편입한입</a> · <a href="/">입시한입 홈</a></p>
     <p>자료 출처: 각 대학 대학원 입학처 2027학년도 전기 모집요강·공지, 고등교육법·시행령, KARIC, 대학알리미·교육부·한국장학재단 공공데이터(2차 인용 포함). 본 사이트는 대학 공식 사이트가 아니며 대학 로고·모집요강 원문을 복제하지 않습니다. · 기준일 2026-12-28</p>
   </div>
 </footer>
@@ -282,5 +281,6 @@
   window.addEventListener('scroll',function(){ b.classList.toggle('show',(window.pageYOffset||0)>700); },{passive:true});
 })();
 </script>
+<nav class="m-nav" aria-label="빠른 이동"><a href="/jeongsi/">정시</a><a href="/susi/">수시</a><a href="/transfer/">편입</a><a class="is-on" href="/graduate/" aria-current="page">대학원</a></nav>
 </body>
 </html>

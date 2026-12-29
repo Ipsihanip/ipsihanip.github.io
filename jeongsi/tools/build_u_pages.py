@@ -273,6 +273,23 @@ html[data-theme="dark"] .stat.warn .v{color:#FBBF24}
 .disc,.empty{background:var(--panel);border-color:var(--line2)}
 footer{border-top-color:var(--line)}
 :focus-visible{outline-color:var(--cobalt)}
+/* ═════════════════════════════════════════════
+   모바일 하단 탭바 · 상단 섹션 전환 숨김 (2026-12-29)
+   정시·수시 허브와 동일한 4칸 하단 탭바(정시 | 수시 | 편입 | 대학원) · 좌측 상단 로고는 홈(/)
+   ═════════════════════════════════════════════ */
+.m-nav{display:none}
+@media (max-width:700px){
+  header.top .nav{display:none}
+  header.top .theme{margin-left:auto}
+  .m-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(15,23,42,.06);padding:6px 8px calc(6px + env(safe-area-inset-bottom, 0px));gap:4px}
+  html[data-theme="dark"] .m-nav{background:rgba(15,23,42,.95);box-shadow:0 -6px 20px rgba(0,0,0,.35)}
+  .m-nav a{flex:1 1 0;text-align:center;text-decoration:none;font-size:11px;font-weight:800;color:var(--muted);padding:8px 2px;border-radius:12px;line-height:1.2}
+  .m-nav a.is-on{color:#fff;background:var(--cobalt)}
+  html[data-theme="dark"] .m-nav a.is-on{background:#2B57E8}
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom, 0px))}
+  .to-top{bottom:calc(64px + env(safe-area-inset-bottom, 0px))}
+  .toast{bottom:calc(74px + env(safe-area-inset-bottom, 0px))}
+}
 
 """
 
@@ -598,9 +615,12 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
            '<a class="%s" href="/jeongsi/">정시</a>'
            '<a class="%s" href="/susi/">수시</a>'
            '<a href="/transfer/">편입</a>'
-           '<a href="/graduate/">대학원</a>'
-           '<a href="/">대문</a></nav>') % (
+           '<a href="/graduate/">대학원</a></nav>') % (
         "on" if mode == "jeongsi" else "", "on" if mode == "susi" else "")
+    mnav = ('<nav class="m-nav" aria-label="빠른 이동">'
+            '%s%s<a href="/transfer/">편입</a><a href="/graduate/">대학원</a></nav>') % (
+        '<a class="is-on" href="/jeongsi/" aria-current="page">정시</a>' if mode == "jeongsi" else '<a href="/jeongsi/">정시</a>',
+        '<a class="is-on" href="/susi/" aria-current="page">수시</a>' if mode == "susi" else '<a href="/susi/">수시</a>')
 
     jsonld = {
         "@context": "https://schema.org",
@@ -691,7 +711,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="{base}/" aria-label="{brand} 홈으로">
+    <a class="brand" href="/" aria-label="입시한입 홈으로 이동">
       {svg}
       <span>{brand}<small>대학별 2027 {modelabel}모집요강</small></span>
     </a>
@@ -754,7 +774,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 <footer class="wrap">
   <p>{brand}({handle}) · 대학별 2027 {modelabel}모집요강 · 기준일 {today}</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 전형 평가기준 및 전년도 결과공개, 각 대학 입학처 공지. 본 사이트는 대학 공식 사이트가 아니며, 대학 로고·요강 PDF를 사용하지 않습니다.</p>
-  <p><a href="{base}/">{brand} 홈</a> · <a href="https://ipsihanip.github.io/">입시한입 대문</a> · <a href="https://www.youtube.com/{handle}">{handle} 유튜브</a></p>
+  <p><a href="{base}/">{brand} 홈</a> · <a href="/">입시한입 홈</a> · <a href="https://www.youtube.com/{handle}">{handle} 유튜브</a></p>
 </footer>
 <div class="toast" id="toast">링크를 복사했어요</div>
 <script>
@@ -806,6 +826,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
   window.addEventListener("scroll", function () {{ b.classList.toggle("show", (window.pageYOffset || 0) > 700); }}, {{ passive: true }});
 }})();
 </script>
+{mnav}
 </body>
 </html>
 """
@@ -843,7 +864,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
         css=css, jsonld=json.dumps(jsonld, ensure_ascii=False),
         breadcrumb=json.dumps(breadcrumb_ld, ensure_ascii=False),
         faqld=json.dumps(faq_ld, ensure_ascii=False), faq=faq_html, hublinks=hub_links, ga=cfg["ga"],
-        base=base, svg=svg, nav=nav, name=esc(name), modelabel=cfg["mode_label"],
+        base=base, svg=svg, nav=nav, mnav=mnav, name=esc(name), modelabel=cfg["mode_label"],
         sub=esc(sub), badges="".join(badges), calclink=esc(calclink), facts=facts_html,
         cutline=cutline, table=table_html, extra=extra_section, links=links_html,
         others=others_html, disc=esc(DISCLAIMER), today=today,

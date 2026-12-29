@@ -210,6 +210,23 @@ html[data-theme="dark"] .stat.warn .v{color:#FBBF24}
 .disc,.empty{background:var(--panel);border-color:var(--line2)}
 footer{border-top-color:var(--line)}
 :focus-visible{outline-color:var(--cobalt)}
+/* ═════════════════════════════════════════════
+   모바일 하단 탭바 · 상단 섹션 전환 숨김 (2026-12-29)
+   정시·수시 허브와 동일한 4칸 하단 탭바(정시 | 수시 | 편입 | 대학원) · 좌측 상단 로고는 홈(/)
+   ═════════════════════════════════════════════ */
+.m-nav{display:none}
+@media (max-width:700px){
+  header.top .nav{display:none}
+  header.top .theme{margin-left:auto}
+  .m-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(15,23,42,.06);padding:6px 8px calc(6px + env(safe-area-inset-bottom, 0px));gap:4px}
+  html[data-theme="dark"] .m-nav{background:rgba(15,23,42,.95);box-shadow:0 -6px 20px rgba(0,0,0,.35)}
+  .m-nav a{flex:1 1 0;text-align:center;text-decoration:none;font-size:11px;font-weight:800;color:var(--muted);padding:8px 2px;border-radius:12px;line-height:1.2}
+  .m-nav a.is-on{color:#fff;background:var(--cobalt)}
+  html[data-theme="dark"] .m-nav a.is-on{background:#2B57E8}
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom, 0px))}
+  .to-top{bottom:calc(64px + env(safe-area-inset-bottom, 0px))}
+  .toast{bottom:calc(74px + env(safe-area-inset-bottom, 0px))}
+}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "평택대학교 2027 수시 수능최저학력기준", "url": "https://ipsihanip.github.io/susi/suneung/pyeongtaek.html", "inLanguage": "ko", "dateModified": "2026-12-29", "about": {"@type": "CollegeOrUniversity", "name": "평택대학교"}, "description": "평택대학교 2027학년도 수시모집 전형 유형별 수능최저학력기준 정리와 조합 계산기.", "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": "https://ipsihanip.github.io/susi/"}}</script>
@@ -228,7 +245,7 @@ footer{border-top-color:var(--line)}
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="/susi/" aria-label="수시한입 홈으로">
+    <a class="brand" href="/" aria-label="입시한입 홈으로 이동">
       <img class="brand-ic" src="/icons/icon-192.png" alt="" aria-hidden="true" width="28" height="28" />
       <span>수시한입<small>대학별 2027 수시모집요강</small></span>
     </a>
@@ -237,7 +254,6 @@ footer{border-top-color:var(--line)}
       <a class="on" href="/susi/">수시</a>
       <a href="/transfer/">편입</a>
       <a href="/graduate/">대학원</a>
-      <a href="/">대문</a>
     </nav>
     <button type="button" class="theme" id="theme-btn" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환">🌙</button>
   </div>
@@ -299,7 +315,7 @@ footer{border-top-color:var(--line)}
 <footer class="wrap">
   <p>수시한입(@susihanip) · 2027 수시 수능최저학력기준 정적 정리 페이지 · 기준일 2026-12-29</p>
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」, 각 대학 입학처 2027 수시모집요강 공지. 전형·모집단위·계열별로 기준이 달라요. 탐구 반영 과목 수와 영어·한국사 조건은 각 대학 요강 원문에서 확인하세요.</p>
-  <p><a href="/susi/">수시한입 홈</a> · <a href="/susi/suneung.html">수능최저 대학별 정리</a> · <a href="/jeongsi/">정시한입</a> · <a href="/">입시한입 대문</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
+  <p><a href="/susi/">수시한입 홈</a> · <a href="/susi/suneung.html">수능최저 대학별 정리</a> · <a href="/jeongsi/">정시한입</a> · <a href="/">입시한입 홈</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>
 <script>
 (function () {
@@ -375,5 +391,11 @@ footer{border-top-color:var(--line)}
 })();
 </script>
 
+<nav class="m-nav" aria-label="빠른 이동">
+  <a href="/jeongsi/">정시</a>
+  <a class="is-on" href="/susi/" aria-current="page">수시</a>
+  <a href="/transfer/">편입</a>
+  <a href="/graduate/">대학원</a>
+</nav>
 </body>
 </html>
