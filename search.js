@@ -133,8 +133,9 @@
 
   // 학과/계열 별칭: 검색 토큰이 왼쪽이면 오른쪽 키워드들도 매칭 대상으로 확장
   var DEPARTMENT_ALIASES = {
-    '의예': ['의예과', '의학과', '의과대학', '수의예과'],
-    '의대': ['의예과', '의학과', '의과대학'],
+    // '의예'는 의예과·의예학부·의학과만 — 수의예과/치의예과/한의예과는 별도 학과다
+    '의예': ['의예과', '의예학부', '의학과', '의학부', '의과대학'],
+    '의대': ['의예과', '의예학부', '의학과', '의학부', '의과대학'],
     '수의예': ['수의예과', '수의학과', '수의과대학'],
     '수의대': ['수의예과', '수의학과', '수의과대학'],
     '치의예': ['치의예과', '치의학과', '치과대학'],
@@ -195,6 +196,38 @@
     '응급구조': ['응급구조학과'],
     '보건': ['보건학과', '보건행정학과']
   };
+
+  // 학과명 정밀 매칭 등급(2026-12-30): '의예' 검색에서 의예과 > 의예학부 > 의학과 > 수의예과 순으로
+  // 가중치를 주고, 식물의학과·스포츠의학과·치의예과·한의예과 같은 부분일치 오인은 제외한다.
+  // 이름이 패턴과 같거나 패턴으로 시작할 때만 매칭(부분일치 금지).
+  var DEPT_TIERS = {
+    '의예': [
+      ['의예과', 85], ['의예학부', 82],
+      ['의학과', 74], ['의학부', 74], ['의과대학', 70],
+      ['수의예과', 55], ['수의학과', 52]
+    ]
+  };
+  // 같은 그룹으로 묶어 정밀 매칭할 토큰
+  var DEPT_TIER_TOKENS = {
+    '의예': '의예', '의대': '의예', '의예과': '의예', '의예학부': '의예'
+  };
+
+  function tierForToken(t) {
+    return DEPT_TIER_TOKENS[normalize(t)] || null;
+  }
+
+  function tierScore(group, deptName) {
+    var list = DEPT_TIERS[group];
+    if (!list) return 0;
+    var nd = normalize(deptName), best = 0;
+    for (var i = 0; i < list.length; i++) {
+      var pat = list[i][0], base = list[i][1], s = 0;
+      if (nd === pat) s = base;
+      else if (nd.indexOf(pat) === 0) s = base - 3; // '의예과(자연계열)' 같은 표기
+      if (s > best) best = s;
+    }
+    return best;
+  }
 
   // ---------- 정규화 ----------
   function normalize(str) {
@@ -276,24 +309,34 @@
   // 토큰 하나가 대학/학과 중 어디에, 얼마나 정확히 맞는지
   function tokenScore(token, uniName, uniAliases, deptNames) {
     var variants = expandToken(token);
+    var nu = normalize(uniName);
     var best = 0;
     var matchedDept = null;
+    var tierGroup = tierForToken(token);
 
     variants.forEach(function (v) {
-      if (normalize(uniName) === v) best = Math.max(best, 100);
+      if (nu === v) best = Math.max(best, 100);
       else if (uniAliases.indexOf(v) !== -1) best = Math.max(best, 90);
-      else if (normalize(uniName).indexOf(v) === 0) best = Math.max(best, 70);
-      else if (normalize(uniName).indexOf(v) !== -1) best = Math.max(best, 50);
+      else if (nu.indexOf(v) === 0) best = Math.max(best, 70);
+      else if (nu.indexOf(v) !== -1) best = Math.max(best, 50);
+    });
 
-      deptNames.forEach(function (d) {
-        var nd = normalize(d);
-        var s = 0;
-        if (nd === v) s = 85;
-        else if (nd.indexOf(v) === 0) s = 65;
-        else if (nd.indexOf(v) !== -1) s = 45;
-        if (s > best) { best = s; matchedDept = d; }
-        else if (s > 0 && !matchedDept) matchedDept = d;
-      });
+    deptNames.forEach(function (d) {
+      var nd = normalize(d), s = 0;
+      if (tierGroup) {
+        // 의예·의대: 학과명 정밀 등급(의예과 > 의예학부 > 의학과 > 수의예과), 부분일치 오인 제외
+        s = tierScore(tierGroup, d);
+      } else {
+        variants.forEach(function (v) {
+          var x = 0;
+          if (nd === v) x = 85;
+          else if (nd.indexOf(v) === 0) x = 65;
+          else if (nd.indexOf(v) !== -1) x = 45;
+          if (x > s) s = x;
+        });
+      }
+      if (s > best) { best = s; matchedDept = d; }
+      else if (s > 0 && !matchedDept) matchedDept = d;
     });
 
     return { score: best, department: matchedDept };
@@ -389,12 +432,21 @@
     return best;
   }
 
+  // 학과 목록 필터용: 정밀 등급 토큰이면 그 점수(0이면 불일치), 아니면 null(호출부가 기존 부분일치 사용)
+  function deptTierScore(token, deptName) {
+    var g = tierForToken(token);
+    if (!g) return null;
+    return tierScore(g, deptName);
+  }
+
   var api = {
     searchUniversities: searchUniversities,
     suggestQuery: suggestQuery,
     normalize: normalize,
+    deptTierScore: deptTierScore,
     UNIVERSITY_ALIASES: UNIVERSITY_ALIASES,
-    DEPARTMENT_ALIASES: DEPARTMENT_ALIASES
+    DEPARTMENT_ALIASES: DEPARTMENT_ALIASES,
+    DEPT_TIERS: DEPT_TIERS
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

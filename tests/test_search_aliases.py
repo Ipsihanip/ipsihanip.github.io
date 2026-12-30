@@ -126,8 +126,15 @@ def main():
                       r["n"] == 1 and top_names[0] == "건국대학교", (r["n"], top_names))
 
             r = run(items, "건대 의예")
-            check("[%s] 건대 의예 → 건국대학교(수의예과)" % section,
-                  r["n"] >= 1 and r["top"][0]["name"] == "건국대학교" and "수의예과" in r["top"][0]["depts"], r["top"][:2])
+            # 실제 데이터: 건국대학교 글로컬캠퍼스=의예과, 건국대학교(서울)=수의예과 → 의예과가 1위여야 한다(2026-12-30)
+            glocal_med = [it for it in items if "글로컬" in it["name"] and any("의예과" in d for d in it["departments"])]
+            if glocal_med:
+                check("[%s] 건대 의예 → 건국대학교 글로컬캠퍼스(의예과) 1위 · 서울(수의예과)은 뒤" % section,
+                      r["n"] >= 2 and "글로컬" in r["top"][0]["name"] and "의예과" in r["top"][0]["depts"]
+                      and r["top"][1]["name"] == "건국대학교" and "수의예과" in r["top"][1]["depts"], r["top"][:2])
+            else:
+                check("[%s] 건대 의예 → 건국대학교(수의예과)" % section,
+                      r["n"] >= 1 and r["top"][0]["name"] == "건국대학교" and "수의예과" in r["top"][0]["depts"], r["top"][:2])
             r = run(items, "건대 수의예")
             check("[%s] 건대 수의예 → 건국대학교(수의예과)" % section,
                   r["n"] >= 1 and r["top"][0]["name"] == "건국대학교" and "수의예과" in r["top"][0]["depts"], r["top"][:2])
@@ -192,9 +199,17 @@ def main():
 
         pg.fill("#q", "건대 의예")
         pg.wait_for_timeout(400)
-        check("정시 ‘건대 의예’ → 건국대학교 · 수의예과 표시",
-              jeongsi_first() == "건국대학교" and "수의예과" in jeongsi_depts() and "학과 1개" in pg.inner_text("#count"),
-              (jeongsi_first(), jeongsi_depts(), pg.inner_text("#count")))
+        _depts_json = json.load(open(os.path.join(ROOT, "jeongsi", "data", "depts.json"), encoding="utf-8"))["universities"]
+        _glocal_med = any("의예과" in r[0] for r in ((_depts_json.get("konkuk-glocal") or {}).get("j") or []))
+        if _glocal_med:
+            check("정시 ‘건대 의예’ → 건국대학교 글로컬캠퍼스(의예과) 1위 · 서울(수의예과)은 뒤",
+                  jeongsi_first() == "건국대학교 글로컬캠퍼스" and "의예과" in jeongsi_depts() and "수의예과" not in jeongsi_depts()
+                  and "총 2곳" in pg.inner_text("#count") and "학과 2개" in pg.inner_text("#count"),
+                  (jeongsi_first(), jeongsi_depts(), pg.inner_text("#count")))
+        else:
+            check("정시 ‘건대 의예’ → 건국대학교 · 수의예과 표시",
+                  jeongsi_first() == "건국대학교" and "수의예과" in jeongsi_depts() and "학과 1개" in pg.inner_text("#count"),
+                  (jeongsi_first(), jeongsi_depts(), pg.inner_text("#count")))
         pg.screenshot(path=os.path.join(SHOT_DIR, "search-jeongsi-건대의예-390.png"))
 
         pg.fill("#q", "건대 수의예")

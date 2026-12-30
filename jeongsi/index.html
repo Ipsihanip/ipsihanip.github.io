@@ -53,8 +53,8 @@
     --text:#EEF3FF;
     --text-soft:#E6EDFF;
     --text-body:#C3D0E8;
-    --muted:#94A5C4;
-    --dim:#6C7EA0;
+    --muted:#A6B4CE;
+    --dim:#8798B8;
     --line:rgba(255,255,255,.08);
     --line-soft:rgba(255,255,255,.14);
     --gold:#FBBF24;
@@ -101,8 +101,8 @@
     --text:#0F172A;
     --text-soft:#1E293B;
     --text-body:#334155;
-    --muted:#64748B;
-    --dim:#94A3B8;
+    --muted:#55647B;
+    --dim:#71819A;
     --line:rgba(15,23,42,.07);
     --line-soft:rgba(15,23,42,.14);
     --gold:#B45309;
@@ -259,7 +259,7 @@
   .score-sum b{color:var(--text)}
   .score-sum .pill{display:inline-block;margin:2px 4px 0 0;padding:2px 7px;border-radius:999px;font-size:11px;font-weight:700;border:1px solid var(--line)}
   .score-note{
-    margin:9px 0 0;font-size:11px;line-height:1.62;color:var(--muted);
+    margin:9px 0 0;font-size:11.5px;line-height:1.62;color:var(--muted);
     border-top:1px dashed var(--line);padding-top:8px;
   }
   .score-note b{color:var(--text-body)}
@@ -268,6 +268,8 @@
   .mode-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
   .mode-row .score-clear{margin-left:auto}
   .seg-unit button{font-size:11.5px;padding:7px 10px}
+  .subj-form.unit-pct .subj-row .score-input input{padding-right:46px}
+  .subj-form.unit-std .subj-row .score-input input{padding-right:56px}
   .subj-form{display:grid;gap:10px}
   .subj-row{
     display:grid;gap:9px 9px;align-items:center;
@@ -277,7 +279,7 @@
   }
   .subj-row.eng{grid-template-columns:52px minmax(0,1fr) minmax(0,1fr);grid-template-areas:"name sel out"}
   .subj-name{grid-area:name;font-size:12px;font-weight:800;color:var(--text-body);letter-spacing:-.2px;line-height:1.2}
-  .subj-name small{display:block;font-size:9.5px;font-weight:600;color:var(--dim);margin-top:3px;letter-spacing:0}
+  .subj-name small{display:block;font-size:10px;font-weight:600;color:var(--muted);margin-top:3px;letter-spacing:0}
   .subj-select{grid-area:sel;position:relative;min-width:0}
   .subj-select select{
     width:100%;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--text);
@@ -305,8 +307,10 @@
   .subj-out.has{color:var(--accent-ink);background:var(--accent-soft);border:1px solid var(--accent-line)}
   .subj-out.has b{color:var(--accent-ink)}
   html[data-theme="light"] .subj-out.has{background:rgba(2,132,199,.07)}
-  .score-hint{margin:9px 0 0;font-size:11px;line-height:1.6;color:var(--muted)}
+  .score-hint{margin:9px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
   .score-hint b{color:var(--text-body)}
+  .score-stdnote{margin:6px 0 0;font-size:11.5px;line-height:1.6;color:var(--text-body);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:9px;padding:7px 9px}
+  .score-stdnote b{color:var(--text)}
   .score-warn{
     margin:8px 0 0;font-size:11px;line-height:1.6;color:#fde68a;
     background:rgba(233,196,106,.10);border:1px solid rgba(233,196,106,.30);
@@ -333,7 +337,7 @@
   .cut-table th{background:var(--surface-strong);font-weight:700;color:var(--muted)}
   .cut-table td.sub{text-align:left;font-weight:700;color:var(--text)}
   .cut-table tr.anchor td{color:var(--dim);font-weight:600}
-  .cut-table .src{margin:7px 0 0;font-size:10.5px;line-height:1.6;color:var(--dim)}
+  .cut-table .src{margin:7px 0 0;font-size:11px;line-height:1.6;color:var(--muted)}
 
   /* ── controls ── */
   .controls{position:sticky;top:var(--header-h);z-index:15;padding-block:12px 14px;background:var(--controls-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -364,14 +368,14 @@
   }
   .chip:active{transform:scale(.97)}
   .chip[aria-pressed="true"]{color:var(--on-accent);background:var(--sky);border-color:transparent;box-shadow:0 4px 14px rgba(56,189,248,.28)}
-  .count{margin:2px 2px 12px;font-size:12px;color:var(--dim)}
+  .count{margin:2px 2px 12px;font-size:12px;color:var(--muted)}
   .count-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 2px 12px}
   .count-row .count{margin:0}
   .sort{display:flex;gap:5px;flex:0 0 auto}
   .sort .chip{font-size:12px;padding:6px 11px;font-weight:600}
   .count b{color:var(--text)}
-  .result-note{margin:0 2px 14px;font-size:11px;line-height:1.7;color:var(--muted)}
-  .legend{margin:0 2px 12px;font-size:11px;line-height:1.6;color:var(--muted)}
+  .result-note{margin:0 2px 14px;font-size:11.5px;line-height:1.7;color:var(--muted)}
+  .legend{margin:0 2px 12px;font-size:11.5px;line-height:1.65;color:var(--muted)}
   .legend b{color:var(--text-body)}
 
   /* ── cards ── */
@@ -437,7 +441,7 @@
   html[data-theme="light"] .cut-why .neg{color:#991b1b}
   html[data-theme="light"] .cut-why .pos{color:#166534}
   .cut-advice{
-    flex:1 0 100%;margin:2px 0 0;font-size:11px;line-height:1.55;color:var(--dim);
+    flex:1 0 100%;margin:2px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted);
     font-variant-numeric:tabular-nums;
   }
   .cut-advice .tip{display:inline;color:var(--text-body)}
@@ -502,8 +506,9 @@
     .btn.shorts:hover{filter:brightness(1.04)}
     html[data-theme="light"] .btn.shorts:hover{background:rgba(255,0,51,.1);border-color:rgba(255,0,51,.4)}
   }
-  .btn.pending{grid-column:1/-1;background:var(--surface-soft);border-color:var(--line);color:var(--muted);font-weight:600;cursor:default}
-  .btn.pending svg{opacity:.6}
+  /* '1분 요약 쇼츠 준비 중' — 버튼이 아닌 차분한 안내 문구 */
+  .shorts-pending{grid-column:1/-1;display:block;text-align:center;font-size:11.5px;font-weight:600;line-height:1.5;letter-spacing:-.1px;color:var(--muted);background:transparent;border:0;padding:3px 4px 0;cursor:default}
+  .shorts-pending::before{content:"· "}
   html[data-theme="light"] .btn.pdf{background:rgba(180,83,9,.07);border-color:rgba(180,83,9,.26);color:#8a5a00}
 
   .empty{
@@ -649,19 +654,19 @@
     display:flex;align-items:center;gap:7px;width:100%;padding:8px 10px;background:none;border:0;
     font-family:inherit;color:inherit;text-align:left;cursor:pointer;
   }
-  .dept-name{flex:1 1 auto;min-width:0;font-size:13px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .dept-cat{flex:0 0 auto;font-size:9.5px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 6px}
+  .dept-name{flex:1 1 auto;min-width:0;font-size:13px;font-weight:700;letter-spacing:-.2px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}
+  .dept-cat{flex:0 0 auto;font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 6px}
   .dept-cut{flex:0 0 auto;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
   .dept-arw{flex:0 0 auto;font-size:9px;color:var(--dim);margin-left:1px}
   .dept-item .badge{flex:0 0 auto;font-size:10px;padding:2px 7px;letter-spacing:0}
-  .dept-why{padding:0 10px 9px;margin:-2px 0 0;font-size:10.5px;line-height:1.55;color:var(--dim)}
+  .dept-why{padding:0 10px 9px;margin:-2px 0 0;font-size:11px;line-height:1.55;color:var(--muted)}
   .dept-tracks{margin:0;padding:0 10px 10px;list-style:none;display:grid;gap:4px;font-size:10.5px;color:var(--muted)}
   .dept-tracks li{display:flex;gap:6px;justify-content:space-between;border-top:1px dotted var(--line);padding-top:4px}
   .dept-tracks .tk{flex:1 1 auto;min-width:0}
   .dept-tracks .sp{color:var(--dim)}
   .dept-more{padding:2px 10px 10px;font-size:10.5px;color:var(--accent-ink)}
   .dept-empty{padding:8px 2px 2px;font-size:11.5px;color:var(--dim)}
-  .dept-note{padding:9px 2px 0;font-size:10.5px;line-height:1.55;color:var(--dim)}
+  .dept-note{padding:9px 2px 0;font-size:11px;line-height:1.55;color:var(--muted)}
   @media (max-width:400px){
     .dept-name{font-size:12.5px}
     .dept-cut{font-size:10.5px}
@@ -780,8 +785,11 @@
   .score-slider{margin:0 0 14px;padding:12px 14px 10px;border:1px solid var(--line);border-radius:16px;background:var(--surface-soft)}
   html[data-theme="dark"] .score-slider{background:var(--surface-soft)}
   .ss-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .ss-basis{margin:4px 0 0;font-size:11.5px;font-weight:700;color:var(--text-body);line-height:1.5;font-variant-numeric:tabular-nums}
+  .ss-basis b{color:var(--cobalt)}
+  html[data-theme="dark"] .ss-basis b{color:#60A5FA}
   .ss-label{font-size:12.5px;font-weight:800;color:var(--text-soft);letter-spacing:-.2px}
-  .ss-label small{font-weight:600;color:var(--dim);font-size:10.5px;margin-left:4px}
+  .ss-label small{font-weight:600;color:var(--muted);font-size:10.5px;margin-left:4px}
   .ss-val{font-size:22px;font-weight:800;letter-spacing:-.6px;color:var(--cobalt);font-variant-numeric:tabular-nums;line-height:1}
   html[data-theme="dark"] .ss-val{color:#60A5FA}
   .slider{-webkit-appearance:none;appearance:none;width:100%;height:34px;margin:6px 0 0;background:transparent;cursor:pointer;font-size:16px;--pct:50%;touch-action:pan-y}
@@ -795,7 +803,7 @@
   html[data-theme="dark"] .slider::-webkit-slider-thumb{background:#EAF0FF;border-color:#60A5FA}
   html[data-theme="dark"] .slider::-moz-range-thumb{background:#EAF0FF;border-color:#60A5FA}
   .slider:focus-visible::-webkit-slider-thumb{outline:2px solid var(--cobalt);outline-offset:3px}
-  .range-ends{display:flex;justify-content:space-between;margin-top:-2px;font-size:10.5px;font-weight:600;color:var(--dim);font-variant-numeric:tabular-nums}
+  .range-ends{display:flex;justify-content:space-between;margin-top:-2px;font-size:10.5px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
 
   /* 검색창 — 흰색 둥근 필드 (코발트 포커스) */
   .controls{background:var(--controls-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
@@ -910,7 +918,7 @@
   .foot-info-t{display:block;font-size:11.5px;font-weight:800;color:var(--text-body);margin-bottom:5px;letter-spacing:-.1px}
   .foot-info .page-desc{margin:0 0 7px;font-size:11.5px;line-height:1.62;color:var(--muted)}
   .foot-info .page-desc b{color:var(--text-body);font-weight:700}
-  .foot-info .src-line{margin:0;padding:0;border:0;font-size:11px;line-height:1.62;color:var(--muted)}
+  .foot-info .src-line{margin:0;padding:0;border:0;font-size:11.5px;line-height:1.62;color:var(--muted)}
   .foot-info .src-line b{color:var(--text-body)}
   /* 2026-12-29: 개인정보 안내 1줄 · 검색창 기본 × 숨김(사이트 자체 ✕만 보이게) */
   .privacy-line{margin:0 0 8px;font-size:11.5px;font-weight:700;color:var(--text-body);flex:1 1 100%}
@@ -979,8 +987,9 @@
     <div class="seg seg-unit" id="unit-seg" role="group" aria-label="과목별 입력 단위">
       <button type="button" data-unit="raw" aria-pressed="true">원점수</button>
       <button type="button" data-unit="pct" aria-pressed="false">백분위</button>
+      <button type="button" data-unit="std" aria-pressed="false">표준점수</button>
     </div>
-    <button type="button" class="score-clear" id="score-clear" hidden>초기화</button>
+    <button type="button" class="score-clear" id="score-clear" title="성적·검색·필터 전체 초기화" hidden>초기화</button>
   </div>
 
   <div class="score-slider" id="score-slider">
@@ -990,24 +999,25 @@
     </div>
     <input class="slider" id="score-range" type="range" min="0" max="100" step="1" value="85" aria-label="내 평균 백분위 슬라이더" />
     <div class="range-ends"><span>0</span><span>100</span></div>
+    <p class="ss-basis" id="score-basis" aria-live="polite">현재 판정 기준 · 아직 점수를 입력하지 않았어요</p>
   </div>
 
   <div class="subj-form" id="subject-form">
     <div class="subj-row" data-subj="korean">
-      <span class="subj-name">국어<small>100점</small></span>
+      <span class="subj-name">국어<small data-unit-max="korean">100점</small></span>
       <div class="subj-select"><select id="korean-opt" aria-label="국어 선택과목"></select></div>
       <div class="score-input">
-        <input id="korean-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 88" aria-label="국어 원점수 또는 백분위" />
+        <input id="korean-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 88" aria-label="국어 원점수" />
         <span class="score-unit" data-unit-label>점</span>
       </div>
       <span class="subj-out" id="out-korean" data-out="korean">미입력</span>
     </div>
 
     <div class="subj-row" data-subj="math">
-      <span class="subj-name">수학<small>100점</small></span>
+      <span class="subj-name">수학<small data-unit-max="math">100점</small></span>
       <div class="subj-select"><select id="math-opt" aria-label="수학 선택과목"></select></div>
       <div class="score-input">
-        <input id="math-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 84" aria-label="수학 원점수 또는 백분위" />
+        <input id="math-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 84" aria-label="수학 원점수" />
         <span class="score-unit" data-unit-label>점</span>
       </div>
       <span class="subj-out" id="out-math" data-out="math">미입력</span>
@@ -1020,20 +1030,20 @@
     </div>
 
     <div class="subj-row" data-subj="inq1">
-      <span class="subj-name">탐구1<small>50점</small></span>
+      <span class="subj-name">탐구1<small data-unit-max="inq1">50점</small></span>
       <div class="subj-select"><select id="inq1-opt" aria-label="탐구1 과목"></select></div>
       <div class="score-input">
-        <input id="inq1-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 45" aria-label="탐구1 원점수 또는 백분위" />
+        <input id="inq1-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 45" aria-label="탐구1 원점수" />
         <span class="score-unit" data-unit-label>점</span>
       </div>
       <span class="subj-out" id="out-inq1" data-out="inq1">미입력</span>
     </div>
 
     <div class="subj-row" data-subj="inq2">
-      <span class="subj-name">탐구2<small>50점</small></span>
+      <span class="subj-name">탐구2<small data-unit-max="inq2">50점</small></span>
       <div class="subj-select"><select id="inq2-opt" aria-label="탐구2 과목"></select></div>
       <div class="score-input">
-        <input id="inq2-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 44" aria-label="탐구2 원점수 또는 백분위" />
+        <input id="inq2-score" type="number" inputmode="decimal" step="0.1" placeholder="예: 44" aria-label="탐구2 원점수" />
         <span class="score-unit" data-unit-label>점</span>
       </div>
       <span class="subj-out" id="out-inq2" data-out="inq2">미입력</span>
@@ -1054,6 +1064,7 @@
   </div>
 
   <p class="score-hint" id="score-hint">원점수를 넣으면 2027 수능 <b>예상 등급컷(2026-11-20 기준)으로 예상 백분위·등급</b>을 계산해 종합 평균에 반영합니다. 비워둔 과목은 평균에서 제외됩니다.</p>
+  <p class="score-stdnote" id="std-note" hidden><b>표준점수→백분위 환산 참고치</b> — 2026-12-10 평가원 확정 채점 결과 기준입니다. 국어·수학은 확정 표준점수 도수분포로 정확히 환산하고, 탐구는 확정 등급 구분 표준점수·백분위 사이를 선형 보간한 근사값입니다.</p>
   <p class="score-warn" id="eng-warn" hidden></p>
   <p class="score-err" id="score-err" role="alert" hidden></p>
 
@@ -1072,7 +1083,7 @@
     <button class="chip" type="button" data-vband="어려움" aria-pressed="false">어려움 학과</button>
   </div>
   <p class="score-sum" id="score-sum" role="status" aria-live="polite" hidden></p>
-  <p class="score-note"><b>2026-11-20 EBSi 2027 수능 예상 등급컷</b> 기반 근사 환산 및 <b>전년도 70% 컷 기준 참고용 결과</b>입니다. 2026-12-11 성적 통지 이후 <b>평가원 확정 등급컷은 아직 반영하지 않았습니다</b>. 대학별 반영비율·변환표준점수·영어 가감점에 따라 달라지므로 반드시 입학처·어디가에서 확인하세요.</p>
+  <p class="score-note"><b>원점수 모드</b>는 2026-11-20 EBSi 2027 수능 예상 등급컷 기반 근사 환산입니다(평가원은 원점수 등급컷을 공개하지 않아 확정 원점수 컷은 반영하지 않았습니다). <b>표준점수 모드</b>는 2026-12-10 평가원 확정 채점 결과의 표준점수→백분위·등급을 씁니다. 두 모드 모두 <b>전년도 70% 컷 기준 참고용 결과</b>이며, 대학별 반영비율·변환표준점수·영어 가감점에 따라 달라지므로 반드시 입학처·어디가에서 확인하세요.</p>
   <details class="cut-table" id="cut-table">
     <summary>적용한 2027 예상 등급컷 표 보기 (2026-11-20 EBSi 기준)</summary>
     <div class="tbl-wrap" id="cut-table-body"></div>
@@ -1125,9 +1136,6 @@
     <button class="chip" type="button" data-cat="a" aria-pressed="false">예체능</button>
     <button class="chip" type="button" data-cat="f" aria-pressed="false">자유전공·융합</button>
   </div>
-  <div class="filters filter-reset-row">
-    <button class="chip filter-reset" type="button" id="filter-reset" hidden>검색·필터 초기화</button>
-  </div>
 </div>
 
 <main class="wrap">
@@ -1139,7 +1147,7 @@
       <button class="chip" type="button" data-sort="가나다순" aria-pressed="false">가나다순</button>
     </div>
   </div>
-  <p class="legend" id="legend" hidden><b>대학 카드 판정</b> — <b>안정</b> = 대학 상위 20% 모집단위 컷 이상 · <b>적정</b> = 중위 컷 이상 · <b>소신</b> = 대학 최저 컷 이상 · <b>어려움</b> = 최저 컷보다 낮음<br><b>학과 판정</b> — 그 학과의 2026 정시 70% 컷과 내 예상 백분위 차이로 <b>안정</b>(+2.0 이상) · <b>적정</b>(-1.0~+2.0) · <b>소신</b>(-4.0~-1.0) · <b>어려움</b>(-4.0 미만) · <b>미등록</b>(컷 미공개)을 표시합니다. 학과·계열로 걸러 보면 조건에 맞는 학과가 있는 대학만 남고 학과 목록이 자동으로 펼쳐집니다.</p>
+  <p class="legend" id="legend" hidden><b>대학 카드 판정</b> — <b>안정</b> = 대학 상위 20% 모집단위 컷 이상 · <b>적정</b> = 중위 컷 이상 · <b>소신</b> = 대학 최저 컷 이상 · <b>어려움</b> = 최저 컷보다 낮음<br><b>학과 판정</b> — 그 학과의 2026 정시 70% 컷과 내 예상 백분위 차이로 <b>안정</b>(+2.0 이상) · <b>적정</b>(-1.0~+2.0) · <b>소신</b>(-4.0~-1.0) · <b>어려움</b>(-4.0 미만) · <b>미등록</b>(컷 미공개)을 표시합니다. 학과·계열로 걸러 보면 조건에 맞는 학과가 있는 대학만 남고 학과 목록이 자동으로 펼쳐집니다.<br>카드의 <b>입결 공개 N건</b>은 70% 컷이 공개된 전형별 행 수, <b>학과 N개</b>는 모집단위 목록 수로 기준이 달라 숫자가 다를 수 있습니다.</p>
   <div id="list">
     <div class="loading"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>요강 목록 불러오는 중…</span></div>
   </div>
@@ -1178,7 +1186,8 @@
       <li>일정·전형방법은 각 대학 입학처의 <b>최종 확정 요강</b>이 기준입니다. 이 페이지는 원문 링크를 모아둔 안내용입니다.</li>
       <li>입결 배지는 <b>2026학년도 최종등록자 70% 컷</b>을 대학 단위로 묶은 참고값입니다. 학과별·전형별 차이가 크고, 대학마다 반영비율이 달라 다른 대학과 직접 비교할 수 없습니다.</li>
       <li>카드 안 <b>학과(모집단위)별 70% 컷</b>은 대교협 ‘어디가’가 공개한 2026학년도 모집단위별 최종등록자 70% 컷입니다. 같은 학과가 여러 전형·군에 있으면 <b>일반전형 가운데 가장 높은 컷</b>을 대표값으로 쓰고, 특별전형(농어촌·기회균형·특성화고 등)만 있는 경우에는 옆에 <b>*</b>를 붙였습니다. 모집인원 3명 이하 등으로 대학이 결과를 내지 않은 학과는 ‘컷 미공개’로 표시합니다. 입시결과를 공개하지 않는 대학(KAIST, POSTECH, GIST, DGIST, UNIST, KENTECH, 한국예술종합학교 등)은 모집단위 이름만 실었습니다.</li>
-      <li><b>성적 입력기의 원점수→백분위 환산</b>은 EBSi가 공개한 <b>2027학년도 수능 예상 등급컷</b>(선택과목별 1~8등급, 2026-11-20 확인)과 등급 구분 백분위(96/89/77/60/40/23/11/4/0) 사이를 선형 보간한 <b>근사값</b>입니다. 2026-12-11 성적 통지 이후 <b>평가원 확정 등급컷은 아직 반영하지 않았고</b>, 확정 등급과 다를 수 있습니다. 영어는 절대평가라 평균에서 제외했습니다.</li>
+      <li><b>성적 입력기의 원점수→백분위 환산</b>은 EBSi가 공개한 <b>2027학년도 수능 예상 등급컷</b>(선택과목별 1~8등급, 2026-11-20 확인)과 등급 구분 백분위(96/89/77/60/40/23/11/4/0) 사이를 선형 보간한 <b>근사값</b>입니다. 평가원은 원점수 등급컷을 공개하지 않아 원점수 모드는 예상 등급컷을 그대로 쓰며, 영어는 절대평가라 평균에서 제외했습니다.</li>
+      <li><b>표준점수 모드의 표준점수→백분위·등급</b>은 한국교육과정평가원이 2026-12-10 발표한 <b>2027학년도 수능 확정 채점 결과</b> 기준입니다. 국어·수학은 확정 표준점수 도수분포로 계산한 백분위를 그대로 쓰고, 탐구는 확정 등급 구분 표준점수와 백분위 사이를 선형 보간한 <b>참고치</b>입니다. 탐구는 과목별 응시집단이 달라 대학별 변환표준점수를 따로 적용합니다.</li>
       <li>입력한 성적은 서버로 전송되지 않고 <b>기기 브라우저에서만 계산</b>됩니다.</li>
       <li>모든 링크는 각 대학 입학처와 유튜브로 연결됩니다.</li>
     </ul>
@@ -1196,19 +1205,41 @@
 <script src="/search.js"></script>
 <script>
 (function () {
+  var DEFAULT_SUBJ = {
+    korean: { opt: "언어와 매체", value: null },
+    math: { opt: "미적분", value: null },
+    english: { value: null },
+    inq1: { opt: "생활과 윤리", value: null },
+    inq2: { opt: "사회·문화", value: null }
+  };
+  function cloneSubj(src) {
+    var d = src || DEFAULT_SUBJ;
+    function pair(k, dk) {
+      return {
+        opt: (d[k] && d[k].opt) || dk.opt,
+        value: (d[k] && d[k].value != null) ? d[k].value : null
+      };
+    }
+    return {
+      korean: pair("korean", DEFAULT_SUBJ.korean),
+      math: pair("math", DEFAULT_SUBJ.math),
+      english: { value: (d.english && d.english.value != null) ? d.english.value : null },
+      inq1: pair("inq1", DEFAULT_SUBJ.inq1),
+      inq2: pair("inq2", DEFAULT_SUBJ.inq2)
+    };
+  }
   var state = {
     items: [], cuts: {}, q: "", group: "전체", region: "전체", sort: "추천순", band: "전체",
     cat: "전체", vband: "전체", open: {}, trackOpen: {}, focusUid: null,
     mode: "pct", score: null, ready: false,
     inputMode: "subject", unit: "raw",
-    subj: {
-      korean: { opt: "언어와 매체", value: null },
-      math: { opt: "미적분", value: null },
-      english: { value: null },
-      inq1: { opt: "생활과 윤리", value: null },
-      inq2: { opt: "사회·문화", value: null }
-    }
+    subjAll: { raw: cloneSubj(), pct: cloneSubj(), std: cloneSubj() },
+    subj: null,
+    simpleVals: { pct: null, grade: null }
   };
+  state.subj = state.subjAll.raw;
+  var STORE_KEY = "ipsihanip-jeongsi-calc-v1";
+  var saveTimer = null;
   var listEl = document.getElementById("list");
   var countEl = document.getElementById("count");
   var qEl = document.getElementById("q");
@@ -1232,6 +1263,8 @@
   var SUBJ_MAX = { korean: 100, math: 100, inq1: 50, inq2: 50 };
   var SUBJ_NAME = { korean: "국어", math: "수학", inq1: "탐구1", inq2: "탐구2" };
   var scoreErrEl = document.getElementById("score-err");
+  var stdNoteEl = document.getElementById("std-note");
+  var basisEl = document.getElementById("score-basis");
   var fieldErrs = {};
   /* 범위 밖 입력은 조용히 잘라 계산하지 않는다 — 빨간 테두리 + 오류 문구로 알리고 계산에서 제외한다. */
   function setFieldErr(key, el, msg) {
@@ -1253,6 +1286,77 @@
   }
   var DEFAULT_ANCHORS = [96, 89, 77, 60, 40, 23, 11, 4, 0];
   var GRADE_CUTS = null;
+
+  /* ── 2027학년도 수능 확정 표준점수 → 백분위·등급 (한국교육과정평가원 2026-12-10 채점 결과) ──
+     · 국어·수학: 평가원 확정 표준점수 도수분포로 계산한 백분위를 표준점수 1점 간격으로 정리(2026-12-15 확인).
+     · 탐구 17과목: 평가원 확정 등급 구분 표준점수와 그 등급 경계의 백분위를 이어 등급 안쪽을 선형 보간한 참고치.
+     출처: 평가원 2027학년도 수능 채점 결과(2026-12-10), 입시야·홍라이프 2027 수능 확정 등급컷·표준점수 도수분포 표. */
+  var STD_KOR = { min: 42, max: 139, cuts: [130, 125, 118, 108, 95, 83, 72, 63], pcts: "0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,2,2,3,4,4,5,6,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,22,23,24,25,27,28,29,31,32,34,35,36,38,39,41,42,44,45,47,48,50,52,53,55,57,58,60,62,64,66,67,69,71,73,74,76,78,79,81,83,85,86,88,89,91,92,93,95,96,97,98,98,99,100,100,100,100,100" };
+  var STD_MATH = { min: 58, max: 139, cuts: [127, 123, 118, 112, 96, 78, 72, 67], pcts: "0,0,0,0,0,1,1,1,2,4,5,6,8,10,11,13,15,17,20,22,23,24,25,26,27,28,29,30,31,32,33,34,35,35,36,37,38,39,40,41,42,43,44,45,46,47,48,50,51,53,54,55,58,59,62,65,66,69,73,74,78,81,82,85,88,89,92,93,94,95,97,97,98,99,99,99,100,100,100,100,100,100" };
+  var STD_INQ = {
+    "생활과 윤리": { max: 65, cuts: [63, 62, 59, 55, 47, 41, 36, 32], pcts: [93, 89, 76, 60, 39, 24, 12, 3] },
+    "윤리와 사상": { max: 67, cuts: [66, 63, 60, 54, 45, 40, 37, 36], pcts: [98, 88, 76, 60, 41, 21, 8, 4] },
+    "한국지리": { max: 67, cuts: [66, 63, 60, 54, 46, 40, 38, 35], pcts: [96, 89, 78, 60, 41, 22, 14, 4] },
+    "세계지리": { max: 67, cuts: [66, 63, 60, 54, 45, 40, 37, 35], pcts: [96, 88, 78, 60, 38, 22, 10, 3] },
+    "동아시아사": { max: 69, cuts: [66, 62, 59, 55, 47, 41, 37, 33], pcts: [97, 89, 76, 63, 40, 24, 11, 3] },
+    "세계사": { max: 72, cuts: [67, 64, 59, 53, 45, 41, 38, 35], pcts: [95, 90, 77, 61, 39, 23, 11, 5] },
+    "경제": { max: 68, cuts: [66, 63, 60, 54, 46, 40, 37, 35], pcts: [96, 89, 78, 61, 41, 22, 9, 4] },
+    "정치와 법": { max: 77, cuts: [68, 63, 58, 52, 46, 41, 38, 35], pcts: [96, 88, 76, 59, 39, 22, 11, 4] },
+    "사회·문화": { max: 67, cuts: [64, 62, 58, 55, 49, 40, 35, 32], pcts: [96, 90, 74, 60, 40, 21, 11, 4] },
+    "물리학Ⅰ": { max: 69, cuts: [65, 63, 60, 54, 46, 40, 38, 35], pcts: [95, 89, 78, 60, 40, 22, 14, 5] },
+    "화학Ⅰ": { max: 70, cuts: [67, 64, 59, 53, 45, 41, 38, 36], pcts: [95, 89, 76, 61, 39, 24, 11, 4] },
+    "생명과학Ⅰ": { max: 70, cuts: [67, 63, 59, 54, 46, 41, 37, 34], pcts: [96, 89, 78, 61, 39, 24, 10, 4] },
+    "지구과학Ⅰ": { max: 69, cuts: [66, 62, 59, 54, 47, 40, 36, 34], pcts: [96, 87, 77, 61, 40, 22, 10, 4] },
+    "물리학Ⅱ": { max: 70, cuts: [66, 64, 60, 54, 44, 41, 38, 36], pcts: [96, 90, 76, 61, 38, 25, 11, 4] },
+    "화학Ⅱ": { max: 75, cuts: [69, 64, 59, 52, 46, 41, 38, 36], pcts: [96, 89, 79, 61, 41, 21, 10, 4] },
+    "생명과학Ⅱ": { max: 68, cuts: [66, 63, 60, 54, 44, 41, 38, 36], pcts: [96, 89, 77, 60, 39, 25, 10, 4] },
+    "지구과학Ⅱ": { max: 67, cuts: [67, 65, 61, 52, 44, 41, 38, 37], pcts: [98, 91, 78, 60, 38, 25, 8, 4] }
+  };
+  function stdPcts(def) {
+    if (!def._p) def._p = Array.isArray(def.pcts) ? def.pcts : def.pcts.split(",").map(Number);
+    return def._p;
+  }
+  function stdAnchors(def) {
+    if (def._a) return def._a;
+    var a = [[0, 0]];
+    if (def.min != null) {
+      var arr = stdPcts(def);
+      for (var i = 0; i < arr.length; i++) a.push([def.min + i, arr[i]]);
+    } else {
+      for (var j = def.cuts.length - 1; j >= 0; j--) a.push([def.cuts[j], def.pcts[j]]);
+      a.push([def.max, 100]);
+    }
+    return (def._a = a);
+  }
+  function interpStd(anchors, s) {
+    if (s <= anchors[0][0]) return anchors[0][1];
+    var last = anchors[anchors.length - 1];
+    if (s >= last[0]) return last[1];
+    for (var i = 0; i < anchors.length - 1; i++) {
+      var a = anchors[i], b = anchors[i + 1];
+      if (s >= a[0] && s <= b[0]) {
+        if (b[0] === a[0]) return b[1];
+        return a[1] + (s - a[0]) / (b[0] - a[0]) * (b[1] - a[1]);
+      }
+    }
+    return last[1];
+  }
+  function stdDefFor(key, opt) {
+    if (key === "korean") return STD_KOR;
+    if (key === "math") return STD_MATH;
+    if (key === "inq1" || key === "inq2") return STD_INQ[opt] || null;
+    return null;
+  }
+  function stdMaxFor(key, opt) { var d = stdDefFor(key, opt); return d ? d.max : 100; }
+  function stdResult(key, opt, s) {
+    var d = stdDefFor(key, opt);
+    if (!d) return null;
+    var pct = interpStd(stdAnchors(d), s);
+    pct = Math.max(0, Math.min(100, Math.round(pct * 10) / 10));
+    var g = 9;
+    for (var i = 0; i < d.cuts.length; i++) { if (s >= d.cuts[i]) { g = i + 1; break; } }
+    return { grade: g, pct: pct };
+  }
 
   var GROUP_CLASS = { "가군": "ga", "나군": "na", "다군": "da" };
   // 수능 등급 → 평균 백분위 근사치 (등급 구분 백분위의 대표값)
@@ -1316,11 +1420,20 @@
     for (i = 0; i < 8; i++) { if (p >= A[i]) return i + 1; }
     return 9;
   }
+  function unitMax(k) {
+    if (state.unit === "pct") return 100;
+    if (state.unit === "std") {
+      if (k === "korean" || k === "math") return stdMaxFor(k);
+      return stdMaxFor(k, state.subj[k].opt);
+    }
+    return SUBJ_MAX[k];
+  }
   function subjResult(key) {
     var s = state.subj[key];
     if (!s || s.value == null) return null;
     if (key === "english") return { grade: s.value, pct: null };
     if (state.unit === "pct") return { grade: pctToGrade(s.value), pct: s.value };
+    if (state.unit === "std") return stdResult(key, s.opt, s.value);
     var c = cutsFor(key, s.opt);
     if (!c) return null;
     return rawToPct(c.cuts, c.max, s.value);
@@ -1451,10 +1564,12 @@
     var h = haystack(u);
     return tokens.every(function (t) { return h.indexOf(t) !== -1; });
   }
-  // 학과명 검색 토큰 확장: '컴공' → 컴퓨터공학과·컴퓨터공학부…, '의예' → 의예과·의학과·수의예과…
+  // 학과명 검색 토큰 확장: '컴공' → 컴퓨터공학과·컴퓨터공학부…, '의예' → 의예과·의학과…
   function deptTokenVariants(t) {
     var S = window.IpsihanipSearch;
     var n = S ? S.normalize(t) : String(t).toLowerCase();
+    // '의예'·'의대' 같은 정밀 등급 토큰은 등급 매칭 객체 하나로 — 식물의학과·수의예과(상위 오인) 같은 부분일치 방지
+    if (S && S.deptTierScore && S.deptTierScore(t, "") !== null) return [{ tier: n }];
     var out = [n];
     if (S && S.DEPARTMENT_ALIASES[n]) {
       S.DEPARTMENT_ALIASES[n].forEach(function (a) {
@@ -1463,6 +1578,13 @@
       });
     }
     return out.filter(Boolean);
+  }
+  function deptVarHit(nd, v) {
+    if (v && typeof v === "object") {
+      var S = window.IpsihanipSearch;
+      return !!(S && S.deptTierScore(v.tier, nd) > 0);
+    }
+    return nd.indexOf(v) !== -1;
   }
   function deptNorm(name) {
     var S = window.IpsihanipSearch;
@@ -1476,7 +1598,7 @@
     if (!rows) return false;
     for (var i = 0; i < rows.length; i++) {
       var nd = deptNorm(rows[i][0]);
-      for (var j = 0; j < vs.length; j++) { if (nd.indexOf(vs[j]) !== -1) return true; }
+      for (var j = 0; j < vs.length; j++) { if (deptVarHit(nd, vs[j])) return true; }
     }
     return false;
   }
@@ -1489,7 +1611,7 @@
       var nd = deptNorm(rows[i][0]), ok = true;
       for (var j = 0; j < dq.length; j++) {
         var any = false;
-        for (var k = 0; k < dq[j].length; k++) { if (nd.indexOf(dq[j][k]) !== -1) { any = true; break; } }
+        for (var k = 0; k < dq[j].length; k++) { if (deptVarHit(nd, dq[j][k])) { any = true; break; } }
         if (!any) { ok = false; break; }
       }
       if (ok) return true;
@@ -1522,7 +1644,7 @@
       var nm = deptNorm(o.name);
       for (var i = 0; i < dq.length; i++) {
         var any = false;
-        for (var j = 0; j < dq[i].length; j++) { if (nm.indexOf(dq[i][j]) !== -1) { any = true; break; } }
+        for (var j = 0; j < dq[i].length; j++) { if (deptVarHit(nm, dq[i][j])) { any = true; break; } }
         if (!any) return false;
       }
     }
@@ -1699,9 +1821,14 @@
     var badge = b ? '<span class="badge ' + bandClass(b) + '">' + esc(b) + "</span>" : "";
     var why = b ? '<p class="cut-why">' + verdictWhy(b, c, p) + "</p>" : "";
     var advice = b ? verdictAdvice(b, c, p) : "";
+    // 개수 기준 표기: 입결 건수(전형별 70% 컷 행)와 학과 수(모집단위 목록)는 기준이 달라 숫자가 다를 수 있다
+    var dn = deptRows(u.id);
+    var deptN = dn ? dn.length : 0;
+    var sub = '입결 공개 <b>' + c.n + '</b>건(전형별)' + (deptN ? ' · 학과 <b>' + deptN + '</b>개' : '') +
+      ' · 백분위 ' + c.min + "~" + c.max;
     return '<div class="cut">' + badge +
       '<span class="cut-main">2026 정시 70% 컷 중위 <b>' + c.median + "</b> 백분위</span>" +
-      '<span class="cut-sub">공개 모집단위 ' + c.min + "~" + c.max + " · " + c.n + "개</span>" +
+      '<span class="cut-sub">' + sub + "</span>" +
       why +
       (advice ? '<p class="cut-advice">' + advice + "</p>" : "") +
       "</div>";
@@ -1824,7 +1951,7 @@
       (solo ? '<span class="ic" aria-hidden="true">🏛️</span>입학처 공지 바로가기' : "입학처 공지") + extIcon() + "</a>");
     if (u.pdfUrl) links.push('<a class="btn pdf" href="' + esc(u.pdfUrl) + '" target="_blank" rel="noopener">요강 PDF' + extIcon() + "</a>");
     if (u.shortsUrl) links.push('<a class="btn shorts" href="' + esc(u.shortsUrl) + '" target="_blank" rel="noopener">1분 요약 쇼츠 보기' + extIcon() + "</a>");
-    else links.push('<span class="btn pending" aria-disabled="true">1분 요약 쇼츠 준비 중</span>');
+    else links.push('<span class="shorts-pending">1분 요약 쇼츠 준비 중</span>');
 
     return '' +
       '<article class="card" data-uid="' + esc(u.id) + '">' +
@@ -1891,9 +2018,28 @@
       '<span class="pill">입결 미등록 ' + n["미등록"] + "</span>";
   }
 
+  function fmtPctVal(v) { return Math.abs(v - Math.round(v)) < 0.05 ? String(Math.round(v)) : pctStr(v); }
+  // 지금 판정에 쓰이는 기준 한 곳에 표시: 과목 입력 종합 ↔ 간편 슬라이더/등급
+  function basisHtml() {
+    var p = effectivePct();
+    if (p == null) return "아직 점수를 입력하지 않았어요";
+    if (state.inputMode === "subject") return "과목 입력 종합 <b>" + fmtPctVal(p) + "</b>";
+    if (state.mode === "pct") return "간편 슬라이더 <b>" + fmtPctVal(state.score) + "</b>";
+    return "간편 등급 <b>" + state.score + "등급</b> → 백분위 약 <b>" + fmtPctVal(p) + "</b>";
+  }
+  // 슬라이더 값·표시를 현재 판정 백분위에 맞춘다(과목 입력 시에도 즉시 반영)
+  function syncRangeToValue(p) {
+    if (rangeEl) {
+      if (p != null) rangeEl.value = String(Math.round(Math.max(0, Math.min(100, p))));
+      rangeFill(p != null ? fmtPctVal(p) : null);
+    }
+    if (basisEl) basisEl.innerHTML = "현재 판정 기준 · " + basisHtml();
+  }
+
   function updateScoreUI() {
     var p = effectivePct();
-    scoreClear.hidden = !hasAnyInput();
+    syncRangeToValue(p);
+    scoreClear.hidden = !(hasAnyInput() || filtersActive());
     if (p == null) {
       bandWrap.hidden = true; legendEl.hidden = true;
       if (vbandWrap) {
@@ -1934,7 +2080,7 @@
         ? "평균 백분위 <b>" + state.score + "</b>"
         : "평균 <b>" + state.score + "등급</b> (백분위 약 " + p + ")");
     }
-    scoreSum.innerHTML = parts.join(" · ") + " 기준 · " + bandPills(n) +
+    scoreSum.innerHTML = parts.join(" · ") + " · " + bandPills(n) +
       (state.inputMode === "subject" ? ' <span style="color:var(--muted)">(국어·수학 각 1, 탐구 각 0.5 가중)</span>' : "");
   }
 
@@ -1943,12 +2089,14 @@
       state.cat !== "전체" || state.band !== "전체" || state.vband !== "전체");
   }
   function syncResetUI() {
+    if (scoreClear) scoreClear.hidden = !(hasAnyInput() || filtersActive());
     if (resetBtn) resetBtn.hidden = !filtersActive();
   }
 
   function render() {
     if (!state.ready) return;
     syncResetUI();
+    queueSave();
     var rows = filtered();
     var p = effectivePct();
     var q2 = state.q.trim().toLowerCase();
@@ -2021,6 +2169,7 @@
         tmp.innerHTML = card(u);
         art.replaceWith(tmp.firstElementChild);
       }
+      queueSave();
       return;
     }
     var r = e.target.closest ? e.target.closest(".dept-row") : null;
@@ -2082,21 +2231,93 @@
   }
 
   function applyUnitUI() {
-    var pct = state.unit === "pct";
+    var unit = state.unit, pct = unit === "pct", std = unit === "std";
+    if (subjectForm) {
+      subjectForm.classList.toggle("unit-pct", pct);
+      subjectForm.classList.toggle("unit-std", std);
+    }
     Array.prototype.forEach.call(document.querySelectorAll("[data-unit-label]"), function (el) {
-      el.textContent = pct ? "백분위" : "점";
+      el.textContent = pct ? "백분위" : (std ? "표준점수" : "점");
     });
     ["korean", "math", "inq1", "inq2"].forEach(function (k) {
       var el = document.getElementById(k + "-score");
       if (!el) return;
-      el.max = pct ? "100" : String(SUBJ_MAX[k]);
-      el.placeholder = pct ? "예: 93" : (SUBJ_MAX[k] === 50 ? "예: 45" : "예: 88");
+      var max = unitMax(k);
+      el.max = String(max);
+      el.placeholder = pct ? "예: 93"
+        : (std ? (k === "korean" ? "예: 130" : k === "math" ? "예: 127" : "예: 63")
+          : (SUBJ_MAX[k] === 50 ? "예: 45" : "예: 88"));
+      el.setAttribute("aria-label", (SUBJ_NAME[k] || k) + (pct ? " 백분위" : (std ? " 표준점수" : " 원점수")));
+      var small = document.querySelector('[data-unit-max="' + k + '"]');
+      if (small) {
+        small.textContent = unit === "raw"
+          ? (SUBJ_MAX[k] === 50 ? "50점" : "100점")
+          : (pct ? "백분위 0~100" : "표준점수 0~" + max);
+      }
     });
     if (hintEl) {
       hintEl.innerHTML = pct
         ? "백분위를 넣으면 <b>예상 등급</b>을 함께 보여줍니다. 비워둔 과목은 평균에서 제외됩니다."
-        : "원점수를 넣으면 2027 수능 <b>예상 등급컷으로 예상 백분위·등급</b>을 계산해 종합 평균에 반영합니다. 비워둔 과목은 평균에서 제외됩니다.";
+        : (std
+          ? "표준점수를 넣으면 2027 수능 <b>확정 채점 결과(2026-12-10)</b>로 백분위·등급을 환산해 종합 평균에 반영합니다. 비워둔 과목은 평균에서 제외됩니다."
+          : "원점수를 넣으면 2027 수능 <b>예상 등급컷으로 예상 백분위·등급</b>을 계산해 종합 평균에 반영합니다. 비워둔 과목은 평균에서 제외됩니다.");
     }
+    if (stdNoteEl) stdNoteEl.hidden = !std;
+  }
+
+  function applyUnitButtons() {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-unit]"), function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.unit === state.unit));
+    });
+  }
+
+  function applyScoreModeUI() {
+    if (state.mode === "pct") {
+      scoreEl.max = "100"; scoreEl.min = "0"; scoreEl.placeholder = "예: 85"; scoreUnit.textContent = "백분위";
+    } else {
+      scoreEl.max = "9"; scoreEl.min = "1"; scoreEl.placeholder = "예: 2.5"; scoreUnit.textContent = "등급";
+    }
+    Array.prototype.forEach.call(document.querySelectorAll("[data-score-mode]"), function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.scoreMode === state.mode));
+    });
+  }
+
+  // 현재 단위의 입력값을 입력칸·선택칸에 반영 (단위별 마지막 입력 보존)
+  function restoreSubjInputs() {
+    ["korean", "math", "inq1", "inq2"].forEach(function (k) {
+      var el = document.getElementById(k + "-score");
+      if (el) el.value = state.subj[k].value == null ? "" : String(state.subj[k].value);
+      var sel = document.getElementById(k + "-opt");
+      if (sel && state.subj[k].opt) sel.value = state.subj[k].opt;
+    });
+    var eSel = document.getElementById("english-grade");
+    if (eSel) eSel.value = state.subj.english.value == null ? "" : String(state.subj.english.value);
+  }
+
+  function applySubjInput(k, el) {
+    var raw = String(el.value).trim(), v = parseFloat(raw), nm = SUBJ_NAME[k] || k;
+    var max = unitMax(k);
+    var unitTxt = state.unit === "pct" ? "백분위" : (state.unit === "std" ? "표준점수" : "원점수");
+    var range = state.unit === "pct" ? "0~100"
+      : (state.unit === "std" ? "0~" + max : (SUBJ_MAX[k] === 50 ? "0~50점" : "0~100점"));
+    if (raw === "") {
+      state.subj[k].value = null; setFieldErr("subj-" + k, el, null);
+    } else if (!isFinite(v)) {
+      state.subj[k].value = null;
+      setFieldErr("subj-" + k, el, nm + " " + unitTxt + "에는 숫자만 입력할 수 있습니다.");
+    } else if (v < 0 || v > max) {
+      state.subj[k].value = null;
+      setFieldErr("subj-" + k, el, nm + " " + unitTxt + "는 " + range + " 범위입니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다.");
+    } else {
+      state.subj[k].value = v; setFieldErr("subj-" + k, el, null);
+    }
+  }
+
+  function revalidateSubj(k) {
+    var el = document.getElementById(k + "-score");
+    if (!el) return;
+    if (String(el.value).trim() === "") { state.subj[k].value = null; setFieldErr("subj-" + k, el, null); return; }
+    applySubjInput(k, el);
   }
 
   function syncModeUI() {
@@ -2131,7 +2352,7 @@
     var when = (GRADE_CUTS.meta && GRADE_CUTS.meta.checked_at) || "";
     cutTableBody.innerHTML = "<table><thead>" + head + "</thead><tbody>" + body + "</tbody></table>" +
       '<p class="src">각 등급의 원점수 컷은 ' + esc(src.replace(/\s*—.*$/, "")) + "(" + esc(when.slice(0, 10)) +
-      " 확인) 값이고, 등급 안쪽의 세부 백분위는 공개되지 않아 등급 구분 백분위(96/89/77/60/40/23/11/4) 사이를 선형 보간한 <b>근사값</b>입니다. 만점은 100, 0점은 0으로 둡니다. 이 표는 <b>2026-11-20 EBSi 예상 등급컷</b> 기준이며, 2026-12-11 성적 통지 이후 평가원 확정 등급컷은 아직 반영하지 않았습니다.</p>";
+      " 확인) 값이고, 등급 안쪽의 세부 백분위는 공개되지 않아 등급 구분 백분위(96/89/77/60/40/23/11/4) 사이를 선형 보간한 <b>근사값</b>입니다. 만점은 100, 0점은 0으로 둡니다. 이 표는 <b>원점수 모드</b>에 쓰는 <b>2026-11-20 EBSi 예상 등급컷</b> 기준입니다. <b>표준점수 모드</b>는 2026-12-10 평가원 확정 채점 결과(표준점수 도수분포·확정 등급 구분 표준점수)를 별도로 사용합니다.</p>";
   }
 
   Array.prototype.forEach.call(document.querySelectorAll("[data-input-mode]"), function (btn) {
@@ -2147,16 +2368,12 @@
     btn.addEventListener("click", function () {
       var u = btn.dataset.unit;
       if (u === state.unit) return;
+      // 모드별 마지막 입력값을 보존했다가 되살린다
+      state.subjAll[state.unit] = state.subj;
       state.unit = u;
-      Array.prototype.forEach.call(document.querySelectorAll("[data-unit]"), function (b) {
-        b.setAttribute("aria-pressed", String(b.dataset.unit === u));
-      });
-      // 단위를 바꾸면 입력값은 비운다(원점수 ↔ 백분위는 1:1 대응이 아님)
-      ["korean", "math", "inq1", "inq2"].forEach(function (k) {
-        state.subj[k].value = null;
-        var el = document.getElementById(k + "-score");
-        if (el) el.value = "";
-      });
+      state.subj = state.subjAll[u] = state.subjAll[u] || cloneSubj();
+      restoreSubjInputs();
+      applyUnitButtons();
       clearAllFieldErrs();
       resetBand(); applyUnitUI(); renderOuts(); updateScoreUI(); render();
     });
@@ -2166,7 +2383,14 @@
     var el = document.getElementById(pair[0]);
     if (!el) return;
     el.addEventListener("change", function () {
-      state.subj[pair[1]].opt = el.value;
+      var k = pair[1];
+      ["raw", "pct", "std"].forEach(function (u) {
+        var s = state.subjAll[u] && state.subjAll[u][k];
+        if (s) s.opt = el.value;
+      });
+      state.subj[k].opt = el.value;
+      applyUnitUI();
+      if (k === "inq1" || k === "inq2") revalidateSubj(k);
       renderCutTable(); renderOuts(); updateScoreUI(); render();
     });
   });
@@ -2176,27 +2400,11 @@
     if (!el) return;
     var timer = null;
     el.addEventListener("input", function () {
+      // 경고 문구는 input 즉시 갱신하고, 카드 목록만 짧게 늦춰 다시 그린다
+      applySubjInput(k, el);
+      renderOuts(); updateScoreUI();
       clearTimeout(timer);
-      timer = setTimeout(function () {
-        var raw = String(el.value).trim();
-        var v = parseFloat(raw);
-        var isPct = state.unit === "pct";
-        var max = isPct ? 100 : SUBJ_MAX[k];
-        var nm = SUBJ_NAME[k] || k;
-        var unitTxt = isPct ? "백분위" : (SUBJ_MAX[k] === 50 ? "원점수" : "원점수");
-        if (raw === "") {
-          state.subj[k].value = null; setFieldErr("subj-" + k, el, null);
-        } else if (!isFinite(v)) {
-          state.subj[k].value = null;
-          setFieldErr("subj-" + k, el, nm + " " + unitTxt + "에는 숫자만 입력할 수 있습니다.");
-        } else if (v < 0 || v > max) {
-          state.subj[k].value = null;
-          setFieldErr("subj-" + k, el, nm + " " + unitTxt + "는 " + (isPct ? "0~100" : "0~" + max + "점") + " 범위입니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다.");
-        } else {
-          state.subj[k].value = v; setFieldErr("subj-" + k, el, null);
-        }
-        renderOuts(); updateScoreUI(); render();
-      }, 140);
+      timer = setTimeout(function () { render(); }, 110);
     });
   });
 
@@ -2204,77 +2412,88 @@
   if (engSel) {
     engSel.addEventListener("change", function () {
       var v = parseInt(engSel.value, 10);
-      state.subj.english.value = isFinite(v) ? v : null;
+      var gv = isFinite(v) ? v : null;
+      ["raw", "pct", "std"].forEach(function (u) {
+        if (state.subjAll[u]) state.subjAll[u].english.value = gv;
+      });
+      state.subj.english.value = gv;
       renderOuts(); updateScoreUI(); render();
     });
   }
 
   Array.prototype.forEach.call(document.querySelectorAll("[data-score-mode]"), function (btn) {
     btn.addEventListener("click", function () {
+      if (state.mode === btn.dataset.scoreMode) return;
+      state.simpleVals[state.mode] = state.score;
       state.mode = btn.dataset.scoreMode;
-      Array.prototype.forEach.call(document.querySelectorAll("[data-score-mode]"), function (b) {
-        b.setAttribute("aria-pressed", String(b === btn));
-      });
-      if (state.mode === "pct") {
-        scoreEl.max = "100"; scoreEl.min = "0"; scoreEl.placeholder = "예: 85"; scoreUnit.textContent = "백분위";
-      } else {
-        scoreEl.max = "9"; scoreEl.min = "1"; scoreEl.placeholder = "예: 2.5"; scoreUnit.textContent = "등급";
-      }
-      // 입력 방식이 바뀌면 단위가 달라지므로 입력값을 비운다
-      scoreEl.value = ""; state.score = null;
+      state.score = state.simpleVals[state.mode] != null ? state.simpleVals[state.mode] : null;
+      applyScoreModeUI();
+      scoreEl.value = state.score == null ? "" : String(state.score);
       setFieldErr("score", scoreEl, null);
       resetBand(); updateScoreUI(); render();
     });
   });
 
+  function applySimpleInput() {
+    var raw = String(scoreEl.value).trim();
+    var v = parseFloat(raw);
+    var isPct = state.mode === "pct";
+    if (raw === "") {
+      state.score = null; state.simpleVals[state.mode] = null; setFieldErr("score", scoreEl, null);
+    } else if (!isFinite(v)) {
+      state.score = null; state.simpleVals[state.mode] = null;
+      setFieldErr("score", scoreEl, "평균 " + (isPct ? "백분위" : "등급") + "에는 숫자만 입력할 수 있습니다.");
+    } else if (isPct && (v < 0 || v > 100)) {
+      state.score = null; state.simpleVals.pct = null;
+      setFieldErr("score", scoreEl, "평균 백분위는 0~100 범위입니다. 입력한 " + v + "은(는) 계산에 반영하지 않았습니다.");
+    } else if (!isPct && (v < 1 || v > 9)) {
+      state.score = null; state.simpleVals.grade = null;
+      setFieldErr("score", scoreEl, "평균 등급은 1~9 범위입니다. 입력한 " + v + "은(는) 계산에 반영하지 않았습니다.");
+    } else {
+      state.score = v; state.simpleVals[state.mode] = v; setFieldErr("score", scoreEl, null);
+    }
+  }
   var st = null;
   scoreEl.addEventListener("input", function () {
+    applySimpleInput();
+    updateScoreUI();
     clearTimeout(st);
-    st = setTimeout(function () {
-      var raw = String(scoreEl.value).trim();
-      var v = parseFloat(raw);
-      var isPct = state.mode === "pct";
-      if (raw === "") { state.score = null; setFieldErr("score", scoreEl, null); }
-      else if (!isFinite(v)) { state.score = null; setFieldErr("score", scoreEl, "평균 " + (isPct ? "백분위" : "등급") + "에는 숫자만 입력할 수 있습니다."); }
-      else if (isPct && (v < 0 || v > 100)) { state.score = null; setFieldErr("score", scoreEl, "평균 백분위는 0~100 범위입니다. 입력한 " + v + "은(는) 계산에 반영하지 않았습니다."); }
-      else if (!isPct && (v < 1 || v > 9)) { state.score = null; setFieldErr("score", scoreEl, "평균 등급은 1~9 범위입니다. 입력한 " + v + "은(는) 계산에 반영하지 않았습니다."); }
-      else { state.score = v; setFieldErr("score", scoreEl, null); if (isPct) setRangeSilent(v); }
-      updateScoreUI(); render();
-    }, 120);
+    st = setTimeout(function () { render(); }, 110);
   });
+  // 초기화 버튼은 하나 — 성적·검색·필터를 모두 돌린다
   scoreClear.addEventListener("click", function () {
-    SUBJ_KEYS.forEach(function (k) { state.subj[k].value = null; });
-    ["korean", "math", "inq1", "inq2"].forEach(function (k) {
-      var el = document.getElementById(k + "-score");
-      if (el) el.value = "";
+    ["raw", "pct", "std"].forEach(function (u) {
+      var s = state.subjAll[u] || cloneSubj();
+      ["korean", "math", "inq1", "inq2"].forEach(function (k) { s[k].value = null; });
+      s.english.value = null;
+      state.subjAll[u] = s;
     });
-    if (engSel) engSel.value = "";
-    scoreEl.value = ""; state.score = null;
+    state.subj = state.subjAll[state.unit];
+    state.simpleVals = { pct: null, grade: null };
+    state.score = null;
+    scoreEl.value = "";
+    restoreSubjInputs();
     clearAllFieldErrs();
     resetRange();
-    resetBand(); renderOuts(); updateScoreUI(); render();
+    resetAllFilters();
+    renderOuts();
     var focusEl = state.inputMode === "subject" ? document.getElementById("korean-score") : scoreEl;
     if (focusEl) focusEl.focus();
   });
 
-  /* ── 내 백분위 슬라이더 ↔ 간편 입력(백분위) 숫자 칸 양방향 동기화 ── */
+  /* ── 내 백분위 슬라이더 ↔ 과목 입력·간편 입력 양방향 동기화 ── */
   var rangeEl = document.getElementById("score-range");
   var rangeVal = document.getElementById("score-range-val");
-  function rangeFill() {
+  function rangeFill(shown) {
     if (!rangeEl) return;
     var min = parseFloat(rangeEl.min) || 0, max = parseFloat(rangeEl.max) || 100, v = parseFloat(rangeEl.value) || 0;
     rangeEl.style.setProperty("--pct", Math.max(0, Math.min(100, ((v - min) / (max - min)) * 100)) + "%");
-    if (rangeVal) rangeVal.textContent = String(Math.round(v));
-  }
-  function setRangeSilent(v) {
-    if (!rangeEl) return;
-    if (isFinite(v)) rangeEl.value = String(Math.max(0, Math.min(100, Math.round(v))));
-    rangeFill();
+    if (rangeVal) rangeVal.textContent = shown != null ? shown : String(Math.round(v));
   }
   function resetRange() {
     if (!rangeEl) return;
     rangeEl.value = "85";
-    rangeFill();
+    rangeFill(null);
   }
   if (rangeEl) {
     rangeEl.addEventListener("input", function () {
@@ -2284,13 +2503,11 @@
       // 슬라이더를 움직이면 간편 입력(평균 백분위) 모드로 전환해 즉시 판정
       state.inputMode = "simple";
       state.mode = "pct";
-      scoreEl.max = "100"; scoreEl.min = "0"; scoreEl.placeholder = "예: 85"; scoreUnit.textContent = "백분위";
-      Array.prototype.forEach.call(document.querySelectorAll("[data-score-mode]"), function (b) {
-        b.setAttribute("aria-pressed", String(b.dataset.scoreMode === "pct"));
-      });
+      applyScoreModeUI();
       scoreEl.value = String(Math.round(v * 10) / 10);
       setFieldErr("score", scoreEl, null);
       state.score = Math.min(Math.max(v, 0), 100);
+      state.simpleVals.pct = state.score;
       syncModeUI(); updateScoreUI(); render();
     });
     rangeFill();
@@ -2422,6 +2639,68 @@
     var n = document.getElementById("uparam-note");
     if (n) n.remove();
   }
+  // ── 상태 저장·복원 (새로고침에도 성적·모드·필터·펼친 카드 유지, URL ?score/?u/?q 우선) ──
+  function saveState() {
+    if (!state.ready) return;
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify({
+        v: 1, inputMode: state.inputMode, unit: state.unit, mode: state.mode,
+        q: state.q, group: state.group, region: state.region, sort: state.sort,
+        band: state.band, cat: state.cat, vband: state.vband,
+        open: state.open, subjAll: state.subjAll, simpleVals: state.simpleVals
+      }));
+    } catch (e) {}
+  }
+  function queueSave() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(saveState, 120);
+  }
+  function loadSavedState() {
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(STORE_KEY) || "null"); } catch (e) { s = null; }
+    if (!s || s.v !== 1) return false;
+    state.inputMode = s.inputMode === "simple" ? "simple" : "subject";
+    state.unit = (s.unit === "pct" || s.unit === "std") ? s.unit : "raw";
+    state.mode = s.mode === "grade" ? "grade" : "pct";
+    state.subjAll = {
+      raw: cloneSubj(s.subjAll && s.subjAll.raw),
+      pct: cloneSubj(s.subjAll && s.subjAll.pct),
+      std: cloneSubj(s.subjAll && s.subjAll.std)
+    };
+    state.subj = state.subjAll[state.unit];
+    state.simpleVals = {
+      pct: (s.simpleVals && isFinite(s.simpleVals.pct)) ? s.simpleVals.pct : null,
+      grade: (s.simpleVals && isFinite(s.simpleVals.grade)) ? s.simpleVals.grade : null
+    };
+    state.score = state.simpleVals[state.mode];
+    ["group", "region", "sort", "band", "cat", "vband"].forEach(function (k) {
+      if (typeof s[k] === "string") state[k] = s[k];
+    });
+    if (typeof s.q === "string" && s.q) {
+      state.q = s.q; qEl.value = s.q;
+      if (clearEl) clearEl.classList.add("show");
+    }
+    if (s.open && typeof s.open === "object") state.open = s.open;
+    return true;
+  }
+  function syncFilterChips() {
+    ["group", "region", "sort", "band", "cat", "vband"].forEach(function (a) {
+      Array.prototype.forEach.call(document.querySelectorAll(".chip[data-" + a + "]"), function (c) {
+        c.setAttribute("aria-pressed", String(c.dataset[a] === state[a]));
+      });
+    });
+  }
+  // 언론정보 계열은 문과(인문·사회)로 — depts.json 원본 cat이 'i'(이공계)로 들어와 있는 행 보정
+  function normalizeDeptCats() {
+    Object.keys(DEPTS).forEach(function (uid) {
+      var rows = DEPTS[uid] && DEPTS[uid].j;
+      if (!rows) return;
+      rows.forEach(function (row) {
+        if (row && typeof row[0] === "string" && row[0].indexOf("언론정보") !== -1 && row[1] !== "m") row[1] = "m";
+      });
+    });
+  }
+
   // ── 백분위 정적 페이지(/jeongsi/score-85.html)의 "계산하기" 버튼으로 들어오면
   //    간편 입력(평균 백분위)에 값을 채운다 (?score=85)
   function applyScoreParam() {
@@ -2432,13 +2711,11 @@
     if (!isFinite(v) || v <= 0 || v > 100) return;
     state.inputMode = "simple";
     state.mode = "pct";
-    scoreEl.max = "100"; scoreEl.min = "0"; scoreEl.placeholder = "예: 85"; scoreUnit.textContent = "백분위";
-    scoreEl.value = String(Math.round(v * 10) / 10);
     state.score = Math.min(v, 100);
-    if (rangeEl) { rangeEl.value = String(Math.round(state.score)); rangeFill(); }
-    Array.prototype.forEach.call(document.querySelectorAll("[data-score-mode]"), function (b) {
-      b.setAttribute("aria-pressed", String(b.dataset.scoreMode === "pct"));
-    });
+    state.simpleVals.pct = state.score;
+    applyScoreModeUI();
+    scoreEl.value = String(Math.round(v * 10) / 10);
+    if (rangeEl) { rangeEl.value = String(Math.round(state.score)); rangeFill(fmtPctVal(state.score)); }
   }
   // ── 대학별 정적 페이지(/u/{uid}.html)의 "내 점수로 계산하기" 버튼으로 들어오면
   //    그 대학만 검색·펼침해서 바로 보여준다 (?u=konkuk)
@@ -2499,6 +2776,7 @@
     var data = res[0], cuts = res[1];
     GRADE_CUTS = res[2] || null;
     DEPTS = (res[3] && res[3].universities) || {};
+    normalizeDeptCats();
     deptQCache = { q: null, v: "" };
     if (res[3] && res[3].cats) DEPT_CATS = res[3].cats;
     state.items = (data.universities || []).slice();
@@ -2511,6 +2789,8 @@
       document.getElementById("stat-updated").textContent =
         d.length === 3 ? d[0] + "." + Number(d[1]) + "." + Number(d[2]) : data.updated;
     }
+    // 새로고침 전 마지막 상태 되살리기 (URL 파라미터가 있으면 그쪽이 우선)
+    var restored = loadSavedState();
     if (GRADE_CUTS) {
       fillSubjectOptions();
       applyUnitUI();
@@ -2522,14 +2802,28 @@
         b.hidden = true;
       });
     }
+    applyUnitButtons();
+    applyScoreModeUI();
+    if (restored) {
+      restoreSubjInputs();
+      scoreEl.value = state.score == null ? "" : String(state.score);
+    }
+    syncFilterChips();
     syncModeUI();
     renderOuts();
     applyScoreParam();
-    syncModeUI();
-    updateScoreUI();
     var qParam = applyQParam();
     applyUParam();
+    syncModeUI(); applyScoreModeUI(); applyUnitButtons(); syncFilterChips();
+    if (state.band !== "전체" && effectivePct() == null) {
+      state.band = "전체";
+      Array.prototype.forEach.call(bandWrap.querySelectorAll(".chip"), function (c) {
+        c.setAttribute("aria-pressed", String(c.dataset.band === "전체"));
+      });
+    }
+    updateScoreUI();
     render();
+    syncUrl();
     if (qParam) {
       var stEl = document.getElementById("search-top");
       if (stEl && stEl.scrollIntoView) stEl.scrollIntoView({ block: "start" });
