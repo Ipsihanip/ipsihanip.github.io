@@ -321,6 +321,15 @@ main{padding-bottom:8px}
 .card-title{min-width:0}
 .card-title h2{margin:0;font-size:18px;font-weight:800;letter-spacing:-.45px;line-height:1.3}
 .card-title .campus{font-size:12.5px;color:var(--muted);margin-top:2px;display:block}
+/* 2027 수시 원서접수 마감 배지 — 딥 앰버 시그니처와 겹치지 않는 뮤트 슬레이트 */
+.title-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap;min-width:0}
+.closed-badge{
+  flex:0 0 auto;display:inline-flex;align-items:center;
+  font-size:10.5px;font-weight:800;letter-spacing:.1px;line-height:1;
+  padding:3px 7px;border-radius:999px;white-space:nowrap;
+  color:#64748B;background:rgba(100,116,139,.09);border:1px solid rgba(100,116,139,.28);
+}
+html[data-theme="dark"] .closed-badge{color:#AEBBD3;background:rgba(148,165,196,.13);border-color:rgba(148,165,196,.30)}
 .groups{display:flex;gap:5px;flex-wrap:wrap;margin-left:auto;flex:0 0 auto;padding-top:2px;max-width:52%;justify-content:flex-end}
 .g{
   font-size:11px;font-weight:800;letter-spacing:.1px;

@@ -384,8 +384,8 @@
       if (seMiss) return { tone: "warn", text: "내신은 " + band + " 범위인데 수능최저를 못 맞추면 그 단계에서 불합격이야. 최저가 없거나 기준이 낮은 전형·학과를 같이 봐야 해." };
       if (seMet) {
         var t0 = j.narrowOnly
-          ? "내신은 " + band + " 범위이고 수능최저는 일부 모집단위에만 적용돼. 지원 학과가 그 대상인지 요강에서 확인해줘."
-          : "내신·수능최저 모두 기준 안이야. 단, 대학 단위 컷이라 학과별로 ±0.5등급 차이가 크니 지원 학과 컷은 따로 확인해줘.";
+          ? "내신은 " + band + " 범위이고 수능최저는 일부 모집단위에만 적용돼. 해당 학과가 그 대상인지 요강에서 확인해줘."
+          : "내신·수능최저 모두 기준 안이야. 단, 대학 단위 컷이라 학과별로 ±0.5등급 차이가 크니 해당 학과 컷은 따로 확인해줘.";
         return { tone: "good", text: t0 };
       }
       if (seNone) return { tone: "good", text: "내신은 " + band + " 범위이고, 수능최저 없는 전형이 있어." };
@@ -843,11 +843,13 @@
     else links.push('<span class="btn pending" aria-disabled="true">1분 요약 쇼츠 준비 중</span>');
 
     var band = bandOf(u);
+    // 2027학년도 수시 원서접수는 2026-09-11 마감 — 모든 카드가 이미 끝난 전형임을 한눈에 알 수 있게 뮤트 톤 '마감' 배지
+    var closedBadge = '<span class="closed-badge" title="2027학년도 수시 원서접수 마감 (2026. 9. 7.~9. 11.)">마감</span>';
     return '' +
       '<article class="card" data-id="' + esc(u.id) + '" data-uid="' + esc(u.id) + '">' +
         '<div class="card-head">' +
           '<div class="card-title">' +
-            "<h2>" + esc(u.name) + "</h2>" +
+            '<div class="title-row"><h2>' + esc(u.name) + "</h2>" + closedBadge + "</div>" +
             (u.campus ? '<span class="campus">' + esc(u.campus) + "</span>" : "") +
           "</div>" +
           '<div class="groups">' + types + "</div>" +
