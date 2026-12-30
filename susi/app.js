@@ -3,7 +3,7 @@
     items: [], cuts: {}, sunj: {},
     q: "", type: "전체", region: "전체", sort: "추천순", band: "전체",
     cat: "전체", vband: "전체", open: {}, focusUid: null,
-    track: "gyogwa", grade: null,
+    track: "gyogwa", grade: null, scale: 9,
     seMode: "subject", se: { kor: null, mat: null, eng: null, t1: null, t2: null },
     seN: 2, seVal: null,
     ready: false
@@ -68,6 +68,47 @@
     return (v >= 0 ? "+" : "-") + s + "등급";
   }
 
+  /* ── 내신 등급제 전환 (9등급제 2027 ↔ 5등급제 2028~) ──
+     교육부 「2028 대학입시제도 개편 확정안」(2023.12.27.) 누적비율
+       5등급제: 1등급 10% · 2등급 34% · 3등급 66% · 4등급 90% · 5등급 100%
+       9등급제: 1등급 4% · 2등급 11% · 3등급 23% · 4등급 40% · 5등급 60% · 6등급 77% · 7등급 89% · 8등급 96% · 9등급 100%
+     평균 등급을 그 등급제의 누적비율 구간에 선형 보간해 백분위(%)로 바꾸고,
+     다른 등급제의 같은 백분위를 다시 등급으로 역보간한다. */
+  var CUM5 = [0, 10, 34, 66, 90, 100];
+  var CUM9 = [0, 4, 11, 23, 40, 60, 77, 89, 96, 100];
+  function interpPct(g, cum, maxG) {
+    var x = Math.max(0, Math.min(maxG, g));
+    var k = Math.min(maxG - 1, Math.floor(x));
+    return cum[k] + (x - k) * (cum[k + 1] - cum[k]);
+  }
+  function pctToGrade(p, cum, maxG) {
+    var x = Math.max(0, Math.min(100, p));
+    for (var i = 1; i <= maxG; i++) {
+      if (x <= cum[i]) return (i - 1) + (x - cum[i - 1]) / (cum[i] - cum[i - 1]);
+    }
+    return maxG;
+  }
+  function g5ToPct(g5) { return interpPct(g5, CUM5, 5); }
+  function g9ToPct(g9) { return interpPct(g9, CUM9, 9); }
+  function pctToG5(p) { return pctToGrade(p, CUM5, 5); }
+  function pctToG9(p) { return pctToGrade(p, CUM9, 9); }
+  function g5ToG9(g5) { return pctToG9(g5ToPct(g5)); }
+  function g9ToG5(g9) { return pctToG5(g9ToPct(g9)); }
+  // 입결(9등급제)과 비교할 때 쓰는 내신 값. 5등급제면 9등급 환산값, 9등급제면 입력값 그대로
+  function effGrade() {
+    if (state.grade == null) return null;
+    return state.scale === 5 ? g5ToG9(state.grade) : state.grade;
+  }
+  function scaleMax() { return state.scale === 5 ? 5 : 9; }
+  function pctTxt(p) {
+    var v = Math.round(p * 10) / 10;
+    return (Math.abs(v - Math.round(v)) < 0.05 ? String(Math.round(v)) : v.toFixed(1)) + "%";
+  }
+  // 화면 표시용 내신 문구: 5등급제면 “5등급 1.50 → 9등급 환산 2.92”
+  function mineGradeTxt(g) {
+    return state.scale === 5 ? "5등급 " + fmt(state.grade) + " → 9등급 환산 " + fmt(g) : "내 " + fmt(g);
+  }
+
   /* ── 입결 컷 데이터 ── */
   function cutOf(u) {
     var c = state.cuts[u.id];
@@ -92,7 +133,7 @@
     if (state.grade == null) return null;
     var c = trackCut(u);
     if (!c) return "미등록";
-    var g = state.grade;
+    var g = effGrade();
     if (g <= c.p20) return "안정";
     if (g <= c.median) return "적정";
     if (g <= c.max) return "소신";
@@ -266,12 +307,12 @@
   /* ── 사유 문장 ── */
   function gradeLine(u) {
     var c = trackCut(u);
-    var g = state.grade;
+    var g = effGrade();
     if (!c || g == null) return null;
-    if (g <= c.p20) return "내 " + fmt(g) + " vs 상위 20% 컷 " + fmt(c.p20) + " → " + gapTxt(c.p20 - g) + " 여유 (중위 " + fmt(c.median) + " 대비 " + gapTxt(c.median - g) + " 여유)";
-    if (g <= c.median) return "내 " + fmt(g) + " vs 중위 컷 " + fmt(c.median) + " → " + gapTxt(c.median - g) + " 여유 (상위 20% 컷 " + fmt(c.p20) + "보다 " + gapTxt(g - c.p20) + " 낮음)";
-    if (g <= c.max) return "내 " + fmt(g) + " vs 중위 컷 " + fmt(c.median) + " → " + gapTxt(g - c.median) + " 부족 · 최고 컷 " + fmt(c.max) + " 이내(" + gapTxt(c.max - g) + " 여유)";
-    return "내 " + fmt(g) + " vs 최고 컷 " + fmt(c.max) + " → " + gapTxt(g - c.max) + " 초과 (중위 " + fmt(c.median) + " 대비 " + gapTxt(g - c.median) + " 부족)";
+    if (g <= c.p20) return mineGradeTxt(g) + " vs 상위 20% 컷 " + fmt(c.p20) + " → " + gapTxt(c.p20 - g) + " 여유 (중위 " + fmt(c.median) + " 대비 " + gapTxt(c.median - g) + " 여유)";
+    if (g <= c.median) return mineGradeTxt(g) + " vs 중위 컷 " + fmt(c.median) + " → " + gapTxt(c.median - g) + " 여유 (상위 20% 컷 " + fmt(c.p20) + "보다 " + gapTxt(g - c.p20) + " 낮음)";
+    if (g <= c.max) return mineGradeTxt(g) + " vs 중위 컷 " + fmt(c.median) + " → " + gapTxt(g - c.median) + " 부족 · 최고 컷 " + fmt(c.max) + " 이내(" + gapTxt(c.max - g) + " 여유)";
+    return mineGradeTxt(g) + " vs 최고 컷 " + fmt(c.max) + " → " + gapTxt(g - c.max) + " 초과 (중위 " + fmt(c.median) + " 대비 " + gapTxt(g - c.median) + " 부족)";
   }
   function sunLine(u, j) {
     if (!j) return null;
@@ -333,7 +374,7 @@
       if (note) return { tone: "info", text: "이 전형 입결이 공개되지 않았어(" + shortNote + "). 정확한 판단은 입학처 요강에서 확인해줘." };
       return { tone: "info", text: "이 전형의 2026학년도 70% 컷이 공개되지 않았어. 입학처 공지·요강에서 확인해줘." };
     }
-    var g = state.grade;
+    var g = effGrade();
     var seMiss = j && j.s === "miss";
     var seMet = j && j.s === "met";
     var seNone = j && j.s === "none";
@@ -555,7 +596,7 @@
   function filtered() {
     var q = state.q.trim().toLowerCase();
     var tokens = qTokens();
-    var g = state.grade;
+    var g = effGrade();
     var smap = tokens.length ? searchMap(q) : null;
     // 검색어가 대학명·학과명(별칭 포함)에 전혀 안 걸리면 예전 키워드 검색으로 보완
     var kwFallback = !!tokens.length && !Object.keys(smap).length;
@@ -589,7 +630,7 @@
           var ra = BAND_RANK[bandOf(a)] || 0, rb = BAND_RANK[bandOf(b)] || 0;
           if (ra !== rb) return ra - rb;
           var ca = trackCut(a), cb = trackCut(b);
-          var da = ca ? Math.abs(ca.median - state.grade) : 99, db = cb ? Math.abs(cb.median - state.grade) : 99;
+          var da = ca ? Math.abs(ca.median - g) : 99, db = cb ? Math.abs(cb.median - g) : 99;
           if (da !== db) return da - db;
         }
         return 0;
@@ -599,7 +640,7 @@
         var ra = BAND_RANK[bandOf(a)] || 0, rb = BAND_RANK[bandOf(b)] || 0;
         if (ra !== rb) return ra - rb;
         var ca = trackCut(a), cb = trackCut(b);
-        var da = ca ? Math.abs(ca.median - state.grade) : 99, db = cb ? Math.abs(cb.median - state.grade) : 99;
+        var da = ca ? Math.abs(ca.median - g) : 99, db = cb ? Math.abs(cb.median - g) : 99;
         return da - db;
       });
     }
@@ -692,7 +733,7 @@
     // deptBand(cut, g): cut - g >= 0.3 안정 · >= -0.2 적정 · >= -0.6 소신 · 그 밖은 어려움
     var a = cut - 0.3, b = cut + 0.2, d = cut + 0.6;
     var mine = "";
-    if (g != null) mine = '<span>· 내 내신 ' + fmt(g) + ' → <b>' + deptBand(cut, g) + '</b></span>';
+    if (g != null) mine = '<span>· ' + (state.scale === 5 ? '9등급 환산 ' + fmt(g) : '내 내신 ' + fmt(g)) + ' → <b>' + deptBand(cut, g) + '</b></span>';
     return '<p class="rev-box"><b>이 학과 가려면?</b> 2026 70% 컷 <b>' + fmt(cut) + '</b>등급 기준' +
       '<span class="rv"><span><b>안정</b> ' + fmt(a) + ' 이하</span><span><b>적정</b> ' + fmt(a + 0.01) + '~' + fmt(b) + '</span>' +
       '<span><b>소신</b> ' + fmt(b + 0.01) + '~' + fmt(d) + '</span><span><b>어려움</b> ' + fmt(d + 0.01) + ' 이상</span>' + mine + '</span>' +
@@ -719,7 +760,7 @@
   function deptBox(u) {
     var pool = deptPool(u.id);
     if (!pool || !pool.length) return "";
-    var g = state.grade;
+    var g = effGrade();
     var q = state.q.trim().toLowerCase();
     var filterOn = deptFilterOn();
     // 학과명에 실제로 걸린 검색어만 학과 목록을 거른다 (대학명 검색 시 '학과 0개'가 되던 문제)
@@ -766,7 +807,7 @@
       var b = deptBand(cut, g);
       var cutTxt = cut == null ? "컷 미공개" : "70% 컷 " + fmt(cut) + "등급";
       var diff = (cut != null && g != null)
-        ? "내 " + fmt(g) + " vs 컷 " + fmt(cut) + " (" + gapSigned(cut - g) + ")"
+        ? (state.scale === 5 ? "9등급 환산 " + fmt(g) : "내 " + fmt(g)) + " vs 컷 " + fmt(cut) + " (" + gapSigned(cut - g) + ")"
         : (cut == null ? (o.kt.length ? "입결(70% 컷)이 공개되지 않았습니다" : "이 전형에서는 모집하지 않습니다") : "내신을 넣으면 이 학과 컷과 비교합니다");
       var extra = "";
       if (g != null && sunMiss) extra = ' <span class="warn">· 수능최저 미충족 — ' + esc(sunLine(u, j) || "기준 확인 필요") + "</span>";
@@ -842,6 +883,7 @@
 
   function updateScoreUI() {
     var on = state.grade != null;
+    updateScaleLive();
     bandWrap.hidden = !on;
     scoreSum.hidden = !on && !hasSe();
     legendEl.hidden = !on;
@@ -862,7 +904,11 @@
     var parts = [];
     if (on) {
       var n = bandCounts();
-      parts.push("내신 <b>" + state.grade + "등급</b> · " + esc(TRACK_NAME[state.track]) + " 기준 · " +
+      var gv = effGrade();
+      var mineTxt = state.scale === 5
+        ? "내신(5등급제) <b>" + fmt(state.grade) + "등급</b> → 9등급 환산 <b>" + fmt(gv) + "등급</b> · 상위 약 " + pctTxt(g5ToPct(state.grade)) + " · "
+        : "내신 <b>" + state.grade + "등급</b> · ";
+      parts.push(mineTxt + esc(TRACK_NAME[state.track]) + " 기준 · " +
         '<span class="pill" style="color:var(--b-stable-fg);border-color:var(--b-stable-bd);background:var(--b-stable-bg)">안정 ' + n["안정"] + "</span> " +
         '<span class="pill" style="color:var(--b-fit-fg);border-color:var(--b-fit-bd);background:var(--b-fit-bg)">적정 ' + n["적정"] + "</span> " +
         '<span class="pill" style="color:var(--b-bold-fg);border-color:var(--b-bold-bd);background:var(--b-bold-bg)">소신 ' + n["소신"] + "</span> " +
@@ -897,7 +943,7 @@
     var deptN = 0;
     if (deptFilterOn() || q2) {
       rows.forEach(function (u) {
-        var ms = deptMatches(u.id, q2, state.grade);
+        var ms = deptMatches(u.id, q2, effGrade());
         if (ms) deptN += ms.length;
       });
     }
@@ -975,7 +1021,7 @@
       var pool = deptPool(u2) || [];
       for (var i = 0; i < pool.length; i++) {
         if (pool[i].name === dn) {
-          var html = deptTracksHtml(pool[i], state.grade, u2);
+          var html = deptTracksHtml(pool[i], effGrade(), u2);
           if (html) item.insertAdjacentHTML("beforeend", html);
           return;
         }
@@ -996,6 +1042,11 @@
   /* ── 내 내신 등급 슬라이더 ↔ 숫자 입력 양방향 동기화 ── */
   var rangeEl = document.getElementById("grade-range");
   var rangeVal = document.getElementById("grade-range-val");
+  var scaleBtns = document.querySelectorAll("[data-grade-scale]");
+  var scaleBanner = document.getElementById("scale-banner");
+  var scaleLive = document.getElementById("scale-live");
+  var rMinLab = document.getElementById("range-min-label");
+  var rMaxLab = document.getElementById("range-max-label");
   function rangeFill() {
     if (!rangeEl) return;
     var min = parseFloat(rangeEl.min) || 1, max = parseFloat(rangeEl.max) || 9, v = parseFloat(rangeEl.value) || 1;
@@ -1004,19 +1055,72 @@
   }
   function setRangeSilent(g) {
     if (!rangeEl || g == null) return;
-    rangeEl.value = String(Math.min(9, Math.max(1, Math.round(g * 10) / 10)));
+    var mx = scaleMax();
+    rangeEl.value = String(Math.min(mx, Math.max(1, Math.round(g * 10) / 10)));
     rangeFill();
   }
+  // 등급제 토글·배너·입력 범위(9등급제 1~9 / 5등급제 1~5)를 state.scale에 맞춘다
+  function updateScaleUI() {
+    var is5 = state.scale === 5;
+    var mx = scaleMax();
+    Array.prototype.forEach.call(scaleBtns, function (b) {
+      b.setAttribute("aria-pressed", String(parseInt(b.dataset.gradeScale, 10) === state.scale));
+    });
+    if (scoreEl) {
+      scoreEl.min = "1"; scoreEl.max = String(mx);
+      scoreEl.placeholder = is5 ? "예: 1.5" : "예: 2.5";
+      scoreEl.setAttribute("aria-label", is5 ? "내 내신 5등급제 등급 입력" : "내 내신 등급 입력");
+    }
+    if (rangeEl) {
+      rangeEl.min = "1"; rangeEl.max = String(mx);
+      if (parseFloat(rangeEl.value) > mx) rangeEl.value = String(mx);
+      rangeFill();
+    }
+    if (rMinLab) rMinLab.textContent = "1.0 (좋음)";
+    if (rMaxLab) rMaxLab.textContent = mx.toFixed(1);
+    if (scaleBanner) scaleBanner.hidden = !is5;
+  }
+  // 5등급제 배너 안의 현재 입력 환산 줄
+  function updateScaleLive() {
+    if (!scaleLive) return;
+    if (state.scale !== 5) { scaleLive.innerHTML = ""; return; }
+    if (state.grade == null) {
+      scaleLive.innerHTML = "5등급제 평균 등급을 넣으면 9등급 환산 등급과 2026 입결 기준 판정을 함께 보여줘요.";
+      return;
+    }
+    scaleLive.innerHTML = "내 5등급 <b>" + fmt(state.grade) + "등급</b> → 상위 약 " + pctTxt(g5ToPct(state.grade)) + " → <b>9등급 환산 약 " + fmt(effGrade()) + "등급</b>";
+  }
+  Array.prototype.forEach.call(scaleBtns, function (b) {
+    b.addEventListener("click", function () {
+      var sc = parseInt(b.dataset.gradeScale, 10) === 5 ? 5 : 9;
+      if (sc === state.scale) return;
+      var prev = state.grade;
+      state.scale = sc;
+      // 입력값이 있으면 같은 백분위 위치의 새 등급제 값으로 바꿔 이어서 보여준다 (9등급 2.50 → 5등급 1.29)
+      if (prev != null) {
+        var nv = sc === 5 ? g9ToG5(prev) : g5ToG9(prev);
+        nv = Math.max(1, Math.min(sc, Math.round(nv * 100) / 100));
+        state.grade = nv;
+        scoreEl.value = nv.toFixed(2);
+        setRangeSilent(nv);
+      }
+      setFieldErr("grade", scoreEl, null);
+      updateScaleUI();
+      syncUrl();
+      updateScoreUI(); render();
+    });
+  });
   if (rangeEl) {
     rangeEl.addEventListener("input", function () {
       var v = parseFloat(rangeEl.value);
       rangeFill();
       if (!isFinite(v)) return;
-      var g = Math.min(Math.max(v, 1), 9);
+      var g = Math.min(Math.max(v, 1), scaleMax());
       scoreEl.value = g.toFixed(1);
       state.grade = g;
       setFieldErr("grade", scoreEl, null);
       clearTimeout(st);
+      syncUrl();
       updateScoreUI(); render();
     });
     rangeFill();
@@ -1028,10 +1132,13 @@
     st = setTimeout(function () {
       var raw = String(scoreEl.value).trim();
       var v = parseFloat(raw);
+      var mx = scaleMax();
+      var rngTxt = "1.00~" + mx + ".00";
       if (raw === "") { state.grade = null; setFieldErr("grade", scoreEl, null); }
       else if (!isFinite(v)) { state.grade = null; setFieldErr("grade", scoreEl, "내신 등급에는 숫자만 입력할 수 있습니다."); }
-      else if (v < 1 || v > 9) { state.grade = null; setFieldErr("grade", scoreEl, "내신 등급은 1.00~9.00 범위입니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다."); }
+      else if (v < 1 || v > mx) { state.grade = null; setFieldErr("grade", scoreEl, (state.scale === 5 ? "5등급제 내신 등급은 " : "내신 등급은 ") + rngTxt + " 범위입니다. 입력한 " + raw + "은(는) 계산에 반영하지 않았습니다."); }
       else { state.grade = v; setFieldErr("grade", scoreEl, null); setRangeSilent(v); }
+      syncUrl();
       updateScoreUI(); render();
     }, 120);
   });
@@ -1046,7 +1153,7 @@
     Array.prototype.forEach.call(bandWrap.querySelectorAll(".chip"), function (c) {
       c.setAttribute("aria-pressed", String(c.dataset.band === "전체"));
     });
-    updateScoreUI(); render(); scoreEl.focus();
+    updateScoreUI(); render(); scoreEl.focus(); syncUrl();
   });
 
   // 수능 등급 입력
@@ -1186,13 +1293,17 @@
     return true;
   }
   function applyScoreParam() {
-    var sv = null;
-    try { sv = new URLSearchParams(location.search).get("score") || new URLSearchParams(location.search).get("grade"); } catch (e) { return; }
+    var sp = null;
+    try { sp = new URLSearchParams(location.search); } catch (e) { return; }
+    // ?scale=5 → 5등급제(2028~) 모드로 시작 (?grade=1.5와 함께 쓸 수 있음)
+    state.scale = sp.get("scale") === "5" ? 5 : 9;
+    updateScaleUI();
+    var sv = sp.get("score") || sp.get("grade");
     if (sv == null) return;
     var v = parseFloat(sv);
-    if (!isFinite(v) || v < 1 || v > 9) return;
+    if (!isFinite(v) || v < 1 || v > scaleMax()) return;
     state.grade = v;
-    scoreEl.value = v.toFixed(1);
+    scoreEl.value = String(Math.round(v * 100) / 100);
     setRangeSilent(v);
   }
   function syncUrl() {
@@ -1201,6 +1312,12 @@
       var sp = new URLSearchParams(location.search);
       if (state.q.trim()) sp.set("q", state.q.trim()); else sp.delete("q");
       if (state.focusUid) sp.set("u", state.focusUid); else sp.delete("u");
+      if (state.scale === 5) {
+        sp.set("scale", "5");
+        if (state.grade != null) sp.set("grade", String(state.grade)); else sp.delete("grade");
+      } else {
+        sp.delete("scale");
+      }
       var qs = sp.toString();
       history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
     } catch (e) {}

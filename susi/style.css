@@ -733,6 +733,21 @@ html[data-theme="dark"] .slider::-moz-range-thumb{background:#FFFBEB;border-colo
 .slider:focus-visible::-webkit-slider-thumb{outline:2px solid var(--cobalt);outline-offset:3px}
 .range-ends{display:flex;justify-content:space-between;margin-top:-2px;font-size:10.5px;font-weight:600;color:var(--dim);font-variant-numeric:tabular-nums}
 
+/* 내신 등급제 전환 토글 (9등급제 2027 ↔ 5등급제 2028~) */
+.scale-seg{margin-left:auto;padding:2px}
+.scale-seg button{font-size:11.5px;padding:6px 10px;border-radius:8px}
+.scale-seg button small{font-size:10px;font-weight:700;opacity:.8;margin-left:1px}
+.scale-banner{margin:10px 0 0;padding:9px 12px 10px;border:1px solid rgba(245,158,11,.32);border-left:3px solid #B45309;border-radius:12px;background:rgba(245,158,11,.08)}
+.scale-banner p{margin:0;font-size:11.5px;line-height:1.55;color:#92400E;font-weight:700;letter-spacing:-.1px;word-break:keep-all}
+.scale-banner .scale-live{margin-top:4px;font-size:12px;color:var(--text);font-weight:700}
+.scale-banner .scale-live b{color:#B45309;font-variant-numeric:tabular-nums}
+.scale-banner .scale-basis{margin-top:4px;font-size:10.5px;font-weight:600;color:var(--muted);line-height:1.5}
+html[data-theme="dark"] .scale-banner{background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.34);border-left-color:#FBBF24}
+html[data-theme="dark"] .scale-banner p{color:#FCD34D}
+html[data-theme="dark"] .scale-banner .scale-live{color:var(--text)}
+html[data-theme="dark"] .scale-banner .scale-live b{color:#FBBF24}
+html[data-theme="dark"] .scale-banner .scale-basis{color:var(--muted)}
+
 /* 검색창 — 흰색 둥근 필드 */
 .controls{background:var(--controls-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .search input{background:var(--card-bg);border:1px solid var(--card-border);border-radius:14px;color:var(--text);box-shadow:0 1px 2px rgba(15,23,42,.04), 0 6px 18px rgba(180,83,9,.09)}
