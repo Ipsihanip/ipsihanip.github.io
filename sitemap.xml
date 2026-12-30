@@ -1447,6 +1447,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ipsihanip.github.io/susi/suneung/dongguk-wise.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ipsihanip.github.io/susi/suneung/dongguk.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1555,6 +1561,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ipsihanip.github.io/susi/suneung/hanyang-erica.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ipsihanip.github.io/susi/suneung/hanyang.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1562,6 +1574,12 @@
   </url>
   <url>
     <loc>https://ipsihanip.github.io/susi/suneung/hknu.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ipsihanip.github.io/susi/suneung/hongik-sejong.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1687,6 +1705,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ipsihanip.github.io/susi/suneung/konkuk-glocal.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ipsihanip.github.io/susi/suneung/konkuk.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1700,6 +1724,12 @@
   </url>
   <url>
     <loc>https://ipsihanip.github.io/susi/suneung/kookmin.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ipsihanip.github.io/susi/suneung/korea-sejong.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1922,6 +1952,12 @@
   </url>
   <url>
     <loc>https://ipsihanip.github.io/susi/suneung/yongin.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ipsihanip.github.io/susi/suneung/yonsei-mirae.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
