@@ -3,9 +3,9 @@
   "title": "2027학년도 수시 수능최저학력기준 (전형·계열별)",
   "base_year": "2027학년도",
   "source": "대입정보포털 어디가(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」 + 수시한입 요강 요약",
-  "note": "전형·모집단위·계열별로 기준이 달라 대표값만 담았습니다. 탐구 반영 과목 수, 영어·한국사 조건은 각 대학 요강 원문을 확인하세요. 2026-12-29 표기 오류 정정: 경북대·전남대·전북대·충남대·충북대·춘천교대의 등급합 기준 35건이 'N등급 M개 이상'으로 잘못 변환된 것을 'N개 영역 합'으로 복원, 건국대 논술 자연계열을 2합 5·수의예과 3합 4로 정정, 연세대 의예·치의예·약학 기준을 '국·수 중 1개 포함 1등급 2개 이상'으로 정정.",
+  "note": "전형·모집단위·계열별로 기준이 달라 대표값만 담았습니다. 탐구 반영 과목 수, 영어·한국사 조건은 각 대학 요강 원문을 확인하세요. 2026-12-29 표기 오류 정정: 경북대·전남대·전북대·충남대·충북대·춘천교대의 등급합 기준 35건이 'N등급 M개 이상'으로 잘못 변환된 것을 'N개 영역 합'으로 복원, 건국대 논술 자연계열을 2합 5·수의예과 3합 4로 정정, 연세대 의예·치의예·약학 기준을 '국·수 중 1개 포함 1등급 2개 이상'으로 정정. | 2026-12-30: 중앙대·동국대·서강대·성균관대·한양대·경희대·한국외대·서울시립대·덕성여대·연세대 논술 등 criteria 누락 22개 전형 유형 보강(2027 수시모집요강 원문 대조), 연세대·서울시립대 논술은 2027 요강상 수능최저 미적용으로 정정, 분캠 6곳(연세 미래·고려 세종·한양 ERICA·건국 글로컬·동국 WISE·홍익 세종) 신규 추가.",
   "collected_at": "2026-12-29",
-  "revised_at": "2026-12-29"
+  "revised_at": "2026-12-30"
  },
  "snu": {
   "종합": {
@@ -119,12 +119,12 @@
   },
   "논술": {
    "criteria": [],
-   "none": [],
-   "applied": [
+   "none": [
     "논술"
    ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
   }
  },
  "korea": {
@@ -206,12 +206,25 @@
  },
  "sogang": {
   "교과": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 3,
+     "label": "지역균형 (국·수·영·탐 4개 영역 중 3개 영역 각 3등급 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [],
    "applied": [
     "지역균형"
    ],
-   "range": null,
+   "range": [
+    3,
+    3
+   ],
    "has_any_none": false
   },
   "종합": {
@@ -224,12 +237,25 @@
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "논술(일반) (국·수·영·탐 4개 영역 중 3개 영역 등급 합 7 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    7,
+    7
+   ],
    "has_any_none": false
   }
  },
@@ -256,12 +282,52 @@
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "인문과학·사회과학·경영·글로벌AI융합학부"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "자연과학계열·공학계열·건설환경공학부 (수학 필수)",
+     "flags": {
+      "math": "require"
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "자유전공계열·글로벌리더·글로벌경제·글로벌경영·반도체시스템·글로벌바이오메디컬·지능형SW·약학·반도체융합·에너지·인공지능학과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "전자전기정보공학부·컴퓨터공학과 (수학 필수)",
+     "flags": {
+      "math": "require"
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 5,
+     "label": "의예과"
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    5,
+    6
+   ],
    "has_any_none": false
   }
  },
@@ -290,12 +356,28 @@
    "has_any_none": false
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "전체 (의예과 제외)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의예과"
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    4,
+    7
+   ],
    "has_any_none": false
   }
  },
@@ -364,16 +446,57 @@
  },
  "cau": {
   "교과": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "서울 전체 (약학부 제외 · 다빈치캠퍼스 미적용)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 5,
+     "label": "약학부",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [],
    "applied": [
     "지역균형"
    ],
-   "range": null,
+   "range": [
+    5,
+    7
+   ],
    "has_any_none": false
   },
   "종합": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "성장형인재 서울 인문·자연·간호학과",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 5,
+     "label": "성장형인재 약학부·의학부 (의학부 탐구 2과목 평균)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [
     "탐구형인재",
     "융합형인재"
@@ -381,16 +504,41 @@
    "applied": [
     "성장형인재"
    ],
-   "range": null,
+   "range": [
+    5,
+    6
+   ],
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "논술(일반형) 서울 인문·자연 (약학부·의학부 제외 · 다빈치캠퍼스 미적용)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 5,
+     "label": "논술(일반형) 약학부·의학부 (의학부 탐구 2과목 평균)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    5,
+    6
+   ],
    "has_any_none": false
   }
  },
@@ -450,12 +598,40 @@
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "인문·자연·자율전공학부 (의예·한의예·치의예·약학 제외)",
+     "flags": {
+      "hanguksa": 5
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의예과·한의예과(인문·자연)·치의예과·약학과",
+     "flags": {
+      "hanguksa": 5
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 3,
+     "label": "체육계열 (한국사 미반영)"
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    3,
+    5
+   ],
    "has_any_none": false
   }
  },
@@ -473,23 +649,52 @@
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 4,
+     "label": "서울 영어·서양어·아시아언어문화·중국학·일본학·사회과학·상경·경영·AI융합(서울)·국제학부·L&D·L&T·자유전공(서울)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "서울 인문·국가전략언어·경상·자연과학·공과·융합인재·C&T융합·AI융합대학 / 글로벌캠퍼스 전 모집단위"
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    4,
+    6
+   ],
    "has_any_none": false
   }
  },
  "uos": {
   "교과": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 8,
+     "label": "고교추천 (국·수·영·탐 상위 1과목 중 3개 영역 등급 합 8 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [],
    "applied": [
     "고교추천"
    ],
-   "range": null,
+   "range": [
+    8,
+    8
+   ],
    "has_any_none": false
   },
   "종합": {
@@ -504,12 +709,12 @@
   },
   "논술": {
    "criteria": [],
-   "none": [],
-   "applied": [
+   "none": [
     "논술"
    ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
   }
  },
  "ewha": {
@@ -653,12 +858,62 @@
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "인문계열",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "자연계열 (수학 또는 과학탐구 1개 포함)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "컴퓨터·AI학부(인문) (수학 포함)",
+     "flags": {
+      "math": "require",
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 4,
+     "label": "경찰행정학부",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "약학과 (수학 또는 과학탐구 1개 포함)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    4,
+    5
+   ],
    "has_any_none": false
   }
  },
@@ -3202,12 +3457,31 @@
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "글로벌융합대학·과학기술대학·미래인재대학"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "약학대학 (수학 포함)",
+     "flags": {
+      "math": "require"
+     }
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    5,
+    7
+   ],
    "has_any_none": false
   }
  },
@@ -6018,6 +6292,522 @@
     "학교장추천전형",
     "고른기회전형",
     "특기자전형"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
+ },
+ "yonsei-mirae": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 6,
+     "label": "의예과 · 교과우수자(추천형)·기회균형 (5개 중 4합 6)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 5,
+     "label": "의예과 · 교과우수자(일반형) (5개 중 4합 5)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "교과우수자(일반형) 전 모집단위(간호·의예 제외) (5개 중 2합 7)"
+    },
+    {
+     "kind": "topN",
+     "count": 1,
+     "limit": 2,
+     "label": "교과우수자(일반형) 전 모집단위(간호·의예 제외) 대안 (국·수·탐·탐 중 1개 영역 2등급)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "간호학과 · 교과우수자(일반형) (국·수·영·탐 4개 중 2합 5)"
+    },
+    {
+     "kind": "topN",
+     "count": 1,
+     "limit": 1,
+     "label": "간호학과 · 교과우수자(일반형) 대안 (국·수 중 1개 영역 1등급)",
+     "flags": {
+      "math": "korormath"
+     }
+    }
+   ],
+   "none": [
+    "교과우수자(추천형) 간호·의예 제외 모집단위"
+   ],
+   "applied": [
+    "교과우수자(추천형)",
+    "교과우수자(일반형)",
+    "기회균형"
+   ],
+   "range": [
+    1,
+    7
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 6,
+     "label": "의예과 · 기회균형·기초생활연세한마음·농어촌·특수교육·북한이탈 (5개 중 4합 6)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 5,
+     "label": "의예과 · 학교생활우수자(면접형) (5개 중 4합 5)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의예과 · 사회통합·강원인재(일반·한마음) (국·수·영·과탐 2과목 평균 중 수학 포함 3합 5)",
+     "flags": {
+      "math": "require",
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의예과 · 강원인재(지역의사) (국·수·영·과탐 2과목 평균 중 수학 포함 3합 5)",
+     "flags": {
+      "math": "require",
+      "hanguksa": 4
+     }
+    }
+   ],
+   "none": [
+    "학교생활우수자(서류형)",
+    "글로벌인재",
+    "특성화고교졸업자"
+   ],
+   "applied": [
+    "학교생활우수자(면접형)",
+    "강원인재",
+    "사회통합",
+    "기회균형"
+   ],
+   "range": [
+    5,
+    6
+   ],
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [],
+   "none": [
+    "논술우수자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
+ },
+ "korea-sejong": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "전 모집단위(자유전공학부 제외) (국·수·영·탐 상위 1과목 중 2개 영역 등급 합 6)"
+    },
+    {
+     "kind": "topN",
+     "count": 1,
+     "limit": 3,
+     "label": "자유전공학부(과학기술·글로벌비즈니스·공공정책·문화스포츠) (1개 영역 3등급 이내)"
+    }
+   ],
+   "none": [],
+   "applied": [
+    "일반전형"
+   ],
+   "range": [
+    3,
+    6
+   ],
+   "has_any_none": false
+  },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "약학과 · 지역인재전형·지역인재-사회배려자전형 (국·수·영·탐 2과목 평균 중 3개 영역 등급 합 5)"
+    }
+   ],
+   "none": [
+    "크림슨인재전형",
+    "기회균형전형",
+    "다문화전형",
+    "특성화고교졸업자전형"
+   ],
+   "applied": [],
+   "range": [
+    5,
+    5
+   ],
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "전 모집단위(자유전공학부·약학과 제외) (국·수·영·탐 상위 1과목 중 2개 영역 등급 합 6)"
+    },
+    {
+     "kind": "topN",
+     "count": 1,
+     "limit": 3,
+     "label": "자유전공학부(과학기술·글로벌비즈니스·문화스포츠) (1개 영역 3등급 이내)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "약학과 (국·수·영·탐 2과목 평균 중 3개 영역 등급 합 5)"
+    }
+   ],
+   "none": [],
+   "applied": [
+    "논술(일반전형)",
+    "논술(지역인재전형)"
+   ],
+   "range": [
+    3,
+    6
+   ],
+   "has_any_none": false
+  }
+ },
+ "hanyang-erica": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "지역균형선발 자연·인문·상경·통합 (국·수·영·탐 1과목 중 2개 등급 합 7 · 한국사 미포함)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "지역균형선발 약학과 (3개 등급 합 5)"
+    }
+   ],
+   "none": [],
+   "applied": [
+    "지역균형선발"
+   ],
+   "range": [
+    5,
+    7
+   ],
+   "has_any_none": false
+  },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "서류형",
+    "면접형",
+    "고른기회",
+    "체육인재",
+    "특성화고졸재직자",
+    "국방전략기술공학",
+    "조기취업형 계약학과",
+    "서해 5도"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "재능우수자(디자인)",
+    "재능우수자(체육특기)",
+    "재능우수자(무용)",
+    "재능우수자(실용음악)"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
+ },
+ "konkuk-glocal": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "의예과 · 지역인재(충북)·지역의사제·지역인재-기초생활및차상위·농어촌학생 (과탐 1과목, 3개 영역 합 6)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
+   "none": [
+    "교과우수",
+    "지역인재",
+    "사회통합",
+    "특성화고교졸업자",
+    "기초생활및차상위",
+    "특수교육대상자"
+   ],
+   "applied": [
+    "지역인재(충북)",
+    "지역의사제",
+    "지역인재-기초생활및차상위",
+    "농어촌학생"
+   ],
+   "range": [
+    6,
+    6
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의예과 · Cogito자기추천 (과탐 2과목 평균, 3개 영역 합 4)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의예과 · 지역인재 (과탐 1과목, 3개 영역 합 5)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
+   "none": [],
+   "applied": [
+    "Cogito자기추천",
+    "지역인재"
+   ],
+   "range": [
+    4,
+    5
+   ],
+   "has_any_none": false
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자",
+    "체육특기자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
+ },
+ "dongguk-wise": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "한의예과 (국·수·영·과탐 중 3과목 등급 합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "한의예과 · 지역인재(교과)·기회균형Ⅰ(지역인재) (3과목 등급 합 6)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의예과 (국·수·영·과탐 중 3과목 등급 합 4)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의예과 · 기회균형Ⅰ(지역인재) (3과목 등급 합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "간호학과 (국·수·영·탐 중 2개 영역 등급 합 7)"
+    }
+   ],
+   "none": [
+    "특성화고교졸업자"
+   ],
+   "applied": [
+    "학업성적우수자",
+    "학교생활우수자(간호학과)",
+    "불교추천인재",
+    "지역인재(교과)",
+    "지역인재(경북-교과)",
+    "기회균형Ⅰ(지역인재)"
+   ],
+   "range": [
+    2,
+    7
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "한의예과 · 참사람 (3과목 등급 합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "한의예과 · 지역인재(종합) (3과목 등급 합 6)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의예과 · 참사람·지역인재(종합)·지역인재(경북-종합) (3과목 등급 합 4)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의예과 · 지역의사제·기회균형Ⅰ(지역인재) (3과목 등급 합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "간호학과 (국·수·영·탐 중 2개 영역 등급 합 7)"
+    }
+   ],
+   "none": [],
+   "applied": [
+    "참사람",
+    "지역인재(종합)",
+    "지역인재(경북-종합)",
+    "지역의사제",
+    "기회균형Ⅰ(지역인재)"
+   ],
+   "range": [
+    2,
+    7
+   ],
+   "has_any_none": false
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "특기자(실기우수자)",
+    "특기자(체육특기자)"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
+ },
+ "hongik-sejong": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 4,
+     "label": "교과우수자 인문·자연·캠퍼스자율전공 (국·수·영·탐 중 1개 영역 4등급 이내 · 한국사 응시 필수)"
+    }
+   ],
+   "none": [
+    "농어촌학생",
+    "고른기회 Ⅰ",
+    "고른기회 Ⅱ",
+    "기초생활수급자·차상위계층"
+   ],
+   "applied": [
+    "교과우수자"
+   ],
+   "range": [
+    4,
+    4
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "학교생활우수자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 4,
+     "label": "논술 인문·자연·캠퍼스자율전공 (국·수·영·탐 중 1개 영역 4등급 이내 · 한국사 응시 필수)"
+    }
+   ],
+   "none": [],
+   "applied": [
+    "논술"
+   ],
+   "range": [
+    4,
+    4
+   ],
+   "has_any_none": false
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "미술우수자",
+    "체육우수자"
    ],
    "applied": [],
    "range": null,

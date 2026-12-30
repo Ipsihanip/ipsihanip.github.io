@@ -103,7 +103,8 @@ def main():
     sd = json.loads(read("susi/data/suneung.json"))
     n_topn = sum(1 for k, v in sd.items() if k != "_meta" and isinstance(v, dict)
                  for kk in v.values() if isinstance(kk, dict) for c in (kk.get("criteria") or []) if c.get("kind") == "topN")
-    check("suneung.json topN 잔여 13건(연세대2·단국대1·인하1·가천8·인제1)", n_topn == 13, n_topn)
+    # 2026-12-30: 서강대 교과(1)·연세대 미래 교과(2)·고려대 세종 교과·논술(2) 보강으로 13 → 18건
+    check("suneung.json topN 18건(연세대2·단국대1·인하1·가천8·인제1 + 서강대1·연세미래2·고려세종2)", n_topn == 18, n_topn)
 
     # ── 3) 강원대 / 강릉원주대 통합 반영 ──
     for p in ("jeongsi/data/universities.json", "susi/data/universities.json"):

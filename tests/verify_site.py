@@ -172,16 +172,18 @@ def main():
         info = pg.evaluate(PROBE)
         check("정시 모바일 가로 넘침 없음", info["scrollW"] <= info["clientW"] + 1 and not info["over"], info)
         check("정시 모바일 하단 탐색 표시", pg.eval_on_selector(".m-nav", "e => getComputedStyle(e).display") == "flex")
-        # 첫 카드의 '학과 N개 보기' → 첫 학과 row 클릭 → 역산 박스
+        # 첫 카드의 '학과 N개 보기' → 70% 컷이 공개된 첫 학과 row 클릭 → 역산 박스
+        # (2026-12-30 한양대 ERICA가 첫 카드가 되면서 첫 학과 국방전략기술공학과는 컷 미공개 → 컷 공개 학과를 고른다)
         pg.click(".dept-toggle")
         pg.wait_for_timeout(300)
-        pg.click(".dept-row")
+        row = pg.locator(".dept-row:has-text('70% 컷')").first
+        row.click()
         pg.wait_for_timeout(200)
         rev = pg.eval_on_selector_all(".rev-box", "els => els.map(e => e.innerText)")
         check("정시 학과 역산 박스('이 학과 가려면?') 표시", any("이 학과 가려면?" in r and "안정" in r for r in rev), rev[:2])
         check("정시 역산에 내 백분위 85 반영", any("내 백분위 85" in r for r in rev), rev[:2])
         # 두 번째 클릭 시 역산 박스 닫힘
-        pg.click(".dept-row")
+        row.click()
         pg.wait_for_timeout(150)
         check("정시 학과 역산 토글 닫힘", pg.eval_on_selector_all(".rev-box", "els => els.length") == 0)
         check("정시 콘솔 오류 0", not errs, errs[:3])

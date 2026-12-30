@@ -3744,6 +3744,144 @@
       "note": "학생부교과·종합 전형 결과 모두 미등재",
       "gyogwa_note": "대학이 어디가에 전년도 입시결과를 입력하지 않음",
       "jonghap_note": "대학이 어디가에 전년도 입시결과를 입력하지 않음"
+    },
+    "konkuk-glocal": {
+      "name": "건국대학교 글로컬캠퍼스",
+      "gyogwa": {
+        "n": 24,
+        "min": 1.2,
+        "max": 4.6,
+        "median": 3.71,
+        "p20": 3.26,
+        "p80": 4.12
+      },
+      "jonghap": {
+        "n": 24,
+        "min": 1.54,
+        "max": 5.39,
+        "median": 4.78,
+        "p20": 4.03,
+        "p80": 5.07
+      },
+      "suneung_choejeo": null,
+      "note": null,
+      "gyogwa_note": null,
+      "jonghap_note": null
+    },
+    "korea-sejong": {
+      "name": "고려대학교 세종캠퍼스",
+      "gyogwa": {
+        "n": 27,
+        "min": 2.85,
+        "max": 4.36,
+        "median": 3.74,
+        "p20": 3.36,
+        "p80": 3.99
+      },
+      "jonghap": {
+        "n": 29,
+        "min": 1.4,
+        "max": 5.57,
+        "median": 3.97,
+        "p20": 3.59,
+        "p80": 4.4
+      },
+      "suneung_choejeo": null,
+      "note": null,
+      "gyogwa_note": null,
+      "jonghap_note": null
+    },
+    "dongguk-wise": {
+      "name": "동국대학교 WISE캠퍼스",
+      "gyogwa": {
+        "n": 80,
+        "min": 1.22,
+        "max": 8.03,
+        "median": 5.0,
+        "p20": 3.58,
+        "p80": 6.27
+      },
+      "jonghap": {
+        "n": 27,
+        "min": 1.33,
+        "max": 6.38,
+        "median": 4.5,
+        "p20": 2.8,
+        "p80": 5.6
+      },
+      "suneung_choejeo": null,
+      "note": null,
+      "gyogwa_note": null,
+      "jonghap_note": null
+    },
+    "yonsei-mirae": {
+      "name": "연세대학교 미래캠퍼스",
+      "gyogwa": {
+        "n": 24,
+        "min": 1.16,
+        "max": 4.26,
+        "median": 2.51,
+        "p20": 1.4,
+        "p80": 3.5
+      },
+      "jonghap": {
+        "n": 26,
+        "min": 1.46,
+        "max": 8.06,
+        "median": 4.19,
+        "p20": 3.05,
+        "p80": 4.81
+      },
+      "suneung_choejeo": null,
+      "note": null,
+      "gyogwa_note": null,
+      "jonghap_note": null
+    },
+    "hanyang-erica": {
+      "name": "한양대학교 ERICA",
+      "gyogwa": {
+        "n": 35,
+        "min": 1.04,
+        "max": 3.38,
+        "median": 2.68,
+        "p20": 2.53,
+        "p80": 2.83
+      },
+      "jonghap": {
+        "n": 37,
+        "min": 1.91,
+        "max": 4.74,
+        "median": 2.97,
+        "p20": 2.74,
+        "p80": 3.26
+      },
+      "suneung_choejeo": null,
+      "note": null,
+      "gyogwa_note": null,
+      "jonghap_note": null
+    },
+    "hongik-sejong": {
+      "name": "홍익대학교 세종캠퍼스",
+      "gyogwa": {
+        "n": 15,
+        "min": 3.0,
+        "max": 4.6,
+        "median": 4.1,
+        "p20": 3.6,
+        "p80": 4.32
+      },
+      "jonghap": {
+        "n": 14,
+        "min": 3.9,
+        "max": 5.2,
+        "median": 4.55,
+        "p20": 4.46,
+        "p80": 5.0
+      },
+      "suneung_choejeo": null,
+      "note": null,
+      "gyogwa_note": null,
+      "jonghap_note": null
     }
   }
 }

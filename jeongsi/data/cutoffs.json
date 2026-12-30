@@ -2092,6 +2092,78 @@
       "name": "예원예술대학교",
       "pct70": null,
       "note": "대학이 어디가에 전년도 입시결과를 입력하지 않음"
+    },
+    "konkuk-glocal": {
+      "name": "건국대학교 글로컬캠퍼스",
+      "pct70": {
+        "n": 24,
+        "min": 84.0,
+        "max": 100.0,
+        "median": 92.5,
+        "p20": 89.6,
+        "p80": 98.0
+      },
+      "note": null
+    },
+    "korea-sejong": {
+      "name": "고려대학교 세종캠퍼스",
+      "pct70": {
+        "n": 34,
+        "min": 59.0,
+        "max": 95.0,
+        "median": 68.0,
+        "p20": 63.0,
+        "p80": 72.8
+      },
+      "note": null
+    },
+    "dongguk-wise": {
+      "name": "동국대학교 WISE캠퍼스",
+      "pct70": {
+        "n": 34,
+        "min": 49.0,
+        "max": 98.0,
+        "median": 58.0,
+        "p20": 52.0,
+        "p80": 61.4
+      },
+      "note": null
+    },
+    "yonsei-mirae": {
+      "name": "연세대학교 미래캠퍼스",
+      "pct70": {
+        "n": 15,
+        "min": 63.0,
+        "max": 98.0,
+        "median": 75.0,
+        "p20": 66.8,
+        "p80": 84.2
+      },
+      "note": null
+    },
+    "hanyang-erica": {
+      "name": "한양대학교 ERICA",
+      "pct70": {
+        "n": 35,
+        "min": 56.0,
+        "max": 97.0,
+        "median": 82.0,
+        "p20": 81.0,
+        "p80": 83.0
+      },
+      "note": null
+    },
+    "hongik-sejong": {
+      "name": "홍익대학교 세종캠퍼스",
+      "pct70": {
+        "n": 16,
+        "min": 35.0,
+        "max": 75.0,
+        "median": 69.0,
+        "p20": 65.0,
+        "p80": 71.0
+      },
+      "note": null
     }
   }
 }
