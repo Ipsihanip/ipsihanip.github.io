@@ -578,7 +578,7 @@ def build_hub(suneung, unis):
                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": by_id[uid]["name"],
                                       "url": "%s/suneung/%s.html" % (BASE, uid)} for i, uid in enumerate(uids)]}
     web_ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "2027 수시 수능최저학력기준 대학별 정리",
-              "url": BASE + "/suneung.html", "inLanguage": "ko", "dateModified": TODAY,
+              "url": BASE + "/suneung.html", "inLanguage": "ko", "dateModified": DATA_DATE,
               "description": "2027학년도 수시모집 대학별 수능최저학력기준(학생부교과·학생부종합·논술·실기)과 수능최저 조합 계산기.",
               "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": BASE + "/"}}
     crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -619,14 +619,14 @@ def build_hub(suneung, unis):
   <section class="card" id="more">
     <h2>함께 보면 좋은 페이지</h2>
     <div class="cta">
-      <a class="btn primary" href="/susi/">전체 196개 대학 수시모집요강 보기</a>
+      <a class="btn primary" href="/susi/">전체 {n_all}개 대학 수시모집요강 보기</a>
       <a class="btn" href="/susi/?track=gyogwa">수시한입에서 내신으로 대학 추리기</a>
       <a class="btn" href="/jeongsi/schedule.html">2027 정시 원서접수 일정</a>
     </div>
   </section>
 
   <p class="disc">{disc}</p>
-""".format(n_uni=len(uids), table=table, faq_html=faq_html, today=DATA_DATE,
+""".format(n_uni=len(uids), n_all=len(unis), table=table, faq_html=faq_html, today=DATA_DATE,
            disc=esc("이 페이지는 대입정보포털 ‘어디가’ 2027학년도 전형평가기준 「전형별 주요사항」과 각 대학 2027 수시모집요강 공지를 정리한 참고용 자료입니다. 전형·모집단위·계열별로 기준이 다르며, 탐구 반영 과목 수·영어 감점·한국사 조건은 표시하지 못했으니 최종 확인은 해당 대학 입학처 모집요강 원문에서 하세요. 합격을 보장하지 않습니다."))
     body = body.replace("[CALC]", CALC_HTML)
 
@@ -686,7 +686,7 @@ def summary_sentence(name, d):
     return "; ".join(parts) if parts else "공시된 수능최저 정보가 없습니다"
 
 
-def build_uni(uid, name, d, unis_count=196):
+def build_uni(uid, name, d, unis_count=None):
     blocks = "".join(kind_block_html(kind, d.get(kind)) for kind in KINDS)
     # JSON-LD FAQ (facts only)
     faqs = []
@@ -723,7 +723,7 @@ def build_uni(uid, name, d, unis_count=196):
               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
     web_ld = {"@context": "https://schema.org", "@type": "WebPage",
               "name": "%s 2027 수시 수능최저학력기준" % name, "url": "%s/suneung/%s.html" % (BASE, uid),
-              "inLanguage": "ko", "dateModified": TODAY,
+              "inLanguage": "ko", "dateModified": DATA_DATE,
               "about": {"@type": "CollegeOrUniversity", "name": name},
               "description": "%s 2027학년도 수시모집 전형 유형별 수능최저학력기준 정리와 조합 계산기." % name,
               "isPartOf": {"@type": "WebSite", "name": "수시한입", "url": BASE + "/"}}

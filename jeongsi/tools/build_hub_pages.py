@@ -552,7 +552,7 @@ def build_schedule(unis):
 
     web_ld = {"@context": "https://schema.org", "@type": "WebPage",
               "name": "2027 정시 원서접수 일정·마감 시간", "url": BASE + "/schedule.html",
-              "description": "2027학년도 정시모집 원서접수 시작일·마감일·마감 시각을 197개 대학 기준으로 정리한 표.",
+              "description": "2027학년도 정시모집 원서접수 시작일·마감일·마감 시각을 %d개 대학 기준으로 정리한 표." % len(unis),
               "inLanguage": "ko", "dateModified": DATA_DATE,
               "isPartOf": {"@type": "WebSite", "name": "정시한입", "url": BASE + "/"}}
     crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -565,7 +565,7 @@ def build_schedule(unis):
   <div class="hero-band">
   <p class="crumb"><a href="/">입시한입</a> <span>›</span> <a href="/jeongsi/">정시한입</a> <span>›</span> <span>2027 정시 원서접수 일정</span></p>
   <h1>2027 정시 원서접수 일정·마감 시간</h1>
-  <p class="sub">197개 대학 2027 정시모집요강 정리 기준 · 1월 4일(월) 시작 178곳 중 172곳은 1월 7일(목), 6곳은 1월 6일(수) 마감</p>
+  <p class="sub">{nuniv}개 대학 2027 정시모집요강 정리 기준 · 1월 4일(월) 시작 {n_start4}곳 중 {n_start4_end7}곳은 1월 7일(목), {n_start4_end6}곳은 1월 6일(수) 마감</p>
 
   <div class="hero-box" id="dday-box" data-start="2027-01-04T09:00:00+09:00" data-end="2027-01-07T23:59:00+09:00"><span id="dday-status">⏰ 2027 정시 원서접수</span> <b>2027.1.4(월) ~ 1.7(목)</b> · 자료 기준일 {today} · <span id="dday-text"><b>{dday}</b></span></div>
   <p class="note" style="margin:0 0 10px">자료 기준: 2027학년도 정시모집요강·각 대학 입학처 원서접수 공지(자료 기준일 {today}) · D-day는 지금 보고 있는 날짜(오늘)를 기준으로 자동 계산됩니다.</p>
@@ -625,7 +625,7 @@ def build_schedule(unis):
     <h2>함께 보면 좋은 페이지</h2>
     <div class="cta">
       <a class="btn primary" href="/jeongsi/score-85.html">🎯 백분위 85로 갈 수 있는 대학</a>
-      <a class="btn ghost" href="/jeongsi/">전체 197개 대학 정시모집요강</a>
+      <a class="btn ghost" href="/jeongsi/">전체 {nuniv}개 대학 정시모집요강</a>
       <a class="btn ghost" href="/susi/">수시한입 (2027 수시모집요강)</a>
     </div>
     <p class="note">내 백분위를 넣으면 대학별 안정·적정·소신을 바로 계산해 주는 계산기는 <a href="/jeongsi/">정시한입 메인</a>에 있습니다.</p>
@@ -654,15 +654,16 @@ def build_schedule(unis):
   }})();
   </script>
 """.format(today=DATA_DATE, dday=dday, n_start4=len(start4), n_start5=len(start5), n_end6=len(end6), n_end7=len(end7),
-           n_start4_end7=n_start4_end7, n_start4_end6=n_start4_end6,
+           n_start4_end7=n_start4_end7, n_start4_end6=n_start4_end6, nuniv=len(unis),
            end6_html=end6_html, tbl_start4=sched_table(start4, "1월 4일(월) 시작 대학 %d곳 — 마감이 빠른 순 정렬 (1.6 마감 %d곳 · 1.7 마감 %d곳)" % (len(start4), n_start4_end6, n_start4_end7)),
            tbl_start5=sched_table(start5, "1월 5일(화) 시작 대학"),
            notime_html=notime_html, n_notime=len(no_time), missing_html=missing_html, n_missing=len(missing),
            faq_html=faq_html, disc=esc(DISCLAIMER))
 
     title = "2027 정시 원서접수 일정·마감 시간 총정리 (1월 4일~7일) | 정시한입"
-    desc = ("2027학년도 정시모집 원서접수는 178곳이 1월 4일(월)에 시작합니다 — 이 중 172곳은 1월 7일(목), 6곳은 1월 6일(수) 마감합니다. "
-            "1월 6일(수) 먼저 마감하는 6곳(서울대·연세대·고려대·서울시립대·이화여대·단국대)과 대학별 마감 시각을 표로 정리했습니다.")
+    desc = ("2027학년도 정시모집 원서접수는 %d곳이 1월 4일(월)에 시작합니다 — 이 중 %d곳은 1월 7일(목), %d곳은 1월 6일(수) 마감합니다. "
+            "1월 6일(수) 먼저 마감하는 %d곳(서울대·연세대·고려대·서울시립대·이화여대·단국대)과 대학별 마감 시각을 표로 정리했습니다."
+            % (len(start4), n_start4_end7, n_start4_end6, len(end6)))
     html = shell(title, desc, "schedule.html", body, [web_ld, crumb_ld, faq_ld, item_list])
     with open(os.path.join(ROOT, "schedule.html"), "w", encoding="utf-8") as f:
         f.write(html)
@@ -854,14 +855,14 @@ def build_score(N, unis, cuts, depts):
   <section class="card">
     <h2>다른 백분위로 보기</h2>
     <div class="chips">{chips2}</div>
-    <p class="note"><a href="/jeongsi/">전체 197개 대학 2027 정시모집요강 보기</a> · <a href="/jeongsi/schedule.html">2027 정시 원서접수 일정·마감 시간</a> · <a href="/susi/">수시한입</a></p>
+    <p class="note"><a href="/jeongsi/">전체 {nuniv}개 대학 2027 정시모집요강 보기</a> · <a href="/jeongsi/schedule.html">2027 정시 원서접수 일정·마감 시간</a> · <a href="/susi/">수시한입</a></p>
   </section>
 
   <p class="disc">{disc}</p>
 """.format(N=N, ro=ro(N), chips=chips, chips2=chips, n_stable=len(bands["안정"]), n_fit=len(bands["적정"]),
            n_bold=len(bands["소신"]), n_hard=len(bands["어려움"]), n_none=len(bands["미공개"]),
            band_cards=band_cards, hard_card=hard_card, none_card=none_card, faq_html=faq_html,
-           disc=esc(DISCLAIMER))
+           nuniv=len(unis), disc=esc(DISCLAIMER))
 
     title = "백분위 %d%s 갈 수 있는 대학 (2026 정시 70%% 컷 기준) | 정시한입" % (N, ro(N))
     desc = ("2026학년도 정시 70%% 컷 기준으로 평균 백분위 %d는 안정 %d곳·적정 %d곳·소신 %d곳·어려움 %d곳으로 나뉩니다. "

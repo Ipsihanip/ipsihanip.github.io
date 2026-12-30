@@ -1260,7 +1260,7 @@
     note.id = "uparam-note";
     note.className = "uparam-note";
     note.innerHTML = '🔎 <b>' + esc(u.name) + '</b> 카드로 바로 이동했어요. 학과 목록은 카드 안에서 펼쳐 볼 수 있어요.' +
-      '<button type="button" id="uparam-clear">전체 196개 대학 보기</button>';
+      '<button type="button" id="uparam-clear">전체 ' + state.items.length + '개 대학 보기</button>';
     var countRow = countEl.closest(".count-row") || countEl;
     countRow.parentNode.insertBefore(note, countRow);
     note.querySelector("#uparam-clear").addEventListener("click", function () {

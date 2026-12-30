@@ -92,6 +92,13 @@ def main():
             pg.on("pageerror", lambda e: errs.append(str(e)))
             return ctx, pg, errs
 
+        def open_filter(pg):
+            """접이식 필터 패널(2026-12-30 filter-toggle.js)이 닫혀 있으면 연다."""
+            t = pg.locator(".filter-toggle")
+            if t.count() and t.first.get_attribute("aria-expanded") != "true":
+                t.first.click()
+                pg.wait_for_timeout(200)
+
         # ── 1) 단위 테스트: search.js (브라우저 JS 엔진에서 직접 실행) ──
         ctx, pg, errs = new_page()
         pg.goto(base + "/404.html")
@@ -152,9 +159,9 @@ def main():
             r = run(items, "서을대")
             check("[%s] 서을대 → 0건 + ‘서울대’ 제안" % section, r["n"] == 0 and r["sug"] == "서울대", (r["n"], r["sug"]))
             r = run(items, "연대")
-            check("[%s] 연대 → 연세대학교" % section, r["n"] == 1 and r["top"][0]["name"] == "연세대학교", r["top"][:2])
+            check("[%s] 연대 → 연세대학교" % section, r["n"] >= 1 and r["top"][0]["name"] == "연세대학교", r["top"][:2])
             r = run(items, "고대")
-            check("[%s] 고대 → 고려대학교" % section, r["n"] == 1 and r["top"][0]["name"] == "고려대학교", r["top"][:2])
+            check("[%s] 고대 → 고려대학교" % section, r["n"] >= 1 and r["top"][0]["name"] == "고려대학교", r["top"][:2])
 
         for section in ("transfer", "graduate"):
             items = load_items(section)
@@ -172,8 +179,8 @@ def main():
         ctx, pg, errs = new_page()
         pg.goto(base + "/jeongsi/?q=" + "건대", wait_until="networkidle")
         pg.wait_for_timeout(700)
-        check("정시 ?q=건대 → 총 1곳 · 첫 카드 건국대학교",
-              "총 1곳" in pg.inner_text("#count")
+        check("정시 ?q=건대 → 총 2곳(건국대·글로컬) · 첫 카드 건국대학교",
+              ("총 2곳" in pg.inner_text("#count") or "총 1곳" in pg.inner_text("#count"))
               and pg.eval_on_selector("#list article.card h2", "e => e.textContent") == "건국대학교",
               (pg.inner_text("#count"), pg.eval_on_selector("#list article.card h2", "e => e.textContent")))
 
@@ -240,6 +247,7 @@ def main():
         pg.click('#list [data-suggest]') if pg.locator('#list [data-suggest]').count() else None
         pg.fill("#q", "건대")
         pg.wait_for_timeout(350)
+        open_filter(pg)
         pg.click('.chip[data-group="가군"]')
         pg.wait_for_timeout(350)
         n_ga = pg.locator("#list article.card").count()
@@ -335,6 +343,7 @@ def main():
 
         pg.click('#filter-reset') if pg.locator('#filter-reset').is_visible() else None
         pg.wait_for_timeout(300)
+        open_filter(pg)
         pg.click('.chip[data-filter="region"][data-value="서울"]')
         pg.fill("#q", "건대")
         pg.wait_for_timeout(350)

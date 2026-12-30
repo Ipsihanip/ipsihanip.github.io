@@ -121,20 +121,35 @@ def main():
         except Exception as e:
             check("GET /%s → 200" % p, False, e)
 
-    # ── 4) 정시 일정 페이지 건수 일치 ──
+    # ── 4) 정시 일정 페이지 건수 일치 (데이터에서 계산) ──
+    _jd = json.loads(read("jeongsi/data/universities.json"))
+    _jupd = _jd["updated"]
+    _dotted = _jupd.replace("-", ".")
+    import importlib.util as _ilu
+    _spec = _ilu.spec_from_file_location("bhp", os.path.join(ROOT, "jeongsi", "tools", "build_hub_pages.py"))
+    _bhp = _ilu.module_from_spec(_spec)
+    _spec.loader.exec_module(_bhp)
+    _ps = [(u, _bhp.parse_schedule(u.get("schedule"))) for u in _jd["universities"]]
+    _st = [(u, ps) for u, ps in _ps if ps]
+    _s4 = [(u, ps) for u, ps in _st if ps[0][:2] == (1, 4)]
+    _e6 = [(u, ps) for u, ps in _st if ps[1][:2] == (1, 6)]
+    _s4e7 = sum(1 for u, ps in _s4 if ps[1][:2] == (1, 7))
+    _n_start4 = len(_s4)
+    _n_end6 = len(_e6)
     sch = read("jeongsi/schedule.html")
-    check("일정: ‘1월 4일(월) 시작 대학 178곳’ 제목 + 172/6 분리 표기",
-          "1월 4일(월) 시작 대학 178곳" in sch and "172곳" in sch and "1월 6일(수)에 먼저 마감" in sch
+    check("일정: ‘1월 4일(월) 시작 대학 %d곳’ 제목 + %d/%d 분리 표기" % (_n_start4, _s4e7, _n_end6),
+          ("1월 4일(월) 시작 대학 %d곳" % _n_start4) in sch and ("%d곳" % _s4e7) in sch and "1월 6일(수)에 먼저 마감" in sch
           and "1월 4일(월) 시작 · 1월 7일(목) 마감 대학" not in sch)
     s4 = sch.split('id="start4"')[1].split("</section>")[0]
     rows4 = re.findall(r'<tr><td class="uni">.*?</tr>', s4, re.S)
     n_rows = len(rows4)
     n_end6_in_table = sum(1 for r in rows4 if "1.6(수)" in r)
-    check("일정 표 건수: start4 178행 · 그중 1.6 마감 6행", n_rows == 178 and n_end6_in_table == 6, (n_rows, n_end6_in_table))
+    check("일정 표 건수: start4 %d행 · 그중 1.6 마감 %d행" % (_n_start4, _n_end6),
+          n_rows == _n_start4 and n_end6_in_table == _n_end6, (n_rows, n_end6_in_table))
     end6_block = sch.split('id="end6"')[1].split("</section>")[0] if 'id="end6"' in sch else ""
-    check("일정 1.6 마감 6곳 목록 = 6항목", end6_block.count("<li>") == 6, end6_block.count("<li>"))
+    check("일정 1.6 마감 %d곳 목록 = %d항목" % (_n_end6, _n_end6), end6_block.count("<li>") == _n_end6, end6_block.count("<li>"))
     check("일정 기준일 분리: ‘자료 기준일’ 고정 표시 + D-day는 오늘 기준",
-          "자료 기준일 2026-12-29" in sch and "오늘(\" + kst(now)" in sch and "D-day는 지금 보고 있는 날짜(오늘)를 기준으로 자동 계산" in sch)
+          ("자료 기준일 " + _jupd) in sch and "오늘(\" + kst(now)" in sch and "D-day는 지금 보고 있는 날짜(오늘)를 기준으로 자동 계산" in sch)
 
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--no-sandbox"])
@@ -230,7 +245,7 @@ def main():
         ctx, pg, errs = new_page(390, 844, True)
         pg.goto(base + "/jeongsi/", wait_until="networkidle")
         pg.wait_for_timeout(600)
-        check("정시 기준일 = 데이터 갱신일(2026.12.29) 표시", pg.inner_text("#stat-updated").strip() == "2026.12.29",
+        check("정시 기준일 = 데이터 갱신일(%s) 표시" % _dotted, pg.inner_text("#stat-updated").strip() == _dotted,
               pg.inner_text("#stat-updated"))
         pg.fill("#korean-score", "150")
         pg.wait_for_timeout(350)

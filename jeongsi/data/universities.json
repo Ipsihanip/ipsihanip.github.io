@@ -210,7 +210,7 @@
    "noticeUrl": "https://goerica.hanyang.ac.kr/admission/html/counsel/all_notice_view.asp?idx=2343",
    "pdfUrl": "https://goerica.hanyang.ac.kr/common/download.File.asp?strRealFileName=/upload/BBS0004/20260831170431DN3KET.PDF&strFileName=%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+ERICA+2027%ED%95%99%EB%85%84%EB%8F%84+%EC%A0%95%EC%8B%9C+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%2Epdf",
    "shortsUrl": "https://youtube.com/shorts/ka9HDEFdZIA",
-   "region": "경기",
+   "region": "수도권",
    "updated": "2026-12-07"
   },
   {
@@ -756,7 +756,7 @@
    "id": "mju",
    "name": "명지대학교",
    "campus": "인문(서울)·자연(용인)캠퍼스",
-   "region": "서울·경기",
+   "region": "서울",
    "group": [
     "가군",
     "나군",
@@ -774,7 +774,7 @@
    "id": "smu",
    "name": "상명대학교",
    "campus": "서울(종로)·천안캠퍼스",
-   "region": "서울·충남",
+   "region": "서울",
    "group": [
     "가군",
     "나군"

@@ -774,7 +774,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
   <section class="card">
     <h2>같은 지역 다른 대학</h2>
     <div class="others">{others}</div>
-    <p class="note"><a class="more-link" href="{base}/">전체 196개 대학 {modelabel}모집요강 보기 →</a></p>
+    <p class="note"><a class="more-link" href="{base}/">전체 {nuniv}개 대학 {modelabel}모집요강 보기 →</a></p>
   </section>
 
   <p class="disc">{disc}</p>
@@ -879,6 +879,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
         cutline=cutline, table=table_html, extra=extra_section, links=links_html,
         others=others_html, disc=esc(DISCLAIMER), today=today,
         deptn=dept_n, trackn=track_n, icon1=icon1, icon2=icon2,
+        nuniv=len(all_unis),
     )
 
 

@@ -120,6 +120,13 @@ def main():
             pg.on("pageerror", lambda e: errs.append(str(e)))
             return ctx, pg, errs
 
+        def open_filter(pg):
+            """접이식 필터 패널(2026-12-30 filter-toggle.js)이 닫혀 있으면 연다."""
+            t = pg.locator(".filter-toggle")
+            if t.count() and t.first.get_attribute("aria-expanded") != "true":
+                t.first.click()
+                pg.wait_for_timeout(200)
+
         PROBE = """() => {
           const d = document.documentElement;
           function clipped(el) {
@@ -288,6 +295,7 @@ def main():
         pg.wait_for_timeout(250)
         check("편입 초기화 → %d개 대학" % len(_tr), pg.locator("#compare-table tbody tr:visible").count() == len(_tr)
               and pg.input_value("#q") == "", pg.locator("#compare-table tbody tr:visible").count())
+        open_filter(pg)
         pg.click('.chip[data-filter="region"][data-value="서울"]')
         pg.wait_for_timeout(250)
         check("편입 지역=서울 필터 %d개·URL 반영" % _seoul,
@@ -332,6 +340,7 @@ def main():
         pg.wait_for_timeout(250)
         check("대학원 초기화 → %d개 대학" % len(_gr), pg.locator("#compare-table tbody tr:visible").count() == len(_gr),
               pg.locator("#compare-table tbody tr:visible").count())
+        open_filter(pg)
         pg.click('.chip[data-filter="term"][data-value="extra"]')
         pg.wait_for_timeout(250)
         n_ex = pg.locator("#compare-table tbody tr:visible").count()
