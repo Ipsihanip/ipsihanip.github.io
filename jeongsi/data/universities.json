@@ -3199,18 +3199,19 @@
   {
    "id": "hanshin",
    "name": "한신대학교",
-   "campus": "경기 오산캠퍼스",
+   "campus": "경기 오산캠퍼스(오산시 한신대길 137 · 양산동 · 우 18101) · 서울캠퍼스는 신학대학원(강북구 인수봉로 159)",
    "group": [
     "가군",
     "다군"
    ],
-   "quota": "정시 120명 · 2027학년도 총 1,256명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 110 · 실기 10 | 가군·다군 분할모집",
-   "noticeUrl": "https://ent.hs.ac.kr/ipsi/main/main.asp",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 120명 (수시 이월 전) = 일반학생 110명(가 56 · 다 54) + 체육실기 10명(가 · 특수체육학) · 나군 미운영",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 (입학안내 홈페이지 · 진학어플라이)",
+   "summary": "수능 100%(일반) · 특수체육학 실기 55%+수능 45% | 우수영역 50+30+20 백분위 · 영어 변환백분위 100~40 · 한국사 가산 최고 10점 | 수능최저 미적용 · 교차지원 가능",
+   "noticeUrl": "https://ent.hs.ac.kr/ipsi/pages/?p=17&b=B_1_1&bn=22932&m=read",
+   "pdfUrl": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=904",
+   "shortsUrl": "https://youtube.com/shorts/DRpBiptCG-4",
+   "region": "수도권",
+   "updated": "2026-12-30"
   },
   {
    "id": "hnth",
