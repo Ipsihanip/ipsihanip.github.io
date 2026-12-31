@@ -1,0 +1,387 @@
+/* ─────────────────────────────────────────────────────────────
+   입시한입 AI 입시 상담 위젯 스타일 — ai-counsel.css
+   · 미니멀리즘 · 섹션 시그니처 컬러(var(--aic)) 자동 대응
+     정시 #1D4ED8 · 수시 #B45309 · 편입 #0F766E · 대학원 #5B21B6
+   · 라이트/다크 모드 대응 · 모바일 390×844 하단 탭바 위 배치 · PC 1440 우하단 패널
+   · ai-counsel.js 가 AI_COUNSEL_ENDPOINT 를 채운 경우에만 html.aic-on 이 붙는다.
+   ───────────────────────────────────────────────────────────── */
+:root{
+  --aic: #1D4ED8;
+  --aic-ink-light: #1D4ED8;
+  --aic-ink-dark: #60A5FA;
+  --aic-tab-h: 0px;   /* JS가 모바일 하단 탭바(.m-nav) 높이를 실측해 넣는다 */
+  --aic-fab-b: 18px;  /* 플로팅 버튼 bottom (JS 실측) */
+  --aic-top-b: 66px;  /* 'TOP' 버튼을 플로팅 버튼 위로 올린다 */
+}
+
+/* ── 플로팅 버튼 ─────────────────────────────────────────── */
+.aic-fab{
+  position: fixed;
+  right: 14px;
+  bottom: var(--aic-fab-b, 18px);
+  z-index: 46;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding: 0 14px 0 11px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--aic);
+  color: #FFFFFF;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -.1px;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--aic) 36%, transparent), 0 2px 6px rgba(15, 23, 42, .18);
+  transition: transform .12s ease, box-shadow .12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.aic-fab svg{width: 16px; height: 16px; display: block; flex: none}
+.aic-fab:hover{transform: translateY(-1px)}
+.aic-fab:active{transform: scale(.97)}
+.aic-fab:focus-visible{outline: 2px solid var(--aic-ink); outline-offset: 2px}
+.aic-fab[aria-expanded="true"]{display: none}
+
+/* 위젯이 켜지면 기존 'TOP' 버튼은 플로팅 버튼 위로 비켜 준다 */
+html.aic-on .to-top{bottom: var(--aic-top-b, 110px)}
+
+@media (min-width: 701px){
+  .aic-fab{right: 22px}
+}
+
+html[data-theme="dark"] .aic-fab{
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .45), 0 2px 6px rgba(0, 0, 0, .3);
+}
+
+/* ── 배경(딤) ────────────────────────────────────────────── */
+.aic-backdrop{
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  background: rgba(2, 6, 23, .46);
+  -webkit-tap-highlight-color: transparent;
+}
+html[data-theme="dark"] .aic-backdrop{background: rgba(2, 6, 23, .62)}
+
+/* ── 패널 (모바일: 하단 시트 / PC: 우하단 패널) ──────────── */
+.aic-panel{
+  --aic-panel-bg: #FFFFFF;
+  --aic-text: #0F172A;
+  --aic-body: #334155;
+  --aic-muted: #64748B;
+  --aic-line: rgba(15, 23, 42, .10);
+  --aic-soft: #F1F5F9;
+  --aic-soft-2: #F8FAFC;
+  --aic-ink: var(--aic-ink-light, #1D4ED8);
+  --aic-warn-fg: #92400E;
+  --aic-warn-bg: rgba(245, 158, 11, .12);
+  --aic-warn-line: rgba(180, 83, 9, .30);
+  --aic-err-fg: #991B1B;
+  --aic-err-bg: rgba(220, 38, 38, .07);
+  --aic-shadow: 0 24px 60px rgba(15, 23, 42, .24), 0 4px 14px rgba(15, 23, 42, .10);
+
+  position: fixed;
+  left: 8px;
+  right: 8px;
+  bottom: calc(var(--aic-tab-h, 0px) + 8px);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  height: min(620px, calc(100dvh - var(--aic-tab-h, 0px) - 24px));
+  max-height: calc(100dvh - var(--aic-tab-h, 0px) - 24px);
+  background: var(--aic-panel-bg);
+  color: var(--aic-text);
+  border: 1px solid var(--aic-line);
+  border-radius: 22px;
+  box-shadow: var(--aic-shadow);
+  overflow: hidden;
+  font-family: inherit;
+  text-align: left;
+  line-height: 1.5;
+  word-break: keep-all;
+  animation: aic-rise .18s ease-out;
+}
+html[data-theme="dark"] .aic-panel{
+  --aic-panel-bg: #131C36;
+  --aic-text: #EEF3FF;
+  --aic-body: #C3D0E8;
+  --aic-muted: #94A5C4;
+  --aic-line: rgba(255, 255, 255, .12);
+  --aic-soft: rgba(255, 255, 255, .07);
+  --aic-soft-2: rgba(255, 255, 255, .05);
+  --aic-ink: var(--aic-ink-dark, #60A5FA);
+  --aic-warn-fg: #FCD34D;
+  --aic-warn-bg: rgba(245, 158, 11, .14);
+  --aic-warn-line: rgba(251, 191, 36, .34);
+  --aic-err-fg: #FCA5A5;
+  --aic-err-bg: rgba(248, 113, 113, .12);
+  --aic-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 4px 14px rgba(0, 0, 0, .35);
+}
+.aic-panel[hidden],
+.aic-backdrop[hidden]{display: none !important}
+
+@keyframes aic-rise{
+  from{opacity: 0; transform: translateY(10px)}
+  to{opacity: 1; transform: translateY(0)}
+}
+@media (prefers-reduced-motion: reduce){
+  .aic-panel{animation: none}
+  .aic-fab{transition: none}
+}
+
+@media (min-width: 701px){
+  .aic-panel{
+    left: auto;
+    right: 22px;
+    bottom: 22px;
+    width: 400px;
+    max-width: calc(100vw - 44px);
+    height: min(640px, calc(100dvh - 44px));
+    max-height: calc(100dvh - 44px);
+    border-radius: 20px;
+  }
+}
+
+/* ── 헤더 ─────────────────────────────────────────────────── */
+.aic-head{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px 8px;
+  flex: none;
+}
+.aic-brand{display: flex; align-items: center; gap: 9px; min-width: 0}
+.aic-badge{
+  width: 30px; height: 30px; flex: none;
+  display: grid; place-items: center;
+  border-radius: 10px;
+  background: var(--aic);
+  color: #FFFFFF;
+  font-size: 14px; line-height: 1;
+}
+.aic-titles{min-width: 0}
+.aic-title{margin: 0; font-size: 15px; font-weight: 800; letter-spacing: -.3px; color: var(--aic-text); line-height: 1.3}
+.aic-sub{margin: 1px 0 0; font-size: 11px; font-weight: 600; color: var(--aic-muted); line-height: 1.35}
+.aic-x{
+  width: 32px; height: 32px; flex: none;
+  display: grid; place-items: center;
+  border: 1px solid var(--aic-line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--aic-muted);
+  font: inherit; font-size: 13px; line-height: 1;
+  cursor: pointer;
+}
+.aic-x:hover{background: var(--aic-soft); color: var(--aic-text)}
+.aic-x:focus-visible{outline: 2px solid var(--aic-ink); outline-offset: 2px}
+
+/* ── 남은 횟수 · 화면 정보 ───────────────────────────────── */
+.aic-status{
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 0 14px 8px;
+  flex: none;
+  font-size: 12px;
+  color: var(--aic-muted);
+}
+.aic-left b{color: var(--aic-ink); font-weight: 800}
+.aic-warn{
+  flex: none;
+  font-size: 11px; font-weight: 700;
+  color: var(--aic-warn-fg);
+  background: var(--aic-warn-bg);
+  border: 1px solid var(--aic-warn-line);
+  border-radius: 999px;
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+.aic-ctx{
+  margin: 0 14px 8px;
+  padding: 6px 9px;
+  flex: none;
+  border-radius: 10px;
+  background: var(--aic-soft);
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--aic-body);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.aic-ctx b{color: var(--aic-ink); font-weight: 700}
+
+/* ── 대화 영역 ───────────────────────────────────────────── */
+.aic-msgs{
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 14px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scrollbar-width: thin;
+}
+.aic-msg{
+  max-width: 88%;
+  padding: 9px 12px;
+  border-radius: 16px;
+  font-size: 13.5px;
+  line-height: 1.62;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.aic-msg.aic-user{
+  align-self: flex-end;
+  background: var(--aic);
+  color: #FFFFFF;
+  border-bottom-right-radius: 5px;
+  white-space: pre-wrap;
+}
+.aic-msg.aic-model{
+  align-self: flex-start;
+  background: var(--aic-soft);
+  color: var(--aic-text);
+  border-bottom-left-radius: 5px;
+}
+.aic-msg.aic-model .aic-p{margin: 0 0 5px}
+.aic-msg.aic-model .aic-p:last-child{margin-bottom: 0}
+.aic-msg.aic-model .aic-ul{margin: 3px 0 5px; padding-left: 17px}
+.aic-msg.aic-model .aic-ul:last-child{margin-bottom: 0}
+.aic-msg.aic-model li{margin: 2px 0}
+.aic-msg.aic-model strong{font-weight: 800; color: var(--aic-text)}
+.aic-msg.aic-err{
+  align-self: stretch;
+  max-width: 100%;
+  background: var(--aic-err-bg);
+  color: var(--aic-err-fg);
+  font-size: 12.5px;
+  border-bottom-left-radius: 16px;
+}
+.aic-typing{color: var(--aic-muted)}
+.aic-typing::after{
+  content: "";
+  display: inline-block;
+  width: 1.2em;
+  text-align: left;
+  animation: aic-dots 1.2s steps(4, end) infinite;
+}
+@keyframes aic-dots{
+  0%{content: ""}
+  25%{content: "."}
+  50%{content: ".."}
+  75%{content: "..."}
+}
+@media (prefers-reduced-motion: reduce){
+  .aic-typing::after{animation: none; content: "…"}
+}
+
+/* ── 빠른 질문 칩 ────────────────────────────────────────── */
+.aic-chips{
+  flex: none;
+  display: flex;
+  gap: 6px;
+  padding: 6px 14px 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.aic-chips::-webkit-scrollbar{display: none}
+.aic-chip{
+  flex: none;
+  max-width: 230px;
+  padding: 7px 11px;
+  border: 1px solid color-mix(in srgb, var(--aic) 26%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--aic) 7%, transparent);
+  color: var(--aic-ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.aic-chip:hover{background: color-mix(in srgb, var(--aic) 13%, transparent)}
+.aic-chip:disabled{opacity: .45; cursor: not-allowed}
+.aic-chip:focus-visible{outline: 2px solid var(--aic-ink); outline-offset: 1px}
+
+/* ── 입력 ─────────────────────────────────────────────────── */
+.aic-form{
+  flex: none;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 0 12px 8px;
+  margin: 0;
+  border-top: 0;
+}
+.aic-input{
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+  resize: none;
+  border: 1px solid var(--aic-line);
+  border-radius: 14px;
+  background: var(--aic-soft-2);
+  color: var(--aic-text);
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.45;
+  max-height: 110px;
+  outline: none;
+  box-shadow: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.aic-input::placeholder{color: var(--aic-muted); opacity: .9}
+.aic-input:focus{
+  border-color: var(--aic-ink);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--aic) 16%, transparent);
+}
+.aic-input:disabled{opacity: .6}
+.aic-send{
+  flex: none;
+  height: 42px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--aic);
+  color: #FFFFFF;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+}
+.aic-send:disabled{opacity: .45; cursor: not-allowed}
+.aic-send:focus-visible{outline: 2px solid var(--aic-ink); outline-offset: 2px}
+
+.aic-note{
+  flex: none;
+  margin: 0;
+  padding: 0 14px 10px;
+  font-size: 10.5px;
+  line-height: 1.55;
+  color: var(--aic-muted);
+  word-break: keep-all;
+}
+
+.aic-sr{
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
