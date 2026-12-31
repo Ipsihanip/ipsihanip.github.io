@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>한국성서대학교 2027 정시 모집요강 · 학과별 70% 컷 | 정시한입</title>
 <meta name="description" content="한국성서대학교 2027학년도 정시 모집요강 요약 — 모집군 다군, 정시 다군 정원 내 30명, 2026 정시 70% 컷 중위 72백분위(54~76). 학과(모집단위) 5곳의 전형·모집인원·70% 컷을 한 표에 정리했고, 내 수능 백분위로 소신·적정을 바로 계산할 수 있습니다. (정시한입)" />
-<meta name="theme-color" content="#1D4ED8" id="meta-theme" />
+<meta name="theme-color" content="#1D4ED8" id="meta-theme" data-theme-light="#1D4ED8" data-theme-dark="#12266B" />
 <link rel="canonical" href="https://ipsihanip.github.io/jeongsi/u/kbible.html" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -315,23 +316,7 @@ footer{border-top-color:var(--line)}
 <div class="toast" id="toast">링크를 복사했어요</div>
 <script>
 (function () {
-  var KEY = "hanip-theme";
-  var root = document.documentElement;
-  var btn = document.getElementById("theme-btn");
-  function apply(t) {
-    root.setAttribute("data-theme", t);
-    btn.textContent = t === "light" ? "🌙" : "☀";
-    var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", t === "dark" ? "#12266B" : "#1D4ED8");
-  }
-  var saved = null;
-  try { saved = localStorage.getItem(KEY); } catch (e) {}
-  apply(saved === "dark" ? "dark" : "light");
-  btn.addEventListener("click", function () {
-    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-    apply(next);
-    try { localStorage.setItem(KEY, next); } catch (e) {}
-  });
+  // 테마는 공통 /theme.js(ipsihanip_theme)가 <head>에서 적용하고 #theme-btn.theme 클릭을 처리한다.
   var toast = document.getElementById("toast");
   function showToast(msg) {
     toast.textContent = msg;

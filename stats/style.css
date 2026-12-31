@@ -262,3 +262,35 @@ header.top{
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
+
+/* ── 공통 테마(ipsihanip_theme) — 라이트 모드 (기본은 다크) ── */
+html[data-theme="light"]{
+  --navy-950:#F1F5F9;--navy-900:#F8FAFC;--navy-800:#FFFFFF;--navy-700:#E2E8F0;
+  --text:#0F172A;--muted:#475569;--faint:#64748B;
+  --line:rgba(15,23,42,.10);--line-soft:rgba(15,23,42,.07);--card:rgba(15,23,42,.03);
+  --jeong:#0369A1;--jeong-2:#0891B2;--jeong-deep:#0284C7;
+  --susi:#B45309;--susi-2:#D97706;--susi-soft:#92400E;--ok:#047857;
+}
+html[data-theme="light"] body{
+  background:radial-gradient(1000px 560px at 12% -220px, rgba(56,189,248,.10), transparent 68%),radial-gradient(900px 520px at 92% -160px, rgba(250,204,21,.10), transparent 66%),linear-gradient(180deg,#F8FAFC 0%,#F1F5F9 22%,#EEF2F7 100%);
+  background-color:#F8FAFC;
+}
+html[data-theme="light"] header.top{background:rgba(255,255,255,.84)}
+html[data-theme="light"] .top-meta{background:rgba(15,23,42,.03)}
+html[data-theme="light"] .brand .mark{background:linear-gradient(155deg,#E0F2FE,#F1F5F9)}
+html[data-theme="light"] .quick-link:hover{background:rgba(15,23,42,.05)}
+html[data-theme="light"] .kpi{background:linear-gradient(168deg,#FFFFFF,rgba(255,255,255,.72))}
+html[data-theme="light"] .yt-card,html[data-theme="light"] .web-card{background:linear-gradient(170deg,#FFFFFF,rgba(15,23,42,.02))}
+html[data-theme="light"] .yt-num,html[data-theme="light"] .panel,html[data-theme="light"] .vid,html[data-theme="light"] .vid-empty{background:rgba(15,23,42,.04)}
+html[data-theme="light"] .vid-bar,html[data-theme="light"] .src-bar{background:rgba(15,23,42,.08)}
+html[data-theme="light"] .rank{background:rgba(15,23,42,.03)}
+html[data-theme="light"] .rank:first-child{background:color-mix(in srgb,var(--accent) 12%,#fff)}
+html[data-theme="light"] .chart .grid-line{stroke:rgba(15,23,42,.10)}
+html[data-theme="light"] .chart .axis{fill:#64748B}
+html[data-theme="light"] .toast{background:rgba(255,255,255,.97);border-color:var(--line);box-shadow:0 10px 30px rgba(15,23,42,.14)}
+html[data-theme="light"] .yt-logo,html[data-theme="light"] .sch-badge{color:#fff}
+html[data-theme="light"] .pending-banner b{color:#0F172A}
+html[data-theme="light"] .badge-pending,html[data-theme="light"] .tag-pending{color:#475569}
+html[data-theme="light"] .badge-sample{color:#92400E}
+html[data-theme="light"] .tag-plan{color:#4338CA}
+html[data-theme="light"] .kpi[data-status="pending"] .kpi-value{color:#64748B}

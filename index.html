@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>입시한입 | 정시·수시·편입·대학원 2027 대입 정보 대문</title>
 <meta name="description" content="정시·수시·편입·대학원 입시 정보를 한 곳에서. 정시한입(202개 대학 2027 정시모집요강·원서접수 일정·백분위별 70% 컷), 수시한입(202개 대학 2027 수시모집요강·수능최저학력기준), 편입한입(29개 대학 2027 편입 모집요강 비교), 대학원한입(대학원 제도 개요·22개 대학 2027 전기 모집요강)." />
-<meta name="theme-color" content="#1D4ED8" id="meta-theme" />
+<meta name="theme-color" content="#1D4ED8" id="meta-theme" data-theme-light="#1D4ED8" data-theme-dark="#1E40AF" />
 <meta name="naver-site-verification" content="60ca68a90551baefe9fde7d2a1d3c920a00202d9" />
 <meta name="google-site-verification" content="K5O3iNskbZvtzXDSeTjzgDr_K2VghQI9bsNkbQ6hLq8" />
 <link rel="canonical" href="https://ipsihanip.github.io/" />
@@ -210,31 +211,6 @@
 </footer>
 
 <script>
-(function(){
-  var KEY='ipsihanip-theme';
-  var root=document.documentElement;
-  var meta=document.getElementById('meta-theme');
-  var COLOR={dark:'#1E40AF',light:'#1D4ED8'};
-  function apply(t){
-    root.setAttribute('data-theme',t);
-    if(meta) meta.setAttribute('content',COLOR[t]||COLOR.dark);
-    var btns=document.querySelectorAll('[data-theme-set]');
-    for(var i=0;i<btns.length;i++){
-      btns[i].setAttribute('aria-pressed',btns[i].getAttribute('data-theme-set')===t?'true':'false');
-    }
-  }
-  var saved=null;
-  try{ saved=localStorage.getItem(KEY); }catch(e){}
-  apply(saved==='dark'?'dark':'light');
-
-  document.addEventListener('click',function(ev){
-    var b=ev.target.closest?ev.target.closest('[data-theme-set]'):null;
-    if(!b) return;
-    var t=b.getAttribute('data-theme-set');
-    apply(t);
-    try{ localStorage.setItem(KEY,t); }catch(e){}
-  });
-})();
 (function(){
   var form=document.getElementById('home-search');
   if(!form) return;

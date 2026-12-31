@@ -297,21 +297,24 @@ input.invalid{border-color:#dc2626 !important;box-shadow:0 0 0 2px rgba(220,38,3
 """
 
 
-def shell(title, desc, path, body, jsonlds, extra_js=""):
+def shell(title, desc, path, body, jsonlds, extra_js="", counsel=False):
     url = "%s/%s" % (BASE, path)
     ogt = title.split(" | ")[0]
     ogd = desc[:110] + ("…" if len(desc) > 110 else "")
     ogimg = BASE + "/og/og-susi.png"
     ld = "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(x, ensure_ascii=False)
                  for x in jsonlds if x)
+    counsel_css = '\n<link rel="stylesheet" href="/ai-counsel.css" />' if counsel else ""
+    counsel_js = '\n<script src="/search.js" defer></script>\n<script src="/ai-counsel.js" defer></script>' if counsel else ""
     return """<!DOCTYPE html>
 <html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>{title}</title>
 <meta name="description" content="{desc}" />
-<meta name="theme-color" content="#B45309" id="meta-theme" />
+<meta name="theme-color" content="#B45309" id="meta-theme" data-theme-light="#B45309" data-theme-dark="#78350F" />
 <link rel="canonical" href="{url}" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -333,7 +336,7 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
 <link rel="manifest" href="/manifest.webmanifest" />
 <meta name="apple-mobile-web-app-title" content="입시한입" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />{counsel_css}
 <style>{css}</style>
 {ld}<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>
@@ -370,27 +373,7 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
   <p>자료 출처: 대입정보포털 ‘어디가’(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」, 각 대학 입학처 2027 수시모집요강 공지. 전형·모집단위·계열별로 기준이 달라요. 탐구 반영 과목 수와 영어·한국사 조건은 각 대학 요강 원문에서 확인하세요.</p>
   <p><a href="/susi/">수시한입 홈</a> · <a href="/susi/suneung.html">수능최저 대학별 정리</a> · <a href="/jeongsi/">정시한입</a> · <a href="/">입시한입 홈</a> · <a href="https://www.youtube.com/@susihanip">@susihanip 유튜브</a></p>
 </footer>
-<script>
-(function () {{
-  var KEY = "hanip-theme";
-  var root = document.documentElement;
-  var btn = document.getElementById("theme-btn");
-  function apply(t) {{
-    root.setAttribute("data-theme", t);
-    btn.textContent = t === "light" ? "🌙" : "☀";
-    var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", t === "dark" ? "#78350F" : "#B45309");
-  }}
-  var saved = null;
-  try {{ saved = localStorage.getItem(KEY); }} catch (e) {{}}
-  apply(saved === "dark" ? "dark" : "light");
-  btn.addEventListener("click", function () {{
-    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-    apply(next);
-    try {{ localStorage.setItem(KEY, next); }} catch (e) {{}}
-  }});
-}})();
-</script>
+<!-- 테마는 공통 /theme.js(ipsihanip_theme) -->
 <script>
 (function () {{
   var b = document.createElement("button");
@@ -407,11 +390,11 @@ def shell(title, desc, path, body, jsonlds, extra_js=""):
   <a class="is-on" href="/susi/" aria-current="page">수시</a>
   <a href="/transfer/">편입</a>
   <a href="/graduate/">대학원</a>
-</nav>
+</nav>{counsel_js}
 </body>
 </html>
 """.format(title=esc(title), desc=esc(desc), url=url, ogt=esc(ogt), ogd=esc(ogd), ogimg=ogimg,
-           css=CSS, ld=ld, ga=GA, body=body, today=DATA_DATE, extra_js=extra_js)
+           css=CSS, ld=ld, ga=GA, body=body, today=DATA_DATE, extra_js=extra_js, counsel_css=counsel_css, counsel_js=counsel_js)
 
 
 CALC_HTML = """
@@ -635,7 +618,7 @@ def build_hub(suneung, unis):
             "국·수·영·탐 등급을 넣으면 어떤 과목 조합으로 충족되는지 계산해 주는 수능최저 조합 계산기도 함께 있습니다." % len(uids))
     names_js = json.dumps({uid: by_id[uid]["name"] for uid in uids}, ensure_ascii=False).replace("</", "<\\/")
     extra_js = HUB_JS_TMPL.replace("__NAMES__", names_js)
-    html = shell(title, desc, "suneung.html", body, [web_ld, crumb_ld, faq_ld, item_list], extra_js=extra_js)
+    html = shell(title, desc, "suneung.html", body, [web_ld, crumb_ld, faq_ld, item_list], extra_js=extra_js, counsel=True)
     # 허브는 susi/ 루트에 있으므로 data-relative 경로가 기본('')이 되도록 조정
     html = html.replace('<body data-root="../">', '<body data-root="">')
     with open(os.path.join(ROOT, "suneung.html"), "w", encoding="utf-8") as f:

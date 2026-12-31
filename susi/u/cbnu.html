@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>충북대학교 2027 수시 모집요강 · 학과별 내신 70% 컷 | 수시한입</title>
 <meta name="description" content="충북대학교 2027학년도 수시 모집요강 요약 — 전형 학생부교과·학생부종합·실기, 정원 외 포함 수시 2,744명, 교과 70% 컷 3.11등급 / 종합 70% 컷 3.29등급. 학과(모집단위) 88곳의 전형·모집인원·내신 70% 컷과 수능최저학력기준을 한눈에 정리했습니다. (수시한입)" />
-<meta name="theme-color" content="#B45309" id="meta-theme" />
+<meta name="theme-color" content="#B45309" id="meta-theme" data-theme-light="#B45309" data-theme-dark="#78350F" />
 <link rel="canonical" href="https://ipsihanip.github.io/susi/u/cbnu.html" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -319,23 +320,7 @@ html[data-theme="dark"] .status-banner b{color:#FBBF24}
 <div class="toast" id="toast">링크를 복사했어요</div>
 <script>
 (function () {
-  var KEY = "hanip-theme";
-  var root = document.documentElement;
-  var btn = document.getElementById("theme-btn");
-  function apply(t) {
-    root.setAttribute("data-theme", t);
-    btn.textContent = t === "light" ? "🌙" : "☀";
-    var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", t === "dark" ? "#78350F" : "#B45309");
-  }
-  var saved = null;
-  try { saved = localStorage.getItem(KEY); } catch (e) {}
-  apply(saved === "dark" ? "dark" : "light");
-  btn.addEventListener("click", function () {
-    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-    apply(next);
-    try { localStorage.setItem(KEY, next); } catch (e) {}
-  });
+  // 테마는 공통 /theme.js(ipsihanip_theme)가 <head>에서 적용하고 #theme-btn.theme 클릭을 처리한다.
   var toast = document.getElementById("toast");
   function showToast(msg) {
     toast.textContent = msg;

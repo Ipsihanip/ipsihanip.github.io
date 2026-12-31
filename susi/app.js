@@ -72,8 +72,14 @@
      교육부 「2028 대학입시제도 개편 확정안」(2023.12.27.) 누적비율
        5등급제: 1등급 10% · 2등급 34% · 3등급 66% · 4등급 90% · 5등급 100%
        9등급제: 1등급 4% · 2등급 11% · 3등급 23% · 4등급 40% · 5등급 60% · 6등급 77% · 7등급 89% · 8등급 96% · 9등급 100%
-     평균 등급을 그 등급제의 누적비율 구간에 선형 보간해 백분위(%)로 바꾸고,
-     다른 등급제의 같은 백분위를 다시 등급으로 역보간한다. */
+
+     2026-12-31 수정 — 5등급제 '평균 등급'은 점수가 아니라 구간이다.
+       5등급 g의 학생은 상위 누적 (g−1)%~g% 구간에 속한다 (예: 5등급 1.00 = 전과목 1등급 = 상위 0~10%).
+       그래서 5등급 → 9등급 환산은 한 숫자가 아니라 '구간(best~worst)'으로 보여 준다.
+         1.00 → 1.00~1.86 · 1.50 → 1.14~2.92 · 2.00 → 1.86~3.65 · 3.00 → 3.65~5.35 · 4.00 → 5.35~7.14 · 5.00 → 7.14~9.00
+       예전에는 구간 끝(10% = 9등급 1.86)만 단일 숫자로 찍어 5등급 1.00(만점 내신)이
+       9등급 1.86처럼 보이고 최상위권이 '어려움'으로 판정되는 오해가 있었다.
+       판정에는 구간의 중앙값을 쓰고, 구간 양 끝에서 판정이 갈리는 대학은 '변별 구간'으로 따로 표시한다. */
   var CUM5 = [0, 10, 34, 66, 90, 100];
   var CUM9 = [0, 4, 11, 23, 40, 60, 77, 89, 96, 100];
   function interpPct(g, cum, maxG) {
@@ -88,13 +94,35 @@
     }
     return maxG;
   }
-  function g5ToPct(g5) { return interpPct(g5, CUM5, 5); }
-  function g9ToPct(g9) { return interpPct(g9, CUM9, 9); }
   function pctToG5(p) { return pctToGrade(p, CUM5, 5); }
   function pctToG9(p) { return pctToGrade(p, CUM9, 9); }
-  function g5ToG9(g5) { return pctToG9(g5ToPct(g5)); }
-  function g9ToG5(g9) { return pctToG5(g9ToPct(g9)); }
-  // 입결(9등급제)과 비교할 때 쓰는 내신 값. 5등급제면 9등급 환산값, 9등급제면 입력값 그대로
+  // 5등급 g의 백분위 구간 [시작, 끝] — 예: 1.00 → [0%, 10%], 1.50 → [5%, 22%]
+  function g5PctRange(g5) {
+    var g = Math.max(1, Math.min(5, g5));
+    return [interpPct(g - 1, CUM5, 5), interpPct(g, CUM5, 5)];
+  }
+  // 5등급 g → 9등급 환산 구간 { best, worst, p0, p1 }
+  function g5Range(g5) {
+    var r = g5PctRange(g5);
+    var lo = Math.max(1, Math.round(pctToG9(r[0]) * 100) / 100);
+    var hi = Math.round(pctToG9(r[1]) * 100) / 100;
+    return { best: lo, worst: hi, p0: r[0], p1: r[1] };
+  }
+  // 판정용 대표값 = 환산 구간의 중앙값 (5등급 1.00 → 9등급 1.00~1.86의 중앙 1.43)
+  function g5ToG9(g5) {
+    var r = g5Range(g5);
+    return Math.round(((r.best + r.worst) / 2) * 100) / 100;
+  }
+  // 9등급 → 5등급 (같은 중앙값이 되는 5등급 값, 이분탐색)
+  function g9ToG5(g9) {
+    var lo = 1, hi = 5;
+    for (var i = 0; i < 30; i++) {
+      var mid = (lo + hi) / 2;
+      if (g5ToG9(mid) < g9) lo = mid; else hi = mid;
+    }
+    return Math.round(((lo + hi) / 2) * 100) / 100;
+  }
+  // 입결(9등급제)과 비교할 때 쓰는 내신 값. 5등급제면 환산 구간 중앙값, 9등급제면 입력값 그대로
   function effGrade() {
     if (state.grade == null) return null;
     return state.scale === 5 ? g5ToG9(state.grade) : state.grade;
@@ -104,9 +132,15 @@
     var v = Math.round(p * 10) / 10;
     return (Math.abs(v - Math.round(v)) < 0.05 ? String(Math.round(v)) : v.toFixed(1)) + "%";
   }
-  // 화면 표시용 내신 문구: 5등급제면 “5등급 1.50 → 9등급 환산 2.92”
+  function pctRangeTxt(p0, p1) { return pctTxt(p0).replace("%", "") + "~" + pctTxt(p1); }
+  // "9등급 환산 1.00~1.86 구간(중앙 1.43)"
+  function g5RangeTxt(g5) {
+    var r = g5Range(g5);
+    return "9등급 환산 " + fmt(r.best) + "~" + fmt(r.worst) + " 구간(중앙 " + fmt(g5ToG9(g5)) + ")";
+  }
+  // 화면 표시용 내신 문구: 5등급제면 “5등급 1.00 → 9등급 환산 1.00~1.86 구간(중앙 1.43)”
   function mineGradeTxt(g) {
-    return state.scale === 5 ? "5등급 " + fmt(state.grade) + " → 9등급 환산 " + fmt(g) : "내 " + fmt(g);
+    return state.scale === 5 ? "5등급 " + fmt(state.grade) + " → " + g5RangeTxt(state.grade) : "내 " + fmt(g);
   }
 
   /* ── 입결 컷 데이터 ── */
@@ -129,15 +163,33 @@
     if (key && c[key]) return c[key];
     return c.note || null;
   }
-  function bandOf(u) {
-    if (state.grade == null) return null;
-    var c = trackCut(u);
+  function bandAt(g, c) {
+    if (g == null) return null;
     if (!c) return "미등록";
-    var g = effGrade();
     if (g <= c.p20) return "안정";
     if (g <= c.median) return "적정";
     if (g <= c.max) return "소신";
     return "어려움";
+  }
+  function bandOf(u) {
+    if (state.grade == null) return null;
+    return bandAt(effGrade(), trackCut(u));
+  }
+  // 5등급제만: 환산 구간(1.00~1.86) 양 끝에서 판정이 갈리면 '변별 구간'. 예) 9등급 1.00이면 안정, 1.86이면 어려움.
+  function bandSpan(u) {
+    if (state.scale !== 5 || state.grade == null) return null;
+    var c = trackCut(u);
+    if (!c) return null;
+    var r = g5Range(state.grade);
+    var b1 = bandAt(r.best, c), b2 = bandAt(r.worst, c);
+    if (b1 === b2) return null;
+    return { best: b1, worst: b2, bestG: r.best, worstG: r.worst, cut: c };
+  }
+  function varyCount() {
+    if (state.scale !== 5 || state.grade == null) return 0;
+    var n = 0;
+    state.items.forEach(function (u) { if (bandSpan(u)) n++; });
+    return n;
   }
   function bandClass(b) {
     return b === "안정" ? "b-stable" : b === "적정" ? "b-fit" : b === "소신" ? "b-bold" : b === "어려움" ? "b-hard" : "b-none";
@@ -683,6 +735,8 @@
     var v = verdict(u, band, j);
     var rows = [];
     if (g) rows.push('<div class="why-row"><span class="why-k">내신</span><span class="why-v">' + esc(g) + "</span></div>");
+    var sp = bandSpan(u);
+    if (sp) rows.push('<div class="why-row"><span class="why-k">변별 구간</span><span class="why-v">5등급 ' + fmt(state.grade) + '은 9등급 ' + fmt(sp.bestG) + "~" + fmt(sp.worstG) + " 구간 — " + fmt(sp.bestG) + "이면 " + sp.best + ", " + fmt(sp.worstG) + "이면 " + sp.worst + " (구간 중앙값 " + fmt(effGrade()) + " 기준 판정)</span></div>");
     else if (state.grade != null && !trackCut(u)) {
       var n0 = cutNote(u, state.track === "gyogwa" ? "gyogwa_note" : "jonghap_note") || "";
       rows.push('<div class="why-row"><span class="why-k">내신</span><span class="why-v">' +
@@ -733,7 +787,7 @@
     // deptBand(cut, g): cut - g >= 0.3 안정 · >= -0.2 적정 · >= -0.6 소신 · 그 밖은 어려움
     var a = cut - 0.3, b = cut + 0.2, d = cut + 0.6;
     var mine = "";
-    if (g != null) mine = '<span>· ' + (state.scale === 5 ? '9등급 환산 ' + fmt(g) : '내 내신 ' + fmt(g)) + ' → <b>' + deptBand(cut, g) + '</b></span>';
+    if (g != null) mine = '<span>· ' + (state.scale === 5 ? g5RangeTxt(state.grade) : '내 내신 ' + fmt(g)) + ' → <b>' + deptBand(cut, g) + '</b></span>';
     return '<p class="rev-box"><b>이 학과 가려면?</b> 2026 70% 컷 <b>' + fmt(cut) + '</b>등급 기준' +
       '<span class="rv"><span><b>안정</b> ' + fmt(a) + ' 이하</span><span><b>적정</b> ' + fmt(a + 0.01) + '~' + fmt(b) + '</span>' +
       '<span><b>소신</b> ' + fmt(b + 0.01) + '~' + fmt(d) + '</span><span><b>어려움</b> ' + fmt(d + 0.01) + ' 이상</span>' + mine + '</span>' +
@@ -807,7 +861,7 @@
       var b = deptBand(cut, g);
       var cutTxt = cut == null ? "컷 미공개" : "70% 컷 " + fmt(cut) + "등급";
       var diff = (cut != null && g != null)
-        ? (state.scale === 5 ? "9등급 환산 " + fmt(g) : "내 " + fmt(g)) + " vs 컷 " + fmt(cut) + " (" + gapSigned(cut - g) + ")"
+        ? (state.scale === 5 ? "9등급 환산 " + fmt(g) + " 기준" : "내 " + fmt(g)) + " vs 컷 " + fmt(cut) + " (" + gapSigned(cut - g) + ")"
         : (cut == null ? (o.kt.length ? "입결(70% 컷)이 공개되지 않았습니다" : "이 전형에서는 모집하지 않습니다") : "내신을 넣으면 이 학과 컷과 비교합니다");
       var extra = "";
       if (g != null && sunMiss) extra = ' <span class="warn">· 수능최저 미충족 — ' + esc(sunLine(u, j) || "기준 확인 필요") + "</span>";
@@ -907,14 +961,16 @@
     if (on) {
       var n = bandCounts();
       var gv = effGrade();
+      var r5 = state.scale === 5 ? g5Range(state.grade) : null;
       var mineTxt = state.scale === 5
-        ? "내신(5등급제) <b>" + fmt(state.grade) + "등급</b> → 9등급 환산 <b>" + fmt(gv) + "등급</b> · 상위 약 " + pctTxt(g5ToPct(state.grade)) + " · "
+        ? "내신(5등급제) <b>" + fmt(state.grade) + "등급</b> → 9등급 환산 <b>" + fmt(r5.best) + "~" + fmt(r5.worst) + " 구간</b>(중앙 " + fmt(gv) + ") · 상위 " + pctRangeTxt(r5.p0, r5.p1) + " · "
         : "내신 <b>" + state.grade + "등급</b> · ";
       parts.push(mineTxt + esc(TRACK_NAME[state.track]) + " 기준 · " +
         '<span class="pill" style="color:var(--b-stable-fg);border-color:var(--b-stable-bd);background:var(--b-stable-bg)">안정 ' + n["안정"] + "</span> " +
         '<span class="pill" style="color:var(--b-fit-fg);border-color:var(--b-fit-bd);background:var(--b-fit-bg)">적정 ' + n["적정"] + "</span> " +
         '<span class="pill" style="color:var(--b-bold-fg);border-color:var(--b-bold-bd);background:var(--b-bold-bg)">소신 ' + n["소신"] + "</span> " +
         '<span class="pill" style="color:var(--b-hard-fg);border-color:var(--b-hard-bd);background:var(--b-hard-bg)">어려움 ' + n["어려움"] + "</span> " +
+        (state.scale === 5 && varyCount() ? '<span class="pill" title="5등급 환산 구간 양 끝에서 판정이 갈리는 대학 — 실제 등급 위치에 따라 달라져요">변별 구간 ' + varyCount() + "</span> " : "") +
         '<span class="pill">입결 미등록 ' + n["미등록"] + "</span>");
     }
     var sc = sunCounts();
@@ -1090,7 +1146,8 @@
       scaleLive.innerHTML = "5등급제 평균 등급을 넣으면 9등급 환산 등급과 2026 입결 기준 판정을 함께 보여줘요.";
       return;
     }
-    scaleLive.innerHTML = "내 5등급 <b>" + fmt(state.grade) + "등급</b> → 상위 약 " + pctTxt(g5ToPct(state.grade)) + " → <b>9등급 환산 약 " + fmt(effGrade()) + "등급</b>";
+    var r5 = g5Range(state.grade);
+    scaleLive.innerHTML = "내 5등급 <b>" + fmt(state.grade) + "등급</b> → 상위 " + pctRangeTxt(r5.p0, r5.p1) + " 구간 → <b>9등급 환산 " + fmt(r5.best) + "~" + fmt(r5.worst) + " 구간</b> · 판정 기준 중앙값 <b>" + fmt(g5ToG9(state.grade)) + "등급</b>";
   }
   Array.prototype.forEach.call(scaleBtns, function (b) {
     b.addEventListener("click", function () {
@@ -1325,26 +1382,7 @@
     } catch (e) {}
   }
 
-  // ── 테마 ──
-  var THEME_KEY = "susihanip-theme";
-  function applyTheme(theme) {
-    document.documentElement.setAttribute("data-theme", theme);
-    Array.prototype.forEach.call(document.querySelectorAll("[data-theme-set]"), function (b) {
-      b.setAttribute("aria-pressed", String(b.dataset.themeSet === theme));
-    });
-    var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", theme === "dark" ? "#78350F" : "#B45309");
-  }
-  var savedTheme = null;
-  try { savedTheme = localStorage.getItem(THEME_KEY); } catch (e) {}
-  applyTheme(savedTheme === "dark" ? "dark" : "light");
-  Array.prototype.forEach.call(document.querySelectorAll("[data-theme-set]"), function (b) {
-    b.addEventListener("click", function () {
-      var theme = b.dataset.themeSet;
-      applyTheme(theme);
-      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
-    });
-  });
+  // ── 테마 ── 공통 /theme.js(키 ipsihanip_theme)가 <head>에서 적용·클릭 처리한다.
 
   function clearFocus() {
     if (!state.focusUid) return;

@@ -139,7 +139,7 @@ def grounding_checks(browser, base, dump):
     V.check("수시 Q1: 수능최저 기준 주입", "[수능최저 기준]" in c)
     dm = send_and_dump(pg, "5등급제 1.5등급인데 서울 컴공 어디?", dump, 3)
     c = dm["context"]
-    V.check("수시 Q2: 5등급제→9등급 환산(2.92)", "9등급 환산 2.92" in c, c[:600])
+    V.check("수시 Q2: 5등급제→9등급 환산 구간(1.14~2.92) · 중앙값 2.03", "9등급 환산 1.14~2.92 구간" in c and "구간 중앙값 2.03" in c, c[:600])
     V.check("수시 Q2: 서울 컴공 후보 12곳", "[후보 12곳" in c and "2026 수시 70% 컷" in c)
     V.check("수시 콘솔 오류 0", not errs, errs[:3])
     ctx.close()

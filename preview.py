@@ -47,7 +47,7 @@ with sync_playwright() as p:
         ctx = b.new_context(viewport={"width": w, "height": h}, device_scale_factor=2,
                             is_mobile=mobile, has_touch=mobile)
         pg = ctx.new_page()
-        pg.add_init_script(f"try{{localStorage.setItem('ipsihanip-theme','{theme}')}}catch(e){{}}")
+        pg.add_init_script(f"try{{localStorage.setItem('ipsihanip_theme','{theme}')}}catch(e){{}}")
         pg.goto(f"http://127.0.0.1:{PORT}/index.html", wait_until="networkidle")
         pg.wait_for_timeout(500)
         info = pg.evaluate(PROBE)

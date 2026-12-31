@@ -677,9 +677,10 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>{title}</title>
 <meta name="description" content="{desc}" />
-<meta name="theme-color" content="#B45309" id="meta-theme" />
+<meta name="theme-color" content="#B45309" id="meta-theme" data-theme-light="#B45309" data-theme-dark="#78350F" />
 <link rel="canonical" href="{url}" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -789,23 +790,7 @@ def build_page(cfg, u, dept_entry, cut_entry, all_unis, suneung, today):
 <div class="toast" id="toast">링크를 복사했어요</div>
 <script>
 (function () {{
-  var KEY = "hanip-theme";
-  var root = document.documentElement;
-  var btn = document.getElementById("theme-btn");
-  function apply(t) {{
-    root.setAttribute("data-theme", t);
-    btn.textContent = t === "light" ? "🌙" : "☀";
-    var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", t === "dark" ? "#78350F" : "#B45309");
-  }}
-  var saved = null;
-  try {{ saved = localStorage.getItem(KEY); }} catch (e) {{}}
-  apply(saved === "dark" ? "dark" : "light");
-  btn.addEventListener("click", function () {{
-    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-    apply(next);
-    try {{ localStorage.setItem(KEY, next); }} catch (e) {{}}
-  }});
+  // 테마는 공통 /theme.js(ipsihanip_theme)가 <head>에서 적용하고 #theme-btn.theme 클릭을 처리한다.
   var toast = document.getElementById("toast");
   function showToast(msg) {{
     toast.textContent = msg;

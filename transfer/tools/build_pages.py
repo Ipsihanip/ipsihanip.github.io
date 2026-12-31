@@ -262,17 +262,19 @@ HEAD_TAGS = (
 )
 
 
-def head_html(title, desc, url, jsonlds, og_type="website", site_name="입시한입"):
+def head_html(title, desc, url, jsonlds, og_type="website", site_name="입시한입", counsel=False):
     ld = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(j, ensure_ascii=False)
                    for j in jsonlds if j)
+    counsel_css = '\n<link rel="stylesheet" href="/ai-counsel.css" />' if counsel else ""
     return f"""<!DOCTYPE html>
 <html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}" />
-<meta name="theme-color" content="{NAVY}" id="meta-theme" />
+<meta name="theme-color" content="{NAVY}" id="meta-theme" data-theme-light="{NAVY}" data-theme-dark="#115E59" />
 <link rel="canonical" href="{esc(url)}" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="{og_type}" />
@@ -292,7 +294,7 @@ def head_html(title, desc, url, jsonlds, og_type="website", site_name="입시한
 {HEAD_TAGS}
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="/landing.css" />
+<link rel="stylesheet" href="/landing.css" />{counsel_css}
 <!-- Google tag (gtag.js) — 통합 사이트는 정시한입 GA4 속성(G-MZ5B4J0HXY)으로 집계 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>
@@ -368,19 +370,7 @@ def mnav_html(active):
 
 
 THEME_SCRIPT = """<script>
-(function(){
-  var KEY='ipsihanip-theme', root=document.documentElement;
-  var btns=[].slice.call(document.querySelectorAll('[data-theme-set]'));
-  var META_LIGHT='#0F766E', META_DARK='#115E59';
-  function apply(t){
-    root.setAttribute('data-theme',t);
-    btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-theme-set')===t)); });
-    var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT);
-  }
-  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
-  apply(saved==='dark'?'dark':'light');
-  btns.forEach(function(b){ b.addEventListener('click',function(){ var n=b.getAttribute('data-theme-set'); apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} }); });
-})();
+/* 테마는 공통 /theme.js(ipsihanip_theme)가 <head>에서 적용하고 [data-theme-set] 클릭을 처리한다. */
 (function(){
   var b=document.createElement('button'); b.type='button'; b.className='to-top';
   b.setAttribute('aria-label','페이지 맨 위로'); b.textContent='↑ 맨 위로';
@@ -669,7 +659,7 @@ def build_hub(data):
     ]
 
     html = "\n".join([
-        head_html(title, desc, url, jsonlds),
+        head_html(title, desc, url, jsonlds, counsel=True),
         '<body class="transfer hub">',
         '<a class="skip" href="#list">대학 비교표로 바로가기</a>',
         header_html("transfer"),
@@ -759,6 +749,8 @@ def build_hub(data):
         HUB_FILTER_JS.replace("__KEYS__", '["region","track","eng"]'),
         THEME_SCRIPT,
         mnav_html("transfer"),
+        '<script src="/filter-toggle.js" defer></script>',
+        '<script src="/ai-counsel.js" defer></script>',
         '</body>',
         '</html>',
         '',

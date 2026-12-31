@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>전남대학교 2027학년도 전기 대학원 모집요강 요약 | 대학원한입</title>
 <meta name="description" content="전남대학교 2027학년도 전기 대학원(모집 구분: 일반대학원) 모집요강 요약 — 모집 일정, 지원 자격, 전형 요소, 영어 요건, 제출 서류, 등록금·장학, 졸업요건·연구실 안내. 각 대학 대학원 입학처 공개 자료를 요약한 참고용이며 공식 모집요강 원문을 대체하지 않습니다." />
-<meta name="theme-color" content="#5B21B6" id="meta-theme" />
+<meta name="theme-color" content="#5B21B6" id="meta-theme" data-theme-light="#5B21B6" data-theme-dark="#4C1D95" />
 <link rel="canonical" href="https://ipsihanip.github.io/graduate/u/jnu.html" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -14,13 +15,14 @@
 <meta property="og:url" content="https://ipsihanip.github.io/graduate/u/jnu.html" />
 <meta property="og:site_name" content="입시한입" />
 <meta property="og:locale" content="ko_KR" />
-<meta property="og:image" content="https://ipsihanip.github.io/og/og-ipsi.png" />
+<meta property="og:image" content="https://ipsihanip.github.io/graduate/og/og-graduate.png?v=20261231" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="대학원한입 — 2027 전기 대학원모집요강 · 22개 대학" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="전남대학교 2027학년도 전기 대학원 모집요강 요약 | 대학원한입" />
 <meta name="twitter:description" content="전남대학교 2027학년도 전기 대학원(모집 구분: 일반대학원) 모집요강 요약 — 모집 일정, 지원 자격, 전형 요소, 영어 요건, 제출 서류, 등록금·장학, 졸업요건·연구실 안내. 각 대학 대학원 입학처 공개 자료를 요약한 참고용이며 공식 모집요강 원문을 대체하지 않습니다." />
-<meta name="twitter:image" content="https://ipsihanip.github.io/og/og-ipsi.png" />
+<meta name="twitter:image" content="https://ipsihanip.github.io/graduate/og/og-graduate.png?v=20261231" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
@@ -148,19 +150,7 @@
   </div>
 </footer>
 <script>
-(function(){
-  var KEY='ipsihanip-theme', root=document.documentElement;
-  var btns=[].slice.call(document.querySelectorAll('[data-theme-set]'));
-  var META_LIGHT='#5B21B6', META_DARK='#4C1D95';
-  function apply(t){
-    root.setAttribute('data-theme',t);
-    btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-theme-set')===t)); });
-    var m=document.getElementById('meta-theme'); if(m) m.setAttribute('content', t==='dark'?META_DARK:META_LIGHT);
-  }
-  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
-  apply(saved==='dark'?'dark':'light');
-  btns.forEach(function(b){ b.addEventListener('click',function(){ var n=b.getAttribute('data-theme-set'); apply(n); try{ localStorage.setItem(KEY,n); }catch(e){} }); });
-})();
+/* 테마는 공통 /theme.js(ipsihanip_theme)가 <head>에서 적용하고 [data-theme-set] 클릭을 처리한다. */
 (function(){
   var b=document.createElement('button'); b.type='button'; b.className='to-top';
   b.setAttribute('aria-label','페이지 맨 위로'); b.textContent='↑ 맨 위로';

@@ -288,21 +288,24 @@ footer{border-top-color:var(--line)}
 """
 
 
-def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
+def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None, counsel=False):
     url = "%s/%s" % (BASE, path)
     ogt = og_title or title.split(" | ")[0]
     ogd = og_desc or (desc[:110] + ("…" if len(desc) > 110 else ""))
     ogimg = BASE + "/og/og-jeongsi.png"
     ld = "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(x, ensure_ascii=False)
                  for x in jsonlds if x)
+    counsel_css = '\n<link rel="stylesheet" href="/ai-counsel.css" />' if counsel else ""
+    counsel_js = '\n<script src="/search.js" defer></script>\n<script src="/ai-counsel.js" defer></script>' if counsel else ""
     return """<!DOCTYPE html>
 <html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script src="/theme.js"></script>
 <title>{title}</title>
 <meta name="description" content="{desc}" />
-<meta name="theme-color" content="#1D4ED8" id="meta-theme" />
+<meta name="theme-color" content="#1D4ED8" id="meta-theme" data-theme-light="#1D4ED8" data-theme-dark="#12266B" />
 <link rel="canonical" href="{url}" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <meta property="og:type" content="article" />
@@ -324,7 +327,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
 <link rel="manifest" href="/manifest.webmanifest" />
 <meta name="apple-mobile-web-app-title" content="입시한입" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />{counsel_css}
 <style>{css}</style>
 {ld}<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>
@@ -363,25 +366,7 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
 <div class="toast" id="toast" aria-live="polite"></div>
 <script>
 (function () {{
-  var KEY = "hanip-theme";
-  var root = document.documentElement;
-  var btn = document.getElementById("theme-btn");
-  function apply(t) {{
-    root.setAttribute("data-theme", t);
-    btn.textContent = t === "light" ? "🌙" : "☀";
-    var m = document.getElementById("meta-theme");
-    if (m) m.setAttribute("content", t === "dark" ? "#12266B" : "#1D4ED8");
-  }}
-  var saved = null;
-  try {{ saved = localStorage.getItem(KEY); }} catch (e) {{}}
-  apply(saved === "dark" ? "dark" : "light");
-  btn.addEventListener("click", function () {{
-    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-    apply(next);
-    try {{ localStorage.setItem(KEY, next); }} catch (e) {{}}
-  }});
-}})();
-(function () {{
+  // 테마는 공통 /theme.js(ipsihanip_theme)가 <head>에서 적용하고 #theme-btn.theme 클릭을 처리한다.
   var b = document.createElement("button");
   b.type = "button"; b.className = "to-top"; b.setAttribute("aria-label", "페이지 맨 위로"); b.textContent = "↑ 맨 위로";
   document.body.appendChild(b);
@@ -394,11 +379,11 @@ def shell(title, desc, path, body, jsonlds, og_title=None, og_desc=None):
   <a href="/susi/">수시</a>
   <a href="/transfer/">편입</a>
   <a href="/graduate/">대학원</a>
-</nav>
+</nav>{counsel_js}
 </body>
 </html>
 """.format(title=esc(title), desc=esc(desc), url=url, ogt=esc(ogt), ogd=esc(ogd), ogimg=ogimg,
-           css=CSS, ld=ld, ga=GA, body=body, today=DATA_DATE)
+           css=CSS, ld=ld, ga=GA, body=body, today=DATA_DATE, counsel_css=counsel_css, counsel_js=counsel_js)
 
 
 # ───────────────────────────── 원서접수 일정 파서 ─────────────────────────────
@@ -664,7 +649,7 @@ def build_schedule(unis):
     desc = ("2027학년도 정시모집 원서접수는 %d곳이 1월 4일(월)에 시작합니다 — 이 중 %d곳은 1월 7일(목), %d곳은 1월 6일(수) 마감합니다. "
             "1월 6일(수) 먼저 마감하는 %d곳(서울대·연세대·고려대·서울시립대·이화여대·단국대)과 대학별 마감 시각을 표로 정리했습니다."
             % (len(start4), n_start4_end7, n_start4_end6, len(end6)))
-    html = shell(title, desc, "schedule.html", body, [web_ld, crumb_ld, faq_ld, item_list])
+    html = shell(title, desc, "schedule.html", body, [web_ld, crumb_ld, faq_ld, item_list], counsel=True)
     with open(os.path.join(ROOT, "schedule.html"), "w", encoding="utf-8") as f:
         f.write(html)
     return len(started), len(missing)

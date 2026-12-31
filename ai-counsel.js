@@ -820,7 +820,15 @@
     for (var i = 1; i <= maxG; i++) { if (x <= cum[i]) return (i - 1) + (x - cum[i - 1]) / (cum[i] - cum[i - 1]); }
     return maxG;
   }
-  function g5ToG9(g5) { return round2(pctToGradeCum(interpCum(g5, CUM5, 5), CUM9, 9)); }
+  // 5등급 g는 상위 (g−1)~g% 구간 → 9등급 환산 구간(best~worst). 판정은 구간 중앙값 기준 (susi/app.js g5Range 와 동일).
+  function g5Range(g5) {
+    var g = Math.max(1, Math.min(5, g5));
+    return {
+      best: Math.max(1, round2(pctToGradeCum(interpCum(g - 1, CUM5, 5), CUM9, 9))),
+      worst: round2(pctToGradeCum(interpCum(g, CUM5, 5), CUM9, 9))
+    };
+  }
+  function g5ToG9(g5) { var r = g5Range(g5); return round2((r.best + r.worst) / 2); }
   function trackKindS(name) {
     var n = String(name || '');
     if (n.indexOf('교과') !== -1) return 'gyogwa';
@@ -991,8 +999,8 @@
       var sg = screenGradeSusi();
       if (sg) { grade = sg.grade; scale5 = sg.scale5; gradeSrc = '화면 입력'; }
     }
-    var g9 = null;
-    if (grade != null) g9 = scale5 ? g5ToG9(grade) : grade;
+    var g9 = null, g5r = null;
+    if (grade != null) { if (scale5) { g5r = g5Range(grade); g9 = g5ToG9(grade); } else g9 = grade; }
 
     var dept = curDept, deptSrc = '질문';
     if (!dept && prevDept && !matched.length && (follow || curGrade != null || curRegion)) { dept = prevDept; deptSrc = '이전 질문'; }
@@ -1001,7 +1009,7 @@
     var trackPref = /교과/.test(msg) ? 'gyogwa' : (/종합/.test(msg) ? 'jonghap' : null);
 
     if (grade != null) {
-      out.push('질문 분석: 내신 ' + numTxt(grade) + '등급' + (scale5 ? ' (5등급제 → 9등급 환산 ' + g2(g9) + '등급)' : '') + (gradeSrc !== '질문' ? ' (' + gradeSrc + ' 맥락)' : '') + ' → 2026 수시 70% 컷(9등급제)과 비교');
+      out.push('질문 분석: 내신 ' + numTxt(grade) + '등급' + (scale5 ? ' (5등급제 → 9등급 환산 ' + g2(g5r.best) + '~' + g2(g5r.worst) + ' 구간, 구간 중앙값 ' + g2(g9) + '등급 기준 판정)' : '') + (gradeSrc !== '질문' ? ' (' + gradeSrc + ' 맥락)' : '') + ' → 2026 수시 70% 컷(9등급제)과 비교');
     } else {
       out.push('질문 분석: 내신 등급이 질문·화면에 없어 판정은 보류');
     }
