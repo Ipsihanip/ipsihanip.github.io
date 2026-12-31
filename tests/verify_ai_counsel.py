@@ -185,7 +185,8 @@ def static_checks():
     check("ai-counsel.js: AI_COUNSEL_ENDPOINT 변수 존재", ep is not None)
     check("ai-counsel.js: 엔드포인트는 Apps Script /exec (또는 빈 값)",
           ep == "" or ("script.google.com/macros/s/" in ep and ep.endswith("/exec")))
-    check("ai-counsel.js: 안내문(질문 내용만 AI 상담 처리·서버 미저장)", "질문 내용만 AI 상담 처리에 사용되며 서버에 저장하지 않습니다" in js)
+    check("ai-counsel.js: 안내문(질문·참고 데이터 AI 처리·서버 미저장·탭 임시 유지)",
+          "질문·참고 데이터는 AI 처리에만 쓰이며 서버에 저장하지 않습니다 · 대화는 이 탭에서만 임시 유지" in js)
     check("ai-counsel.js: 빈 엔드포인트면 즉시 return(버튼 미노출)", "if (!AI_COUNSEL_ENDPOINT) return;" in js)
     check("ai-counsel.js: innerHTML 로 답변을 넣지 않음", "appendRichText" in js and "textContent" in js and "innerHTML = data" not in js)
 
@@ -278,7 +279,7 @@ def layout_checks(browser, relay):
             check("%d %s: 첫 인사 메시지 표시" % (vw, sec), ("AI" in intro) and len(intro) > 20)
             check("%d %s: 칩 4개" % (vw, sec), pg.locator(".aic-chip").count() == 4)
             note = pg.locator("#aic-note").inner_text()
-            check("%d %s: 안내문 1줄(질문 내용만 처리·서버 미저장)" % (vw, sec), "질문 내용만 AI 상담 처리에 사용되며 서버에 저장하지 않습니다" in note)
+            check("%d %s: 안내문 1줄(질문·참고 데이터 AI 처리·서버 미저장)" % (vw, sec), "질문·참고 데이터는 AI 처리에만 쓰이며 서버에 저장하지 않습니다 · 대화는 이 탭에서만 임시 유지" in note)
             rem = pg.locator("#aic-remaining").inner_text()
             check("%d %s: 남은 횟수 표시" % (vw, sec), rem.isdigit())
             if ctx_expect is None:
@@ -400,7 +401,7 @@ def limit_and_validation_checks(browser):
         dm = json.load(open(dump2, encoding="utf-8"))
         check("history 최근 6턴(12개)만 · system 역할 제거 · user→model 순서",
               len(dm["history"]) == 12 and dm["history"][0] == {"role": "user", "text": "u14"} and dm["history"][-1] == {"role": "model", "text": "m19"} and all(h["role"] in ("user", "model") for h in dm["history"]), (len(dm["history"]), dm["history"][:1], dm["history"][-1:]))
-        check("context 1,200자로 제한", len(dm["context"]) == 1200, len(dm["context"]))
+        check("context 4,000자로 제한", len(dm["context"]) == 4000, len(dm["context"]))
         r = http_json(relay2["endpoint"], {"message": "안녕", "context": {"section": "jeongsi", "score": 85}, "history": "not-an-array"})
         check("context 객체·history 비배열도 안전 처리", r.get("ok") is True, r)
         dm = json.load(open(dump2, encoding="utf-8"))

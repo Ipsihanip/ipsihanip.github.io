@@ -280,20 +280,18 @@ html[data-theme="dark"] .aic-panel{
   .aic-typing::after{animation: none; content: "…"}
 }
 
-/* ── 빠른 질문 칩 ────────────────────────────────────────── */
+/* ── 빠른 질문 칩 (모든 칩이 잘림 없이 한눈에 보이도록 줄바꿈 배치) ── */
 .aic-chips{
   flex: none;
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   padding: 6px 14px 8px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
+  overflow: visible;
 }
-.aic-chips::-webkit-scrollbar{display: none}
 .aic-chip{
-  flex: none;
-  max-width: 230px;
+  flex: 0 1 auto;
+  max-width: 100%;
   padding: 7px 11px;
   border: 1px solid color-mix(in srgb, var(--aic) 26%, transparent);
   border-radius: 999px;
@@ -304,10 +302,14 @@ html[data-theme="dark"] .aic-panel{
   font-weight: 700;
   line-height: 1.3;
   letter-spacing: -.1px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  word-break: keep-all;
+  text-align: left;
   cursor: pointer;
+}
+@media (max-width: 420px){
+  .aic-chips{gap: 5px; padding: 5px 12px 6px}
+  .aic-chip{padding: 6px 9px; font-size: 11.5px}
 }
 .aic-chip:hover{background: color-mix(in srgb, var(--aic) 13%, transparent)}
 .aic-chip:disabled{opacity: .45; cursor: not-allowed}
@@ -365,6 +367,28 @@ html[data-theme="dark"] .aic-panel{
 }
 .aic-send:disabled{opacity: .45; cursor: not-allowed}
 .aic-send:focus-visible{outline: 2px solid var(--aic-ink); outline-offset: 2px}
+
+/* ── 글자 수 표시·초과 경고 ─────────────────────────────── */
+.aic-meta{
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 16px;
+  padding: 0 14px 4px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--aic-muted);
+}
+.aic-count{margin-left: auto; font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap}
+.aic-count.is-warn{color: var(--aic-warn-fg)}
+.aic-count.is-over{color: #DC2626}
+html[data-theme="dark"] .aic-count.is-over{color: #FCA5A5}
+.aic-over{color: #B91C1C; font-weight: 700; word-break: keep-all}
+html[data-theme="dark"] .aic-over{color: #FCA5A5}
+.aic-input[aria-invalid="true"]{border-color: #DC2626; box-shadow: 0 0 0 3px rgba(220, 38, 38, .12)}
+html[data-theme="dark"] .aic-input[aria-invalid="true"]{border-color: #F87171}
 
 .aic-note{
   flex: none;

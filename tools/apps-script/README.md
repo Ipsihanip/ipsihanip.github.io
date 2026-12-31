@@ -22,7 +22,7 @@
   - `LockService` 로 잠가 동시 요청에도 500회를 넘지 않게 미리 1회 차감합니다.
   - 400회(80%) 이상 남으면 응답에 `warn:true` → 화면에 "남은 횟수가 얼마 안 남았어요" 안내.
   - 소진 시 Gemini 를 부르지 않고 `{ ok:false, error:'daily_limit', message:'오늘 무료 상담 한도(500회)가 모두 소진됐습니다. 내일 다시 이용해 주세요.' }`.
-- **입력 제한**: 질문 600자 · 이전 대화 최근 6턴(12메시지, 메시지당 600자) · 화면 정보 1,200자 · 출력 `maxOutputTokens` 1,200.
+- **입력 제한**: 질문 600자 · 이전 대화 최근 6턴(12메시지, 메시지당 600자) · 화면 정보 + `[입시한입 실데이터]` 4,000자 · 출력 `maxOutputTokens` 1,200.
 - **모델**: `MODELS` 배열 순서대로 시도, 429·5xx·404 면 다음 모델로 폴백.
   - 2026-12-31 이 키로 확인: `gemini-3.5-flash-lite` · `gemini-flash-lite-latest` · `gemini-3.1-flash-lite` → 200.
   - `gemini-2.5-flash` · `gemini-2.5-flash-lite` 는 신규 사용자에게 404(`no longer available`) — 쓰지 않음.
