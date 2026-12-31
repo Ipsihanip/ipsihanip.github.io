@@ -29,7 +29,8 @@ REPO = os.path.dirname(SECTION_DIR)
 BASE = "https://ipsihanip.github.io/transfer"
 GA = "G-MZ5B4J0HXY"
 NAVY = "#0F766E"  # 섹션 시그니처 컬러(라이트) — theme-color·헤더 대표색
-OG_IMAGE = "https://ipsihanip.github.io/og/og-ipsi.png"
+OG_IMAGE = "https://ipsihanip.github.io/transfer/og/og-transfer.png?v=20261231"
+OG_IMAGE_ALT = "편입한입 — 2027 전기 편입모집요강 · 29개 대학"
 
 DEFAULT_DISCLAIMER = ("본 데이터는 각 대학이 공개한 모집요강을 요약한 참고 자료이며 공식 모집요강 원문을 대체하지 않습니다. "
                       "지원 전 반드시 해당 대학 입학처의 최신 모집요강 원문을 확인하세요. 모집인원·일정·전형방법은 대학 사정에 따라 변경될 수 있습니다.")
@@ -283,6 +284,7 @@ def head_html(title, desc, url, jsonlds, og_type="website", site_name="입시한
 <meta property="og:image" content="{OG_IMAGE}" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="{OG_IMAGE_ALT}" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{esc(title)}" />
 <meta name="twitter:description" content="{esc(desc)}" />
