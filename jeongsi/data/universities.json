@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -2887,17 +2887,18 @@
   {
    "id": "luther",
    "name": "루터대학교",
-   "campus": "경기 용인캠퍼스",
+   "campus": "경기 용인캠퍼스(기흥구 금화로 82번길 20 · 구 상갈동 17번지 · 우 17072) · 분당선 상갈역 4번 출구 도보 5분",
    "group": [
     "다군"
    ],
-   "quota": "정시 26명 · 2027학년도 총 95명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 26 | 전형기간 자율모집 16명 | 다군",
-   "noticeUrl": "http://ltu-admission.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 47명 (수시 미충원 17명 이월 반영) · 정원 외 농어촌학생 3명 · 장애인등대상자 약간명",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 원서접수(유웨이어플라이) · 2. 4.(목) 11:00 최초합격 발표 · 2. 10.~12. 등록",
+   "summary": "수능 60 + 학생부 40 | 국어 20 · 영어 40 · 탐구 40 등급 환산(600점) · 영어·탐구 1등급 240점 | 수능최저 미적용 · 면접 미실시(정원 외만 면접 40) | 휴먼케어디자인학부 100% 전공자율선택제",
+   "noticeUrl": "http://ltu-admission.ac.kr/board/bbs/board.php?bo_table=501&wr_id=350",
+   "pdfUrl": "http://ltu-admission.ac.kr/2027.pdf",
+   "shortsUrl": "https://youtube.com/shorts/8S_gqOu8ayE",
+   "region": "수도권",
+   "updated": "2026-12-31"
   },
   {
    "id": "mpcatholic",
