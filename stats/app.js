@@ -120,6 +120,9 @@
   }
 
   /* ── 데이터 가공 ── */
+  /* MM-DD 라벨에는 연도가 없어 12-31 다음 01-01이 문자열 정렬(localeCompare)로 맨 앞에 뒤집힌다.
+     달력에서 가장 긴 빈 구간(집계가 없는 계절) 다음 날짜를 한 해의 시작으로 잡아
+     11-21 … 12-31, 01-01 … 02-01 처럼 해 넘김을 이어 시간순으로 정렬한다. */
   function combinedDaily(brands) {
     const map = new Map();
     brands.forEach((b) => {
@@ -130,7 +133,19 @@
         map.set(d.date, cur);
       });
     });
-    return Array.from(map.values()).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+    const rows = Array.from(map.values());
+    const md = (s) => { const m = String(s || '').match(/^(\d{1,2})-(\d{1,2})$/); return m ? [parseInt(m[1], 10), parseInt(m[2], 10)] : null; };
+    const slots = rows.map((r) => md(r.date)).filter(Boolean).map((p) => (p[0] - 1) * 31 + p[1] - 1).sort((a, b) => a - b);
+    let startMonth = 1;
+    if (slots.length) {
+      let gap = 372 - slots[slots.length - 1] + slots[0], cut = 0;
+      for (let i = 1; i < slots.length; i++) {
+        if (slots[i] - slots[i - 1] > gap) { gap = slots[i] - slots[i - 1]; cut = i; }
+      }
+      startMonth = Math.floor(slots[cut] / 31) + 1;
+    }
+    const timeKey = (r) => { const p = md(r.date); return p ? (p[0] < startMonth ? p[0] + 12 : p[0]) * 100 + p[1] : Infinity; };
+    return rows.sort((a, b) => (timeKey(a) - timeKey(b)) || String(a.date).localeCompare(String(b.date)));
   }
 
   function allVideos(brands) {
