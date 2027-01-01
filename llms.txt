@@ -5,8 +5,8 @@
 ## 섹션
 - 정시 (정시한입, 202개 대학 2027 정시모집요강): https://ipsihanip.github.io/jeongsi/
 - 수시 (수시한입, 202개 대학 2027 수시모집요강): https://ipsihanip.github.io/susi/
-- 편입 (편입한입, 2027 전기 편입학 모집요강 29개 대학 비교): https://ipsihanip.github.io/transfer/
-- 대학원 (대학원한입, 대학원 제도 개요 + 2027 전기 모집요강 22개 대학 비교): https://ipsihanip.github.io/graduate/
+- 편입 (편입한입, 2027 전기 편입학 모집요강 202개 대학 비교): https://ipsihanip.github.io/transfer/
+- 대학원 (대학원한입, 대학원 제도 개요 + 2027 전기 모집요강 202개 대학 비교): https://ipsihanip.github.io/graduate/
 
 ## 주요 정적 페이지
 - 2027 정시 원서접수 일정·마감 시간: https://ipsihanip.github.io/jeongsi/schedule.html

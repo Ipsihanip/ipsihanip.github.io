@@ -3,8 +3,8 @@
   "title": "대학원 제도 개요 및 대학별 모집요강 요약",
   "base_year": 2027,
   "base_note": "2027학년도 전기(3월 입학) 일반대학원 모집요강 기준(2026년 9~12월 공개분). 대학원 유형(일반/전문/특수) 개요는 고등교육법·시행령 및 KARIC 기준.",
-  "updated": "2026-12-28",
-  "university_count": 22,
+  "updated": "2027-01-01",
+  "university_count": 202,
   "field_guide": {
    "gradSchool": "자료를 확인한 대학원 명칭",
    "division": "일반/전문/특수 구분(복수면 +)",
@@ -1374,6 +1374,6874 @@
     {
      "label": "2027 전기 대학원 1차 전형 모집 안내",
      "url": "https://plus.cnu.ac.kr/_prog/_board/?code=sub07_0702&menu_dvs_cd=0702&mode=V&no=2515529"
+    }
+   ]
+  },
+  {
+   "id": "konkuk-glocal",
+   "name": "건국대학교 글로컬캠퍼스",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "건국대학교 글로컬캠퍼스 대학원 공식 도메인(응답 확인, JS 기반 페이지). 세부 요강은 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "건국대학교 글로컬캠퍼스 공식 홈페이지",
+     "url": "https://grad.kku.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "yonsei-mirae",
+   "name": "연세대학교 미래캠퍼스",
+   "gradSchool": "일반대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "연세대학교 대학원 공식 홈페이지(검색 인덱스 확인, 검증 시점 접속 지연). 미래캠퍼스 모집단위는 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "연세대학교 미래캠퍼스 공식 홈페이지",
+     "url": "https://graduate.yonsei.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "korea-sejong",
+   "name": "고려대학교 세종캠퍼스",
+   "gradSchool": "일반대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "고려대학교 일반대학원 공식 홈페이지. 세종캠퍼스 모집단위·일정은 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "고려대학교 세종캠퍼스 일반대학원 공식 홈페이지",
+     "url": "https://graduate.korea.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kaist",
+   "name": "KAIST",
+   "gradSchool": "대학원(석·박사)",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "KAIST 대학원 입학 공식 사이트. 학과(전공)별 직접 모집(일반대학원 단일 명칭 미사용).",
+   "sources": [
+    {
+     "label": "KAIST 공식 홈페이지",
+     "url": "https://admission.kaist.ac.kr/graduate"
+    },
+    {
+     "label": "KAIST 대학원 입학·모집요강 안내",
+     "url": "https://admission.kaist.ac.kr/graduate/reference/sub01"
+    }
+   ]
+  },
+  {
+   "id": "postech",
+   "name": "POSTECH",
+   "gradSchool": "대학원(석·박사)",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "POSTECH 대학원 입학 공식 홈페이지. 일반대학원 원서접수 안내 포함.",
+   "sources": [
+    {
+     "label": "POSTECH 대학원(석·박사) 공식 홈페이지",
+     "url": "https://adm-g.postech.ac.kr/"
+    },
+    {
+     "label": "POSTECH 대학원 입학·모집요강 안내",
+     "url": "https://adm-g.postech.ac.kr/admission/gist/"
+    }
+   ]
+  },
+  {
+   "id": "hanyang-erica",
+   "name": "한양대학교 ERICA",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한양대학교 대학원 공식 홈페이지(서울·ERICA 캠퍼스 공통 운영).",
+   "sources": [
+    {
+     "label": "한양대학교 ERICA 일반대학원 공식 홈페이지",
+     "url": "http://www.grad.hanyang.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "hufs",
+   "name": "한국외국어대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한국외국어대학교 일반대학원 공식 홈페이지(모집요강·모집일정 게시).",
+   "sources": [
+    {
+     "label": "한국외국어대학교 일반대학원 공식 홈페이지",
+     "url": "https://gra.hufs.ac.kr/"
+    },
+    {
+     "label": "한국외국어대학교 대학원 입학·모집요강 안내",
+     "url": "https://gra.hufs.ac.kr/gra/17636/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "uos",
+   "name": "서울시립대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "서울시립대학교 공식 홈페이지",
+     "url": "https://graduate.uos.ac.kr/"
+    },
+    {
+     "label": "서울시립대학교 대학원 입학·모집요강 안내",
+     "url": "https://graduate.uos.ac.kr/graduateNew/html/admission/general/regular.do?menuid=3000002001001000000&identified=success"
+    }
+   ]
+  },
+  {
+   "id": "dongguk-wise",
+   "name": "동국대학교 WISE캠퍼스",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "동국대학교 WISE캠퍼스 일반대학원 공식 홈페이지",
+     "url": "https://gs.dongguk.edu/"
+    },
+    {
+     "label": "동국대학교 WISE캠퍼스 대학원 입학·모집요강 안내",
+     "url": "https://gs.dongguk.edu/enter/guide/list"
+    }
+   ]
+  },
+  {
+   "id": "hongik-sejong",
+   "name": "홍익대학교 세종캠퍼스",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "홍익대학교 세종캠퍼스 일반대학원 공식 홈페이지",
+     "url": "https://www.hongik.ac.kr/kr/admission/graduate-admission.do"
+    }
+   ]
+  },
+  {
+   "id": "dankook",
+   "name": "단국대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "단국대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.dankook.ac.kr/"
+    },
+    {
+     "label": "단국대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.dankook.ac.kr/web/kor/graduate_ipsi"
+    }
+   ]
+  },
+  {
+   "id": "gist",
+   "name": "GIST",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "GIST 공식 홈페이지",
+     "url": "https://www.gist.ac.kr/gadm/html/sub01/010101.html"
+    }
+   ]
+  },
+  {
+   "id": "dgist",
+   "name": "DGIST",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": " (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "DGIST 공식 홈페이지",
+     "url": "https://www.dgist.ac.kr/gadm/sub02_01.do"
+    }
+   ]
+  },
+  {
+   "id": "unist",
+   "name": "UNIST",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "UNIST 일반대학원 공식 홈페이지",
+     "url": "https://adm-g.unist.ac.kr/admg/"
+    }
+   ]
+  },
+  {
+   "id": "jbnu",
+   "name": "전북대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "전북대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.jbnu.ac.kr/"
+    },
+    {
+     "label": "전북대학교 대학원 입학·모집요강 안내",
+     "url": "https://graduate.jbnu.ac.kr/web/page.php?pcode=HB04"
+    }
+   ]
+  },
+  {
+   "id": "cbnu",
+   "name": "충북대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "충북대학교 대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "충북대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.chungbuk.ac.kr/home/main.php"
+    }
+   ]
+  },
+  {
+   "id": "kangwon",
+   "name": "강원대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "강원대학교 일반대학원 공식 홈페이지(춘천캠퍼스).",
+   "sources": [
+    {
+     "label": "강원대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.kangwon.ac.kr/"
+    },
+    {
+     "label": "강원대학교 대학원 입학·모집요강 안내",
+     "url": "https://adgraduate.kangwon.ac.kr/adgraduate/admission/guideline01.do"
+    }
+   ]
+  },
+  {
+   "id": "jeju",
+   "name": "제주대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "제주대학교 공식 홈페이지",
+     "url": "https://ibsi.jejunu.ac.kr/intro/"
+    },
+    {
+     "label": "제주대학교 대학원 입학·모집요강 안내",
+     "url": "https://ibsi2.jejunu.ac.kr/ipsi/mojipList.do?ci=spe"
+    }
+   ]
+  },
+  {
+   "id": "gnu",
+   "name": "경상국립대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "경상국립대학교 공식 홈페이지",
+     "url": "https://graduate.gnu.ac.kr/"
+    },
+    {
+     "label": "경상국립대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.gnu.ac.kr/graduate/na/ntt/selectNttList.do?mi=2314&bbsId=1206"
+    }
+   ]
+  },
+  {
+   "id": "pknu",
+   "name": "국립부경대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "국립부경대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.pknu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kmou",
+   "name": "국립한국해양대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "국립한국해양대학교 일반대학원 공식 홈페이지",
+     "url": "http://graduate.kmou.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "seoultech",
+   "name": "서울과학기술대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "서울과학기술대학교 공식 홈페이지(대학원 페이지 별도 확인 필요).",
+   "sources": [
+    {
+     "label": "서울과학기술대학교 공식 홈페이지",
+     "url": "https://www.seoultech.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kw",
+   "name": "광운대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "광운대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.kw.ac.kr/"
+    },
+    {
+     "label": "광운대학교 대학원 입학·모집요강 안내",
+     "url": "https://grd.kw.ac.kr/admission/recruitment.php"
+    }
+   ]
+  },
+  {
+   "id": "mju",
+   "name": "명지대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "명지대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "명지대학교 일반대학원 공식 홈페이지",
+     "url": "https://gs.mju.ac.kr/"
+    },
+    {
+     "label": "명지대학교 대학원 입학·모집요강 안내",
+     "url": "https://gs.mju.ac.kr/gs/1783/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "smu",
+   "name": "상명대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "상명대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.smu.ac.kr/"
+    },
+    {
+     "label": "상명대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.smu.ac.kr/grad/admission/notice.do"
+    }
+   ]
+  },
+  {
+   "id": "gachon",
+   "name": "가천대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "가천대학교 일반대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "가천대학교 공식 홈페이지",
+     "url": "https://www.gachon.ac.kr/sites/graduatem/index.do"
+    }
+   ]
+  },
+  {
+   "id": "kyonggi",
+   "name": "경기대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "경기대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.kyonggi.ac.kr/kgraduate/"
+    }
+   ]
+  },
+  {
+   "id": "sungshin",
+   "name": "성신여자대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "성신여자대학교 일반대학원 공식 홈페이지",
+     "url": "http://www.sungshin.ac.kr/gras/"
+    }
+   ]
+  },
+  {
+   "id": "swu",
+   "name": "서울여자대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "서울여자대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "서울여자대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.swu.ac.kr/grd/index.do"
+    }
+   ]
+  },
+  {
+   "id": "duksung",
+   "name": "덕성여자대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "덕성여자대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.duksung.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "dongduk",
+   "name": "동덕여자대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "동덕여자대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.dongduk.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "catholic",
+   "name": "가톨릭대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "가톨릭대학교 일반대학원 공식 홈페이지",
+     "url": "https://gs.catholic.ac.kr/"
+    },
+    {
+     "label": "가톨릭대학교 대학원 입학·모집요강 안내",
+     "url": "https://gs.catholic.ac.kr/gs/admission/recruitment.do?mode=list&article.offset=0"
+    }
+   ]
+  },
+  {
+   "id": "kau",
+   "name": "한국항공대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한국항공대학교 공식 홈페이지",
+     "url": "https://grad.kau.ac.kr/"
+    },
+    {
+     "label": "한국항공대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.kau.ac.kr/admission/guide.php"
+    }
+   ]
+  },
+  {
+   "id": "inu",
+   "name": "인천대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "인천대학교 일반대학원 공식 홈페이지. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "인천대학교 공식 홈페이지",
+     "url": "https://grad.inu.ac.kr/grad/index.do"
+    },
+    {
+     "label": "인천대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.inu.ac.kr/grad/5535/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "hansung",
+   "name": "한성대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한성대학교 일반대학원 공식 홈페이지(별도 교육대학원은 graduateedu).",
+   "sources": [
+    {
+     "label": "한성대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.hansung.ac.kr/gshansung/3426/subview.do"
+    },
+    {
+     "label": "한성대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.hansung.ac.kr/gshansung/3430/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "skuniv",
+   "name": "서경대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "서경대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "서경대학교 공식 홈페이지",
+     "url": "https://grad.skuniv.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "syu",
+   "name": "삼육대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "삼육대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.syu.ac.kr/grad/"
+    },
+    {
+     "label": "삼육대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.syu.ac.kr/grad/admission-guide/application-guideline/"
+    }
+   ]
+  },
+  {
+   "id": "knue",
+   "name": "한국교원대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한국교원대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.knue.ac.kr/grad/"
+    }
+   ]
+  },
+  {
+   "id": "yu",
+   "name": "영남대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "영남대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.yu.ac.kr/graduate/"
+    },
+    {
+     "label": "영남대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.yu.ac.kr/graduate/admission/freshman.do"
+    }
+   ]
+  },
+  {
+   "id": "kmu",
+   "name": "계명대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "계명대학교 일반대학원 공식 도메인(검증 시점 '일시적으로 서비스 중단' 안내). 원문 접속 후 확인 필요.",
+   "sources": [
+    {
+     "label": "계명대학교 공식 홈페이지",
+     "url": "https://gs.kmu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "ulsan",
+   "name": "울산대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "울산대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.ulsan.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "donga",
+   "name": "동아대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "동아대학교 일반대학원 공식 홈페이지",
+     "url": "https://gra.donga.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "chosun",
+   "name": "조선대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "조선대학교 일반대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "조선대학교 공식 홈페이지",
+     "url": "https://grad.chosun.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "wku",
+   "name": "원광대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "원광대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "원광대학교 일반대학원 공식 홈페이지",
+     "url": "https://wgs.wku.ac.kr/"
+    },
+    {
+     "label": "원광대학교 대학원 입학·모집요강 안내",
+     "url": "https://wgs.wku.ac.kr/?page_id=295"
+    }
+   ]
+  },
+  {
+   "id": "kongju",
+   "name": "국립공주대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "국립공주대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "국립공주대학교 공식 홈페이지",
+     "url": "https://grad.kongju.ac.kr/"
+    },
+    {
+     "label": "국립공주대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.kongju.ac.kr/Z82000/1500/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "kunsan",
+   "name": "국립군산대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "국립군산대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "국립군산대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.kunsan.ac.kr/gradu_kunsan/index.kunsan"
+    }
+   ]
+  },
+  {
+   "id": "kumoh",
+   "name": "국립금오공과대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "금오공과대학교 공식 홈페이지(검증 시점 접속 불가). 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "국립금오공과대학교 공식 홈페이지",
+     "url": "https://www.kumoh.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "mokpo",
+   "name": "국립목포대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "목포대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "국립목포대학교 일반대학원 공식 홈페이지",
+     "url": "https://admgraduate.mokpo.ac.kr/admgraduate/index.do"
+    },
+    {
+     "label": "국립목포대학교 대학원 입학·모집요강 안내",
+     "url": "https://admgraduate.mokpo.ac.kr/admgraduate/6704/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "mmu",
+   "name": "국립목포해양대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "국립목포해양대학교 일반대학원 공식 안내 페이지.",
+   "sources": [
+    {
+     "label": "국립목포해양대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.mmu.ac.kr/OA/menu/generalGradMenu"
+    }
+   ]
+  },
+  {
+   "id": "sunchon",
+   "name": "국립순천대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "국립순천대학교 일반대학원 공식 홈페이지",
+     "url": "https://ggs.scnu.ac.kr/"
+    },
+    {
+     "label": "국립순천대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.scnu.ac.kr/ggs/cm/cntnts/cntntsView.do?mi=4491&cntntsId=2546"
+    }
+   ]
+  },
+  {
+   "id": "gyeongguk",
+   "name": "국립경국대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "국립경국대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduation.gknu.ac.kr/"
+    },
+    {
+     "label": "국립경국대학교 대학원 입학·모집요강 안내",
+     "url": "https://graduation.gknu.ac.kr/module/bbs/list.php?mid=/ipsi/ipsi_info"
+    }
+   ]
+  },
+  {
+   "id": "changwon",
+   "name": "국립창원대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "국립창원대학교 일반대학원 공식 홈페이지(입학홈페이지 모집요강 별도).",
+   "sources": [
+    {
+     "label": "국립창원대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.changwon.ac.kr/gs/main.do"
+    },
+    {
+     "label": "국립창원대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.changwon.ac.kr/ipsi/cm/cntnts/cntntsView.do?mi=4194&cntntsId=1151"
+    }
+   ]
+  },
+  {
+   "id": "hanbat",
+   "name": "국립한밭대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "국립한밭대학교 공식 홈페이지",
+     "url": "https://www.hanbat.ac.kr/kor.do"
+    }
+   ]
+  },
+  {
+   "id": "knut",
+   "name": "국립한국교통대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "국립한국교통대학교 공식 홈페이지(검증 시점 접속 불가). 대학원 페이지 확인 필요.",
+   "sources": [
+    {
+     "label": "국립한국교통대학교 공식 홈페이지",
+     "url": "https://www.ut.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gwnu",
+   "name": "강원대학교 강릉·원주캠퍼스",
+   "gradSchool": "일반대학원(강릉·원주)",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "강원대학교 강릉·원주캠퍼스 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "강원대학교 강릉·원주캠퍼스 일반대학원(강릉·원주) 공식 홈페이지",
+     "url": "https://gradgn.kangwon.ac.kr/grad/index.do"
+    },
+    {
+     "label": "강원대학교 강릉·원주캠퍼스 대학원 입학·모집요강 안내",
+     "url": "https://adgraduate.kangwon.ac.kr/adgraduate/admission/notice02.do"
+    }
+   ]
+  },
+  {
+   "id": "hknu",
+   "name": "한경국립대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한경국립대학교 일반대학원 소개 페이지(입학홍보본부 모집요강 별도).",
+   "sources": [
+    {
+     "label": "한경국립대학교 일반대학원 공식 홈페이지",
+     "url": "https://handi.hknu.ac.kr/hkgra/4582/subview.do"
+    },
+    {
+     "label": "한경국립대학교 대학원 입학·모집요강 안내",
+     "url": "https://ipsi.hknu.ac.kr/mojib/mojib.php?m_type=GRAD"
+    }
+   ]
+  },
+  {
+   "id": "koreatech",
+   "name": "한국기술교육대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한국기술교육대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.koreatech.ac.kr/menu.es?mid=a50301010000"
+    }
+   ]
+  },
+  {
+   "id": "kentech",
+   "name": "한국에너지공과대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한국에너지공과대학교 일반대학원 공식 홈페이지",
+     "url": "https://gs.kentech.ac.kr/"
+    },
+    {
+     "label": "한국에너지공과대학교 대학원 입학·모집요강 안내",
+     "url": "https://gs.kentech.ac.kr/admission/"
+    }
+   ]
+  },
+  {
+   "id": "tue",
+   "name": "한국공학대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한국공학대학교 대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "한국공학대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.tukorea.ac.kr/graduate/index.do"
+    }
+   ]
+  },
+  {
+   "id": "knsu",
+   "name": "한국체육대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한국체육대학교 일반대학원 공식 홈페이지",
+     "url": "https://pe.knsu.ac.kr/graduipsi/grad01/admission01.do"
+    }
+   ]
+  },
+  {
+   "id": "karts",
+   "name": "한국예술종합학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한국예술종합학교 공식 홈페이지",
+     "url": "https://www.karts.ac.kr/usr/gfa/guideline.do?fileUsage=GUIDELINE_MASTER"
+    }
+   ]
+  },
+  {
+   "id": "snue",
+   "name": "서울교육대학교",
+   "gradSchool": "교육전문대학원",
+   "division": "professional",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "서울교육대학교 교육전문대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "서울교육대학교 교육전문대학원 공식 홈페이지",
+     "url": "https://grad.snue.ac.kr/grad/main.do"
+    }
+   ]
+  },
+  {
+   "id": "ginue",
+   "name": "경인교육대학교",
+   "gradSchool": "교육전문대학원",
+   "division": "professional",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "경인교육대학교 교육전문대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "경인교육대학교 교육전문대학원 공식 홈페이지",
+     "url": "https://gradu.ginue.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gjue",
+   "name": "공주교육대학교",
+   "gradSchool": "교육대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "공주교육대학교 교육대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "공주교육대학교 교육대학원 공식 홈페이지",
+     "url": "https://www.gjue.ac.kr/gra"
+    }
+   ]
+  },
+  {
+   "id": "gjnue",
+   "name": "광주교육대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "광주교육대학교 대학원 안내 페이지(검색 인덱스 확인, 검증 시점 웹방화벽 차단).",
+   "sources": [
+    {
+     "label": "광주교육대학교 공식 홈페이지",
+     "url": "https://www.gnue.ac.kr/index.9is?contentUid=ff8080815bf1bf8b015c0b8dbc0007a2"
+    }
+   ]
+  },
+  {
+   "id": "dnue",
+   "name": "대구교육대학교",
+   "gradSchool": "교육대학원·교육전문대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대구교육대학교 교육대학원·교육전문대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "대구교육대학교 교육대학원·교육전문대학원 공식 홈페이지",
+     "url": "https://graduate.dnue.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "bnue",
+   "name": "부산교육대학교",
+   "gradSchool": "대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "부산교육대학교 대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "부산교육대학교 대학원 공식 홈페이지",
+     "url": "https://gs.bnue.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "jnue",
+   "name": "전주교육대학교",
+   "gradSchool": "교육대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "전주교육대학교 교육대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "전주교육대학교 교육대학원 공식 홈페이지",
+     "url": "https://gs.jnue.kr/"
+    }
+   ]
+  },
+  {
+   "id": "cue",
+   "name": "진주교육대학교",
+   "gradSchool": "교육(전문)대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "진주교육대학교 교육(전문)대학원 입학정보시스템.",
+   "sources": [
+    {
+     "label": "진주교육대학교 공식 홈페이지",
+     "url": "https://cue.koedu.ac.kr/PASS_INFO_GS/"
+    }
+   ]
+  },
+  {
+   "id": "cjue",
+   "name": "청주교육대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "청주교육대학교 공식 홈페이지(대학원 별도 페이지 확인 필요).",
+   "sources": [
+    {
+     "label": "청주교육대학교 공식 홈페이지",
+     "url": "https://www.cje.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "cnue",
+   "name": "춘천교육대학교",
+   "gradSchool": "교육대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "춘천교육대학교 교육대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "춘천교육대학교 교육대학원 공식 홈페이지",
+     "url": "https://www.cnue.ac.kr/graduate/"
+    },
+    {
+     "label": "춘천교육대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.cnue.ac.kr/graduate/admission/invitation.do"
+    }
+   ]
+  },
+  {
+   "id": "hallym",
+   "name": "한림대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한림대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "한림대학교 공식 홈페이지",
+     "url": "https://grad.hallym.ac.kr/"
+    },
+    {
+     "label": "한림대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.hallym.ac.kr/grad/3611/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "sch",
+   "name": "순천향대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "순천향대학교 일반대학원 공식 홈페이지",
+     "url": "https://gradu.sch.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "hoseo",
+   "name": "호서대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "호서대학교 일반대학원 공식 홈페이지",
+     "url": "https://gradgate.hoseo.ac.kr/Home/Menu.do?action=MENU_1905220111"
+    }
+   ]
+  },
+  {
+   "id": "baekseok",
+   "name": "백석대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "백석대학교 일반대학원 공식 홈페이지",
+     "url": "https://community.bu.ac.kr/graduateschool/index.do"
+    }
+   ]
+  },
+  {
+   "id": "sunmoon",
+   "name": "선문대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "선문대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "선문대학교 공식 홈페이지",
+     "url": "https://graduate.sunmoon.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "nsu",
+   "name": "남서울대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "남서울대학교 일반대학원 공식 홈페이지",
+     "url": "https://gr.nsu.ac.kr/kor/contents/88"
+    }
+   ]
+  },
+  {
+   "id": "cju",
+   "name": "청주대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "청주대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "청주대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.cju.ac.kr/ggrad/index.do"
+    },
+    {
+     "label": "청주대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.cju.ac.kr/ggrad/2988/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "hannam",
+   "name": "한남대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한남대학교 일반대학원 공식 홈페이지",
+     "url": "https://gra.hannam.ac.kr/"
+    },
+    {
+     "label": "한남대학교 대학원 입학·모집요강 안내",
+     "url": "https://gra.hannam.ac.kr/guide/"
+    }
+   ]
+  },
+  {
+   "id": "pcu",
+   "name": "배재대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "배재대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "배재대학교 공식 홈페이지",
+     "url": "https://www.pcu.ac.kr/graduate/"
+    }
+   ]
+  },
+  {
+   "id": "mokwon",
+   "name": "목원대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "목원대학교 입학 페이지(대학원 모집 안내 포함). (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "목원대학교 공식 홈페이지",
+     "url": "https://enter.mokwon.ac.kr/enter/"
+    }
+   ]
+  },
+  {
+   "id": "dju",
+   "name": "대전대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대전대학교 입학처 페이지(대학원 안내 포함). (검증 시점 접근 제한 403)",
+   "sources": [
+    {
+     "label": "대전대학교 공식 홈페이지",
+     "url": "https://ipsi.dju.ac.kr/enter/"
+    }
+   ]
+  },
+  {
+   "id": "wsu",
+   "name": "우송대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "우송대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "우송대학교 공식 홈페이지",
+     "url": "https://www.wsu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "konyang",
+   "name": "건양대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "건양대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "건양대학교 공식 홈페이지",
+     "url": "https://www.kycu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "daegu",
+   "name": "대구대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "대구대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.daegu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "dcatholic",
+   "name": "대구가톨릭대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "대구가톨릭대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.cu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "handong",
+   "name": "한동대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한동대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.handong.edu/kor/admission/gradschool/general/general/"
+    }
+   ]
+  },
+  {
+   "id": "deu",
+   "name": "동의대학교",
+   "gradSchool": "대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "동의대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "동의대학교 대학원 공식 홈페이지",
+     "url": "https://grd.deu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "ks",
+   "name": "경성대학교",
+   "gradSchool": "대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "경성대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "경성대학교 대학원 공식 홈페이지",
+     "url": "http://ks.ac.kr/graduate/"
+    }
+   ]
+  },
+  {
+   "id": "bufs",
+   "name": "부산외국어대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "부산외국어대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "부산외국어대학교 공식 홈페이지",
+     "url": "https://gra.bufs.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "silla",
+   "name": "신라대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "신라대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.silla.ac.kr/"
+    },
+    {
+     "label": "신라대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.silla.ac.kr/grad/index.php?pCode=1657080972"
+    }
+   ]
+  },
+  {
+   "id": "inje",
+   "name": "인제대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "인제대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "인제대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.inje.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kyungnam",
+   "name": "경남대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "경남대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "경남대학교 공식 홈페이지",
+     "url": "https://www.kyungnam.ac.kr/grad/"
+    }
+   ]
+  },
+  {
+   "id": "jeonju",
+   "name": "전주대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "전주대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.jj.ac.kr/"
+    },
+    {
+     "label": "전주대학교 대학원 입학·모집요강 안내",
+     "url": "https://graduate.jj.ac.kr/graduate/apply/guidelines.do"
+    }
+   ]
+  },
+  {
+   "id": "suwon",
+   "name": "수원대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "수원대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.suwon.ac.kr/"
+    },
+    {
+     "label": "수원대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.suwon.ac.kr/index.html?menuno=1301"
+    }
+   ]
+  },
+  {
+   "id": "yongin",
+   "name": "용인대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "용인대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "용인대학교 공식 홈페이지",
+     "url": "https://graduate.yongin.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gangnam",
+   "name": "강남대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "강남대학교 대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "강남대학교 공식 홈페이지",
+     "url": "https://grd.kangnam.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "anyang",
+   "name": "안양대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "안양대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.anyang.ac.kr/grad/"
+    },
+    {
+     "label": "안양대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.anyang.ac.kr/grad/entrance/recruitment-guidelines.do"
+    }
+   ]
+  },
+  {
+   "id": "sungkyul",
+   "name": "성결대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "성결대학교 공식 홈페이지",
+     "url": "https://grad.sungkyul.ac.kr/"
+    },
+    {
+     "label": "성결대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.sungkyul.ac.kr/grad/3816/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "hanse",
+   "name": "한세대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한세대학교 공식 홈페이지",
+     "url": "https://graduate.hansei.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "hyupsung",
+   "name": "협성대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "협성대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "협성대학교 공식 홈페이지",
+     "url": "https://www.uhs.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "pyeongtaek",
+   "name": "평택대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "평택대학교 대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "평택대학교 공식 홈페이지",
+     "url": "https://graduate.ptu.ac.kr/"
+    },
+    {
+     "label": "평택대학교 대학원 입학·모집요강 안내",
+     "url": "https://graduate.ptu.ac.kr/graduate/3443/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "shinhan",
+   "name": "신한대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "신한대학교 일반대학원 공식 페이지.",
+   "sources": [
+    {
+     "label": "신한대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.shinhan.ac.kr/graduate/3084/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "eulji",
+   "name": "을지대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "을지대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "을지대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.eulji.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "cha",
+   "name": "차의과학대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "차의과학대학교 일반대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "차의과학대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.cha.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "daejin",
+   "name": "대진대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대진대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "대진대학교 공식 홈페이지",
+     "url": "https://grad.daejin.ac.kr/grad/index.do"
+    }
+   ]
+  },
+  {
+   "id": "hwasung",
+   "name": "화성의과학대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "화성의과학대학교 공식 홈페이지",
+     "url": "https://www.hsmu.ac.kr/web/main/index.do"
+    }
+   ]
+  },
+  {
+   "id": "cku",
+   "name": "가톨릭관동대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "가톨릭관동대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "가톨릭관동대학교 공식 홈페이지",
+     "url": "https://grad.cku.ac.kr/"
+    },
+    {
+     "label": "가톨릭관동대학교 대학원 입학·모집요강 안내",
+     "url": "https://ipsi.cku.ac.kr/grad/index.do"
+    }
+   ]
+  },
+  {
+   "id": "kyungdong",
+   "name": "경동대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": " (검증 시점 HTTP 400)",
+   "sources": [
+    {
+     "label": "경동대학교 공식 홈페이지",
+     "url": "https://www.kduniv.ac.kr/kor/Main.do"
+    }
+   ]
+  },
+  {
+   "id": "sangji",
+   "name": "상지대학교",
+   "gradSchool": "대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "상지대학교 대학원 공식 홈페이지.",
+   "sources": [
+    {
+     "label": "상지대학교 대학원 공식 홈페이지",
+     "url": "https://www.sangji.ac.kr/grad/"
+    }
+   ]
+  },
+  {
+   "id": "halla",
+   "name": "한라대학교",
+   "gradSchool": "정보산업대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한라대학교 정보산업대학원 공식 홈페이지(일반대학원 설치 여부는 원문 확인 필요).",
+   "sources": [
+    {
+     "label": "한라대학교 정보산업대학원 공식 홈페이지",
+     "url": "https://graduate.halla.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "semyung",
+   "name": "세명대학교",
+   "gradSchool": "일반·경영행정복지대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "세명대학교 일반·경영행정복지대학원 공식 홈페이지. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "세명대학교 공식 홈페이지",
+     "url": "https://smugrade.semyung.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "jungwon",
+   "name": "중원대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "중원대학교 공식 홈페이지",
+     "url": "https://ipsi.jwu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "uwon",
+   "name": "유원대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "유원대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "유원대학교 공식 홈페이지",
+     "url": "https://graduate.u1.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "keudong",
+   "name": "극동대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "극동대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.kdu.ac.kr/graduate/"
+    }
+   ]
+  },
+  {
+   "id": "seowon",
+   "name": "서원대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "서원대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "서원대학교 공식 홈페이지",
+     "url": "https://www.seowon.ac.kr/grad/"
+    },
+    {
+     "label": "서원대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.seowon.ac.kr/grad/9843/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "chungwoon",
+   "name": "청운대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "청운대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "청운대학교 공식 홈페이지",
+     "url": "https://egrad.chungwoon.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "joongbu",
+   "name": "중부대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "중부대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "중부대학교 공식 홈페이지",
+     "url": "https://grad.joongbu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "nazarene",
+   "name": "나사렛대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "나사렛대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "나사렛대학교 공식 홈페이지",
+     "url": "https://grad.kornu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "hanseo",
+   "name": "한서대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한서대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "한서대학교 공식 홈페이지",
+     "url": "https://graduate.hanseo.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "dhu",
+   "name": "대구한의대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대구한의대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "대구한의대학교 공식 홈페이지",
+     "url": "https://www.dhu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kyungwoon",
+   "name": "경운대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "경운대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "경운대학교 공식 홈페이지",
+     "url": "https://www.ikw.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kiu",
+   "name": "경일대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "경일대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "경일대학교 공식 홈페이지",
+     "url": "https://grad.kiu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "dongyang",
+   "name": "동양대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "동양대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "동양대학교 공식 홈페이지",
+     "url": "https://grad.dyu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gimcheon",
+   "name": "김천대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "김천대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.gimcheon.ac.kr/"
+    },
+    {
+     "label": "김천대학교 대학원 입학·모집요강 안내",
+     "url": "https://acceptgrad.gimcheon.ac.kr/ipsi/ipsi00101.do"
+    }
+   ]
+  },
+  {
+   "id": "singyeongju",
+   "name": "신경주대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "신경주대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.sgu.ac.kr/"
+    },
+    {
+     "label": "신경주대학교 대학원 입학·모집요강 안내",
+     "url": "https://graduate.sgu.ac.kr/admissions/guides/general"
+    }
+   ]
+  },
+  {
+   "id": "uideok",
+   "name": "위덕대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "위덕대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "위덕대학교 공식 홈페이지",
+     "url": "https://grad.uu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "daeguarts",
+   "name": "대구예술대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대구예술대학교 입학 페이지(대학원 안내 포함 여부 확인 필요).",
+   "sources": [
+    {
+     "label": "대구예술대학교 공식 홈페이지",
+     "url": "https://ipsi.dgau.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gaya",
+   "name": "가야대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "가야대학교 입학 페이지(대학원 안내 포함 여부 확인 필요). (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "가야대학교 공식 홈페이지",
+     "url": "https://ipsi.kaya.ac.kr/Home/"
+    }
+   ]
+  },
+  {
+   "id": "changshin",
+   "name": "창신대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "창신대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "창신대학교 공식 홈페이지",
+     "url": "https://grad.cs.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "tongmyong",
+   "name": "동명대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "동명대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.tu.ac.kr/gs/"
+    },
+    {
+     "label": "동명대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.tu.ac.kr/gs/sub02_02.do"
+    }
+   ]
+  },
+  {
+   "id": "dongseo",
+   "name": "동서대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "동서대학교 입학 페이지(대학원 안내 포함 여부 확인 필요).",
+   "sources": [
+    {
+     "label": "동서대학교 공식 홈페이지",
+     "url": "https://ipsi.dongseo.ac.kr/ipsi/"
+    }
+   ]
+  },
+  {
+   "id": "kosin",
+   "name": "고신대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "고신대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "고신대학교 공식 홈페이지",
+     "url": "https://www.kosin.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "pusan_catholic",
+   "name": "부산가톨릭대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "부산가톨릭대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.cup.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "dongshin",
+   "name": "동신대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "동신대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "동신대학교 공식 홈페이지",
+     "url": "https://graduate.dsu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "chodang",
+   "name": "초당대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "초당대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.cdu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "sehan",
+   "name": "세한대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "세한대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "세한대학교 공식 홈페이지",
+     "url": "https://shgrad.sehan.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "youngsan",
+   "name": "영산대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "영산대학교 일반대학원 공식 홈페이지",
+     "url": "https://gra.ysu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "honam",
+   "name": "호남대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "호남대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "호남대학교 공식 홈페이지",
+     "url": "https://graduate.honam.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gwangjuwomen",
+   "name": "광주여자대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "광주여자대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "광주여자대학교 공식 홈페이지",
+     "url": "https://www.ghu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "nambu",
+   "name": "남부대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "남부대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.nambu.ac.kr/"
+    },
+    {
+     "label": "남부대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.nambu.ac.kr/ipsi/index.do"
+    }
+   ]
+  },
+  {
+   "id": "songwon",
+   "name": "송원대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "송원대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "송원대학교 공식 홈페이지",
+     "url": "https://graduate.songwon.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "woosuk",
+   "name": "우석대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "우석대학교 대학원 공식 도메인. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "우석대학교 공식 홈페이지",
+     "url": "https://grad.woosuk.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "jejuintl",
+   "name": "제주국제대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "제주국제대학교 공식 홈페이지(검증 시점 접속 불가). 대학원 페이지 확인 필요.",
+   "sources": [
+    {
+     "label": "제주국제대학교 공식 홈페이지",
+     "url": "https://www.jeju.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kkotdongne",
+   "name": "가톨릭꽃동네대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "가톨릭꽃동네대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "가톨릭꽃동네대학교 공식 홈페이지",
+     "url": "https://www.kkot.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "methodist",
+   "name": "감리교신학대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "감리교신학대학교 공식 홈페이지. 대학원 페이지 별도 확인 필요.",
+   "sources": [
+    {
+     "label": "감리교신학대학교 공식 홈페이지",
+     "url": "https://www.mtu.ac.kr/mtu/main/main.do?mId=1"
+    }
+   ]
+  },
+  {
+   "id": "kangseo",
+   "name": "강서대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "강서대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.gangseo.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gjcatholic",
+   "name": "광주가톨릭대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "광주가톨릭대학교 입학안내 페이지.",
+   "sources": [
+    {
+     "label": "광주가톨릭대학교 공식 홈페이지",
+     "url": "https://admission.gjc.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "gwangju",
+   "name": "광주대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "광주대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.gwangju.ac.kr/"
+    },
+    {
+     "label": "광주대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.gwangju.ac.kr/page/?site=grad&mn=1447"
+    }
+   ]
+  },
+  {
+   "id": "geumgang",
+   "name": "금강대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "금강대학교 대학원 공식 도메인. (검증 시점 HTTP 400)",
+   "sources": [
+    {
+     "label": "금강대학교 공식 홈페이지",
+     "url": "https://www.ggu.ac.kr/graduate/"
+    }
+   ]
+  },
+  {
+   "id": "daeshin",
+   "name": "대신대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대신대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "대신대학교 공식 홈페이지",
+     "url": "https://www.daeshin.ac.kr/g_graduate/"
+    }
+   ]
+  },
+  {
+   "id": "djcatholic",
+   "name": "대전가톨릭대학교",
+   "gradSchool": "대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대전가톨릭대학교 대학원 안내 페이지.",
+   "sources": [
+    {
+     "label": "대전가톨릭대학교 공식 홈페이지",
+     "url": "https://www.dcatholic.ac.kr/univ/s2/graduate.php"
+    }
+   ]
+  },
+  {
+   "id": "djtheology",
+   "name": "대전신학대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대전신학대학교 입학 페이지(대학원 안내 포함 여부 확인 필요). (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "대전신학대학교 공식 홈페이지",
+     "url": "https://ipsi.daejeon.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "luther",
+   "name": "루터대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "루터대학교 공식 홈페이지",
+     "url": "http://ltu-admission.ac.kr/board/"
+    },
+    {
+     "label": "루터대학교 대학원 입학·모집요강 안내",
+     "url": "http://ltu-admission.ac.kr/board/bbs/board.php?bo_table=601"
+    }
+   ]
+  },
+  {
+   "id": "mpcatholic",
+   "name": "목포가톨릭대학교",
+   "gradSchool": "보건복지대학원",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "목포가톨릭대학교 보건복지대학원 공식 페이지.",
+   "sources": [
+    {
+     "label": "목포가톨릭대학교 보건복지대학원 공식 홈페이지",
+     "url": "http://www.mcu.ac.kr/grad"
+    }
+   ]
+  },
+  {
+   "id": "bsjangsin",
+   "name": "부산장신대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "부산장신대학교 공식 홈페이지",
+     "url": "https://ipsi.bpu.ac.kr/Board/"
+    },
+    {
+     "label": "부산장신대학교 대학원 입학·모집요강 안내",
+     "url": "https://ipsi.bpu.ac.kr/Board/BoardList.aspx?BoardMstNo=8"
+    }
+   ]
+  },
+  {
+   "id": "seoulchristian",
+   "name": "서울기독대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "서울기독대학교 대학원 안내 페이지.",
+   "sources": [
+    {
+     "label": "서울기독대학교 공식 홈페이지",
+     "url": "https://www.scu.ac.kr/study/graduate/general"
+    }
+   ]
+  },
+  {
+   "id": "seoultheology",
+   "name": "서울신학대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "서울신학대학교 대학원 공식 도메인(응답 확인).",
+   "sources": [
+    {
+     "label": "서울신학대학교 공식 홈페이지",
+     "url": "https://gs.stu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "seouljangsin",
+   "name": "서울장신대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "서울장신대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.sjs.ac.kr/admission/w_05ed/5200.php"
+    }
+   ]
+  },
+  {
+   "id": "hanyoung",
+   "name": "서울한영대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "서울한영대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.shyu.ac.kr/"
+    },
+    {
+     "label": "서울한영대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.shyu.ac.kr/fro_end/html/dep_03/3200.php"
+    }
+   ]
+  },
+  {
+   "id": "skhu",
+   "name": "성공회대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "성공회대학교 대학원 공식 도메인(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "성공회대학교 공식 홈페이지",
+     "url": "https://gs.skhu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "swcatholic",
+   "name": "수원가톨릭대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "수원가톨릭대학교 공식 홈페이지(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "수원가톨릭대학교 공식 홈페이지",
+     "url": "https://www.suwoncatholic.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "asin",
+   "name": "아신대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "아신대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.acts.ac.kr/grad/"
+    },
+    {
+     "label": "아신대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.acts.ac.kr/grad/design/contents10.asp?code=211010"
+    }
+   ]
+  },
+  {
+   "id": "yswbu",
+   "name": "영산선학대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "영산선학대학교 공식 홈페이지(검색 인덱스 확인, 검증 시점 접근 제한 403).",
+   "sources": [
+    {
+     "label": "영산선학대학교 공식 홈페이지",
+     "url": "https://youngsan.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "yesu",
+   "name": "예수대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "예수대학교 공식 홈페이지(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "예수대학교 공식 홈페이지",
+     "url": "https://www.jesus.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "icatholic",
+   "name": "인천가톨릭대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "인천가톨릭대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.iccu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "puts",
+   "name": "장로회신학대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "장로회신학대학교 공식 홈페이지(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "장로회신학대학교 공식 홈페이지",
+     "url": "https://www.puts.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "seungga",
+   "name": "중앙승가대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "중앙승가대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.sangha.ac.kr/GRADUATE/"
+    },
+    {
+     "label": "중앙승가대학교 대학원 입학·모집요강 안내",
+     "url": "https://www.sangha.ac.kr/GRADUATE/?ACT=ADMISSION_GRADUATE"
+    }
+   ]
+  },
+  {
+   "id": "chongshin",
+   "name": "총신대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "총신대학교 일반대학원 공식 홈페이지",
+     "url": "https://graduate.csu.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "chugye",
+   "name": "추계예술대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "추계예술대학교 대학원 공식 도메인.",
+   "sources": [
+    {
+     "label": "추계예술대학교 공식 홈페이지",
+     "url": "https://grad.chugye.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "calvin",
+   "name": "칼빈대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "칼빈대학교 공식 홈페이지(검색 인덱스 확인, 검증 시점 접속 불가).",
+   "sources": [
+    {
+     "label": "칼빈대학교 공식 홈페이지",
+     "url": "http://www.calvin.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kbible",
+   "name": "한국성서대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "한국성서대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.bible.ac.kr/"
+    },
+    {
+     "label": "한국성서대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.bible.ac.kr/ko/start"
+    }
+   ]
+  },
+  {
+   "id": "chimrye",
+   "name": "한국침례신학대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한국침례신학대학교 공식 홈페이지. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "한국침례신학대학교 공식 홈페이지",
+     "url": "https://www.kbtus.ac.kr/kor"
+    }
+   ]
+  },
+  {
+   "id": "hanshin",
+   "name": "한신대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한신대학교 일반대학원 공식 페이지(경기캠퍼스).",
+   "sources": [
+    {
+     "label": "한신대학교 일반대학원 공식 홈페이지",
+     "url": "https://www.hs.ac.kr/grad_gyeonggi/16814/subview.do"
+    }
+   ]
+  },
+  {
+   "id": "hnth",
+   "name": "호남신학대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "호남신학대학교 공식 홈페이지",
+     "url": "https://ipsi.htus.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "howon",
+   "name": "호원대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "호원대학교 공식 홈페이지(검색 인덱스 확인, 검증 시점 접속 제한).",
+   "sources": [
+    {
+     "label": "호원대학교 공식 홈페이지",
+     "url": "https://www.howon.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "kwangshin",
+   "name": "광신대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "광신대학교 공식 홈페이지. (검증 시점 HTTP 무응답 — 공식 도메인·검색 결과 기준)",
+   "sources": [
+    {
+     "label": "광신대학교 공식 홈페이지",
+     "url": "https://www.kwangshin.ac.kr/"
+    }
+   ]
+  },
+  {
+   "id": "ytus",
+   "name": "영남신학대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "영남신학대학교 일반대학원 공식 페이지.",
+   "sources": [
+    {
+     "label": "영남신학대학교 일반대학원 공식 홈페이지",
+     "url": "https://ytus.ac.kr/graduate"
+    }
+   ]
+  },
+  {
+   "id": "hanil",
+   "name": "한일장신대학교",
+   "gradSchool": "확인 불가",
+   "division": "확인 불가",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "한일장신대학교 입학정보 페이지(일반대학원 포함).",
+   "sources": [
+    {
+     "label": "한일장신대학교 공식 홈페이지",
+     "url": "https://www.hanil.ac.kr/portal/ipsi/main/main.do"
+    }
+   ]
+  },
+  {
+   "id": "yewon",
+   "name": "예원예술대학교",
+   "gradSchool": "일반대학원",
+   "division": "general",
+   "term": "확인 불가",
+   "schedule": {
+    "application": "확인 불가"
+   },
+   "eligibility": {
+    "master": "확인 불가",
+    "doctor": "확인 불가",
+    "integrated": "확인 불가",
+    "notes": "학과별 추가 자격은 공식 모집요강 원문 확인 필요"
+   },
+   "evaluation": [
+    {
+     "scope": "확인 불가",
+     "detail": "전형 요소·배점은 공식 모집요강 원문 확인 필요"
+    }
+   ],
+   "english": "확인 불가",
+   "documents": [
+    "확인 불가 — 공식 모집요강 원문 확인 필요"
+   ],
+   "tuition": null,
+   "scholarship": "확인 불가",
+   "graduation": "확인 불가",
+   "researchInfo": "확인 불가 — 각 학과·대학원 홈페이지에서 확인",
+   "notes": "대학원 공식 홈페이지 확인(2027-01-01 기준). 세부 모집요강·일정은 공식 자료 원문 확인 필요.",
+   "sources": [
+    {
+     "label": "예원예술대학교 일반대학원 공식 홈페이지",
+     "url": "https://grad.yewon.ac.kr/"
+    },
+    {
+     "label": "예원예술대학교 대학원 입학·모집요강 안내",
+     "url": "https://grad.yewon.ac.kr/sub.jsp?sID=02"
     }
    ]
   }

@@ -239,8 +239,8 @@ def hub_html():
     for s, count, sub in [
         ("jeongsi", "202", "202개 대학 · 70% 컷"),
         ("susi", "202", "202개 대학 · 수능최저"),
-        ("transfer", "29", "29개 대학"),
-        ("graduate", "22", "22개 대학"),
+        ("transfer", "202", "202개 대학"),
+        ("graduate", "202", "202개 대학"),
     ]:
         sec = next(x for x in SECTIONS if x["key"] == s)
         tiles.append(
@@ -352,7 +352,7 @@ CONFIGS = [
         "--deep:#0E4F4B;--mid:#0F766E;--bright:#0F766E;"
         "--glow:rgba(45,212,191,.36);--tint:#99F6E4;--ink:#0F766E;--soft:#CCFBF1;--tint2:#2DD4BF;",
         '<span class="yr">2027 전기</span>편입모집요강',
-        '29개 대학',
+        '202개 대학',
         [badge("일반 · 학사편입"), badge("전형 · 일정 비교"), AI],
         bars_card("편입한입", "전형 비교", ["일반편입", "학사편입"],
                   [("모집인원", 74), ("선수학점", 48), ("공인영어", 86), ("원서 마감", 62)],
@@ -364,7 +364,7 @@ CONFIGS = [
         "--deep:#3F1580;--mid:#5B21B6;--bright:#5B21B6;"
         "--glow:rgba(167,139,250,.42);--tint:#DDD6FE;--ink:#5B21B6;--soft:#EDE9FE;--tint2:#A78BFA;",
         '<span class="yr">2027 전기</span>대학원모집요강',
-        '22개 대학',
+        '202개 대학',
         [badge("등록금 · 장학 통계"), badge("일정 · 요건 비교"), AI],
         bars_card("대학원한입", "등록금 · 장학", ["일반대학원", "전문·특수"],
                   [("등록금", 70), ("장학금", 52), ("모집 일정", 82), ("영어 요건", 44)],

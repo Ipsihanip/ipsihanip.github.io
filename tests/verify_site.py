@@ -234,8 +234,8 @@ def main():
                            ("/jeongsi/score-85.html", ["백분위 85로 갈 수 있는 대학", "70% 컷 기준 참고용"]),
                            ("/susi/suneung.html", ["2027 수시 수능최저학력기준 대학별 정리", "수능최저 조합 계산기"]),
                            ("/susi/suneung/snu.html", ["서울대학교 2027 수시 수능최저학력기준"]),
-                           ("/transfer/", ["편입한입", "29개 대학", "공인영어", "건국대학교"]),
-                           ("/graduate/", ["대학원한입", "대학원 제도 개요", "22개 대학", "서울대학교"])]:
+                           ("/transfer/", ["편입한입", "202개 대학", "공인영어", "건국대학교"]),
+                           ("/graduate/", ["대학원한입", "대학원 제도 개요", "202개 대학", "서울대학교"])]:
             ctx, pg, errs = new_page(390, 844, True, "light")
             pg.goto(base + path, wait_until="networkidle")
             pg.wait_for_timeout(300)
@@ -289,7 +289,10 @@ def main():
         ctx, pg, errs = new_page(390, 844, True, "light")
         pg.goto(base + "/transfer/?q=건국대", wait_until="networkidle")
         pg.wait_for_timeout(300)
-        check("편입 ?q=건국대 → 1개 대학", pg.locator("#compare-table tbody tr:visible").count() == 1 and pg.input_value("#q") == "건국대",
+        _gun = [u["name"] for u in _tr if "건국대" in u["name"]]
+        check("편입 ?q=건국대 → %d개 대학(건국대·글로컬)" % len(_gun),
+              pg.locator("#compare-table tbody tr:visible").count() == len(_gun) and pg.input_value("#q") == "건국대"
+              and pg.locator("#compare-table tbody tr:visible .u-link").first.text_content() == "건국대학교",
               pg.locator("#compare-table tbody tr:visible").count())
         check("편입 허브 aria-live·skip·TOP", pg.get_attribute("#count", "aria-live") == "polite"
               and pg.locator("a.skip").count() == 1 and pg.locator(".to-top").count() == 1)
@@ -336,7 +339,10 @@ def main():
         ctx, pg, errs = new_page(390, 844, True, "light")
         pg.goto(base + "/graduate/?q=서울대", wait_until="networkidle")
         pg.wait_for_timeout(300)
-        check("대학원 ?q=서울대 → 1개 대학", pg.locator("#compare-table tbody tr:visible").count() == 1 and pg.input_value("#q") == "서울대",
+        _seoul_top = [u["name"] for u in _gr if "서울대" in u["name"]]
+        check("대학원 ?q=서울대 → %d개 대학·1위 서울대학교" % len(_seoul_top),
+              pg.locator("#compare-table tbody tr:visible").count() == len(_seoul_top) and pg.input_value("#q") == "서울대"
+              and pg.locator("#compare-table tbody tr:visible .u-link").first.text_content() == "서울대학교",
               pg.locator("#compare-table tbody tr:visible").count())
         pg.click("#filter-reset")
         pg.wait_for_timeout(250)

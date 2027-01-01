@@ -1,6 +1,6 @@
 # 입시한입 — 통합 사이트 (ipsihanip.github.io)
 
-정시한입(`/jeongsi/`), 수시한입(`/susi/`), 편입한입(`/transfer/`, 2027 편입 모집요강 29개 대학), 대학원한입(`/graduate/`, 대학원 제도 개요 + 2027 전기 모집요강 22개 대학)을 **하나의 저장소·하나의 도메인**으로 묶은 통합 사이트입니다.
+정시한입(`/jeongsi/`), 수시한입(`/susi/`), 편입한입(`/transfer/`, 2027 편입 모집요강 202개 대학), 대학원한입(`/graduate/`, 대학원 제도 개요 + 2027 전기 모집요강 202개 대학)을 **하나의 저장소·하나의 도메인**으로 묶은 통합 사이트입니다.
 (2026-12-27 통합: 기존 `jeongsihanip.github.io`·`susihanip.github.io`는 새 경로로 넘기는 redirect 저장소로만 남깁니다.)
 
 ## 폴더 구조
@@ -14,19 +14,19 @@ ipsihanip.github.io/
 ├─ search.js             약칭 검색 공용 스크립트(건대·연대·SNU·의예·컴공… 대학·학과 별칭, 0건 오타 제안) — 정시·수시·편입·대학원 허브가 모두 로드
 ├─ apple-touch-icon.png · favicon.ico · favicon-32x32.png · icons/icon-192.png · icons/icon-512.png
 ├─ robots.txt            /stats/ 만 차단, 전체 허용 + Sitemap
-├─ sitemap.xml           전체 URL 564개 (tools/build_sitemap.py 생성)
+├─ sitemap.xml           전체 URL 937개 (tools/build_sitemap.py 생성)
 ├─ llms.txt              AI 크롤러용 사이트 요약
-├─ transfer/             편입한입 (2027 전기 편입학 모집요강 29개 대학)
+├─ transfer/             편입한입 (2027 전기 편입학 모집요강 202개 대학)
 │  ├─ index.html         검색·필터·비교표 허브 (지역·전형 유형·공인영어 반영 여부, ?q= 공유)
-│  ├─ data/transfer.json 조사 데이터(meta + universities 29)
-│  ├─ u/{uid}.html       대학별 편입 모집요강 요약 29장
-│  ├─ sitemap.xml        허브 + /u/ 29장
+│  ├─ data/transfer.json 조사 데이터(meta + universities 202)
+│  ├─ u/{uid}.html       대학별 편입 모집요강 요약 202장
+│  ├─ sitemap.xml        허브 + /u/ 202장
 │  └─ tools/build_pages.py   허브·/u/·sitemap 생성기 (+ 루트 sitemap 호출)
-├─ graduate/             대학원한입 (제도 개요 + 2027 전기 모집요강 22개 대학)
+├─ graduate/             대학원한입 (제도 개요 + 2027 전기 모집요강 202개 대학)
 │  ├─ index.html         제도 개요(일반/전문/특수·수업연한·모집시기·표준 지표 12·등록금·장학) + 검색·필터·비교표 허브
-│  ├─ data/grad.json     조사 데이터(meta + system + universities 22)
-│  ├─ u/{uid}.html       대학별 대학원 모집요강 요약 22장
-│  ├─ sitemap.xml        허브 + /u/ 22장
+│  ├─ data/grad.json     조사 데이터(meta + system + universities 202)
+│  ├─ u/{uid}.html       대학별 대학원 모집요강 요약 202장
+│  ├─ sitemap.xml        허브 + /u/ 202장
 │  └─ tools/build_pages.py   허브·/u/·sitemap 생성기 (+ 루트 sitemap 호출)
 ├─ stats/                한입 스탯 대시보드 (noindex, /stats/)
 ├─ tools/build_sitemap.py        루트 sitemap 생성기 (jeongsi·susi·transfer·graduate 섹션 sitemap 합침)
@@ -54,8 +54,8 @@ git add -A && git commit -m "..." && git push origin main   # → https://ipsiha
 
 | 바꾼 것 | 실행 |
 |---|---|
-| `transfer/data/transfer.json` | `python3 transfer/tools/build_pages.py` (→ `transfer/index.html` 허브 + `/transfer/u/` 29장 + `transfer/sitemap.xml` + 루트 `sitemap.xml`) |
-| `graduate/data/grad.json` | `python3 graduate/tools/build_pages.py` (→ `graduate/index.html` 허브 + `/graduate/u/` 22장 + `graduate/sitemap.xml` + 루트 `sitemap.xml`) |
+| `transfer/data/transfer.json` | `python3 transfer/tools/build_pages.py` (→ `transfer/index.html` 허브 + `/transfer/u/` 202장 + `transfer/sitemap.xml` + 루트 `sitemap.xml`) |
+| `graduate/data/grad.json` | `python3 graduate/tools/build_pages.py` (→ `graduate/index.html` 허브 + `/graduate/u/` 202장 + `graduate/sitemap.xml` + 루트 `sitemap.xml`) |
 | `jeongsi/data/universities.json`·`cutoffs.json`·`depts.json` | `cd jeongsi && python3 tools/build_u_pages.py` (→ `/u/` 197장 + `jeongsi/sitemap.xml` + `jeongsi/index.html` 대학 링크 + 루트 `sitemap.xml`) → 이어서 `python3 tools/build_hub_pages.py` (→ `schedule.html`·`score-*.html`) |
 | `susi/data/universities.json`·`cutoffs.json`·`depts.json`·`suneung.json` | `cd susi && python3 tools/build_u_pages.py` → `python3 tools/build_suneung_pages.py` (→ `suneung.html`·`suneung/*.html`) |
 | 루트 sitemap만 | `python3 tools/build_sitemap.py` |

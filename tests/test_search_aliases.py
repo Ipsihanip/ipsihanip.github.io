@@ -332,7 +332,8 @@ def main():
         for q, want in (("건대", "건국대학교"), ("연대", "연세대학교"), ("고대", "고려대학교"), ("SNU", "서울대학교")):
             pg.fill("#q", q)
             pg.wait_for_timeout(300)
-            check("편입 ‘%s’ → %s" % (q, want), rows_names() == [want], rows_names())
+            # 202개 대학 데이터에서는 캠퍼스·유사명(글로컬·미래·세종·서울교대 등)이 함께 잡히므로 1위 대학으로 확인
+            check("편입 ‘%s’ → 1위 %s" % (q, want), rows_names()[:1] == [want], rows_names()[:4])
         pg.fill("#q", "서울 대학교")
         pg.wait_for_timeout(300)
         check("편입 ‘서울 대학교’ → 서울대학교 1위", rows_names()[:1] == ["서울대학교"], rows_names()[:3])
@@ -352,9 +353,9 @@ def main():
         if sug.count():
             sug.click()
             pg.wait_for_timeout(350)
-            check("편입 제안 클릭 → ‘서울대’ · 서울대학교 1곳",
-                  pg.input_value("#q") == "서울대" and rows_names() == ["서울대학교"] and not pg.locator("#empty").is_visible(),
-                  (pg.input_value("#q"), rows_names()))
+            check("편입 제안 클릭 → ‘서울대’ · 1위 서울대학교",
+                  pg.input_value("#q") == "서울대" and rows_names()[:1] == ["서울대학교"] and not pg.locator("#empty").is_visible(),
+                  (pg.input_value("#q"), rows_names()[:4]))
 
         pg.click('#filter-reset') if pg.locator('#filter-reset').is_visible() else None
         pg.wait_for_timeout(300)
@@ -365,11 +366,12 @@ def main():
         check("편입 지역=서울 + ‘건대’ → 건국대학교 1곳", rows_names() == ["건국대학교"], rows_names())
         pg.click('.chip[data-filter="region"][data-value="지방"]')
         pg.wait_for_timeout(300)
-        check("편입 지역=지방 + ‘건대’ → 0곳(제안 없음)",
-              len(rows_names()) == 0 and pg.locator("#suggest [data-suggest]").count() == 0, rows_names())
+        check("편입 지역=지방 + ‘건대’ → 건국대학교 글로컬캠퍼스 1곳",
+              rows_names() == ["건국대학교 글로컬캠퍼스"] and pg.locator("#suggest [data-suggest]").count() == 0, rows_names())
         pg.click("#filter-reset")
         pg.wait_for_timeout(300)
-        check("편입 초기화 → 29개 대학 복귀", len(rows_names()) == 29, len(rows_names()))
+        _tr_n = len(json.load(open(os.path.join(ROOT, "transfer", "data", "transfer.json"), encoding="utf-8"))["universities"])
+        check("편입 초기화 → %d개 대학 복귀" % _tr_n, len(rows_names()) == _tr_n, len(rows_names()))
 
         info = pg.evaluate(PROBE)
         check("편입 390px 가로 넘침 0 · 콘솔 오류 0", info["scrollW"] <= info["clientW"] + 1 and not info["over"] and not errs, (info, errs[:2]))
@@ -387,7 +389,8 @@ def main():
         for q, want in (("건대", "건국대학교"), ("연대", "연세대학교"), ("SNU", "서울대학교")):
             pg.fill("#q", q)
             pg.wait_for_timeout(300)
-            check("대학원 ‘%s’ → %s" % (q, want), g_rows() == [want], g_rows())
+            # 캠퍼스·유사명이 함께 잡히므로 1위 대학으로 확인
+            check("대학원 ‘%s’ → 1위 %s" % (q, want), g_rows()[:1] == [want], g_rows()[:4])
         pg.fill("#q", "서울 대학교")
         pg.wait_for_timeout(300)
         check("대학원 ‘서울 대학교’ → 서울대학교 1위", g_rows()[:1] == ["서울대학교"], g_rows()[:3])
@@ -410,12 +413,13 @@ def main():
         if sug.count():
             sug.click()
             pg.wait_for_timeout(350)
-            check("대학원 제안 클릭 → ‘서울대’ · 서울대학교 1곳",
-                  pg.input_value("#q") == "서울대" and g_rows() == ["서울대학교"] and not pg.locator("#empty").is_visible(),
-                  (pg.input_value("#q"), g_rows()))
+            check("대학원 제안 클릭 → ‘서울대’ · 1위 서울대학교",
+                  pg.input_value("#q") == "서울대" and g_rows()[:1] == ["서울대학교"] and not pg.locator("#empty").is_visible(),
+                  (pg.input_value("#q"), g_rows()[:4]))
         pg.click("#filter-reset")
         pg.wait_for_timeout(300)
-        check("대학원 초기화 → 22개 대학 복귀", len(g_rows()) == 22, len(g_rows()))
+        _gr_n = len(json.load(open(os.path.join(ROOT, "graduate", "data", "grad.json"), encoding="utf-8"))["universities"])
+        check("대학원 초기화 → %d개 대학 복귀" % _gr_n, len(g_rows()) == _gr_n, len(g_rows()))
 
         info = pg.evaluate(PROBE)
         check("대학원 390px 가로 넘침 0 · 콘솔 오류 0", info["scrollW"] <= info["clientW"] + 1 and not info["over"] and not errs, (info, errs[:2]))

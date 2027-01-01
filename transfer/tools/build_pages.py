@@ -5,10 +5,10 @@
 사용(저장소 루트에서):
   python3 transfer/tools/build_pages.py
 
-입력:  transfer/data/transfer.json  (meta + universities 29개 대학)
+입력:  transfer/data/transfer.json  (meta + universities 202개 대학)
 출력:  transfer/index.html           (검색·필터·비교표 허브 — 정적 행 + JS 필터)
-       transfer/u/{uid}.html         (29장 — 요약·지원자격·전형요소·공인영어·일정·경쟁률·FAQ·공식자료)
-       transfer/sitemap.xml          (허브 + /u/ 29장)
+       transfer/u/{uid}.html         (202장 — 요약·지원자격·전형요소·공인영어·일정·경쟁률·FAQ·공식자료)
+       transfer/sitemap.xml          (허브 + /u/ 202장)
        루트 sitemap.xml              (tools/build_sitemap.py 자동 실행)
 
 법적 원칙:
@@ -30,7 +30,7 @@ BASE = "https://ipsihanip.github.io/transfer"
 GA = "G-MZ5B4J0HXY"
 NAVY = "#0F766E"  # 섹션 시그니처 컬러(라이트) — theme-color·헤더 대표색
 OG_IMAGE = "https://ipsihanip.github.io/transfer/og/og-transfer.png?v=20261231"
-OG_IMAGE_ALT = "편입한입 — 2027 전기 편입모집요강 · 29개 대학"
+OG_IMAGE_ALT = "편입한입 — 2027 전기 편입모집요강 · 202개 대학"
 
 DEFAULT_DISCLAIMER = ("본 데이터는 각 대학이 공개한 모집요강을 요약한 참고 자료이며 공식 모집요강 원문을 대체하지 않습니다. "
                       "지원 전 반드시 해당 대학 입학처의 최신 모집요강 원문을 확인하세요. 모집인원·일정·전형방법은 대학 사정에 따라 변경될 수 있습니다.")
@@ -222,10 +222,21 @@ def eval_summary(u):
     return " / ".join(out) if out else "확인 불가"
 
 
+def quota_text(v):
+    """모집인원 값 표시 — 정수는 'N명', 문자열('확인 불가' 등)은 그대로, None·빈 값은 '미시행'."""
+    if v is None:
+        return "미시행"
+    if isinstance(v, bool):
+        return str(v)
+    if isinstance(v, (int, float)):
+        return "%s명" % (int(v) if float(v).is_integer() else v)
+    t = str(v).strip()
+    return t if t else "미시행"
+
+
 def quota_short(u):
     q = u.get("quota") or {}
-    g, b = q.get("general"), q.get("bachelor")
-    return "일반 %s · 학사 %s" % (g if g else "미시행", b if b else "미시행")
+    return "일반 %s · 학사 %s" % (quota_text(q.get("general")), quota_text(q.get("bachelor")))
 
 
 def haystack(u, meta):
@@ -573,7 +584,7 @@ def build_hub(data):
         other = q.get("other")
         quota_cell = ('<span class="num"><span class="lab">일반</span>%s</span><br>'
                       '<span class="num"><span class="lab">학사</span>%s</span>') % (
-            (str(g) + "명") if g else "미시행", (str(b) + "명") if b else "미시행")
+            esc(quota_text(g)), esc(quota_text(b)))
         if other and str(other).strip() not in ("-", ""):
             quota_cell += '<span class="cell-sub">그 외: %s</span>' % esc(other)
         eng_cell = '<div class="badge-row"><span class="badge %s">%s</span></div><div class="clamp">%s</div>' % (
@@ -781,7 +792,7 @@ def faq_for(u, meta):
         other_txt = " 그 외 전형은 ‘%s’입니다." % other
     items.append(("%s 2027 편입 모집인원은?" % name,
                   "공개된 요강 기준 일반편입 %s, 학사편입 %s입니다.%s 세부 모집단위 인원은 입학처 모집요강에서 확인하세요." % (
-                      ("%s명" % g) if g else "미시행", ("%s명" % b) if b else "미시행", other_txt)))
+                      quota_text(g), quota_text(b), other_txt)))
     mc = plain(val(el.get("minCredits"), "원문 확인 필요"))
     items.append(("%s 편입 선수학점 기준은?" % name,
                   "요약 기준 ‘%s’입니다. 단과대·모집단위별로 기준이 다를 수 있으니 지원 전 모집요강 원문에서 확인하세요." % mc))
@@ -838,8 +849,8 @@ def build_u(u, data, all_unis, grad_ids, jeongsi_ids, susi_ids, today):
     # ── 핵심 요약 facts ──
     facts = [
         ("캠퍼스·지역", " · ".join([x for x in [u.get("campus"), u.get("region")] if x]) or "확인 불가"),
-        ("일반편입", ("%s명" % g) if g else "미시행"),
-        ("학사편입", ("%s명" % b) if b else "미시행"),
+        ("일반편입", quota_text(g)),
+        ("학사편입", quota_text(b)),
     ]
     if other and str(other).strip() not in ("-", ""):
         facts.append(("그 외 전형", str(other)))

@@ -5,10 +5,10 @@
 사용(저장소 루트에서):
   python3 graduate/tools/build_pages.py
 
-입력:  graduate/data/grad.json  (meta + system 제도 개요 + universities 22개 대학)
+입력:  graduate/data/grad.json  (meta + system 제도 개요 + universities 202개 대학)
 출력:  graduate/index.html       (제도 개요 + 검색·필터·비교표 허브)
-       graduate/u/{uid}.html     (22장 — 요약·일정·자격·전형요소·영어·서류·등록금·졸업·FAQ·공식자료)
-       graduate/sitemap.xml      (허브 + /u/ 22장)
+       graduate/u/{uid}.html     (202장 — 요약·일정·자격·전형요소·영어·서류·등록금·졸업·FAQ·공식자료)
+       graduate/sitemap.xml      (허브 + /u/ 202장)
        루트 sitemap.xml          (tools/build_sitemap.py 자동 실행)
 
 법적 원칙:
@@ -30,7 +30,7 @@ BASE = "https://ipsihanip.github.io/graduate"
 GA = "G-MZ5B4J0HXY"
 NAVY = "#5B21B6"  # 섹션 시그니처 컬러(라이트) — theme-color·헤더 대표색
 OG_IMAGE = "https://ipsihanip.github.io/graduate/og/og-graduate.png?v=20261231"
-OG_IMAGE_ALT = "대학원한입 — 2027 전기 대학원모집요강 · 22개 대학"
+OG_IMAGE_ALT = "대학원한입 — 2027 전기 대학원모집요강 · 202개 대학"
 
 DEFAULT_DISCLAIMER = ("본 데이터는 각 대학이 공개한 모집요강과 법령·공공 통계를 요약한 참고 자료이며 공식 모집요강 원문을 대체하지 않습니다. "
                       "지원 전 반드시 각 대학 대학원 입학처의 최신 모집요강 원문을 확인하세요. '확인 불가'는 공개 자료에서 확인하지 못한 항목입니다.")
