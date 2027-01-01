@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="입시한입" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="style.css?v=20261125" />
+<link rel="stylesheet" href="style.css?v=20270101" />
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -31,23 +31,80 @@
         <span>정시한입 · 수시한입 통합 대시보드</span>
       </span>
     </div>
-    <div class="top-meta">
-      <span class="live-dot" aria-hidden="true"></span>
-      <span id="updatedAt">집계 시각 불러오는 중</span>
+    <div class="top-actions">
+      <span class="top-meta" title="집계 기준 시각">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="updatedAt" class="meta-long">집계 시각 불러오는 중</span>
+        <span id="updatedAtShort" class="meta-short">불러오는 중</span>
+      </span>
+      <a class="top-home" href="/" title="입시한입 홈" aria-label="입시한입 홈">홈</a>
+      <div class="theme-switch" role="group" aria-label="화면 테마 선택">
+        <button type="button" data-theme-set="light" aria-pressed="false" title="라이트 모드" aria-label="라이트 모드">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.5 1.5M16.9 16.9l1.5 1.5M18.4 5.6l-1.5 1.5M7.1 16.9l-1.5 1.5"/></svg>
+        </button>
+        <button type="button" data-theme-set="dark" aria-pressed="false" title="다크 모드" aria-label="다크 모드">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 0 1 9.4 3.8a6.8 6.8 0 1 0 10.8 10.8Z"/></svg>
+        </button>
+      </div>
     </div>
   </div>
 </header>
 
 <main id="main">
   <div class="wrap">
+    <section class="page-head">
+      <p class="eyebrow">STATS HUB</p>
+      <h1>두 채널, <em>한 화면</em>에서.</h1>
+      <p class="lede">정시한입과 수시한입의 웹사이트 방문자·유입 경로·인기 페이지와 유튜브 조회수·구독자를 나란히 모았습니다. 유튜브 수치는 공개 페이지 실측, 웹사이트 수치는 GA4 실측입니다.</p>
+    </section>
 
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-head">
-        <p class="eyebrow">STATS HUB</p>
-        <h1>두 채널, <em>한 화면</em>에서.</h1>
-        <p class="lede">정시한입과 수시한입의 웹사이트 방문자·유입 경로·인기 페이지와 유튜브 조회수·구독자를 나란히 모았습니다. 유튜브 수치는 공개 페이지 실측, 웹사이트 수치는 GA4 실측입니다.</p>
-      </div>
+    <nav class="tabs" role="tablist" aria-label="통계 보기">
+      <button type="button" class="tab is-on" id="tab-overview" role="tab" aria-selected="true" aria-controls="panel-overview" data-tab="overview" tabindex="0">개요</button>
+      <button type="button" class="tab" id="tab-web" role="tab" aria-selected="false" aria-controls="panel-web" data-tab="web" tabindex="-1">웹</button>
+      <button type="button" class="tab" id="tab-yt" role="tab" aria-selected="false" aria-controls="panel-yt" data-tab="yt" tabindex="-1">유튜브</button>
+      <button type="button" class="tab" id="tab-all" role="tab" aria-selected="false" aria-controls="panel-all" data-tab="all" tabindex="-1">전체표</button>
+    </nav>
+
+    <!-- 개요 -->
+    <section class="panel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" data-panel="overview">
+      <p class="load-error" id="loadError" hidden></p>
+
+      <div class="kpi-rail" id="kpiRail" aria-label="핵심 지표"></div>
+      <div class="dots" id="kpiDots" role="group" aria-label="핵심 지표 카드 이동"></div>
+
+      <section class="card" aria-labelledby="ov-videos-title">
+        <div class="card-head">
+          <div class="card-head-txt">
+            <h2 class="card-title" id="ov-videos-title">인기 콘텐츠</h2>
+            <p class="card-sub">조회수 · 두 채널 영상 TOP 5</p>
+          </div>
+          <button type="button" class="card-link" data-gototab="yt">유튜브 전체 →</button>
+        </div>
+        <div class="list" id="ovVideoList"></div>
+      </section>
+
+      <section class="card" aria-labelledby="ov-pages-title">
+        <div class="card-head">
+          <div class="card-head-txt">
+            <h2 class="card-title" id="ov-pages-title">인기 페이지</h2>
+            <p class="card-sub">페이지뷰 · 두 사이트 상위 5</p>
+          </div>
+          <button type="button" class="card-link" data-gototab="web">웹 전체 →</button>
+        </div>
+        <div class="list" id="ovPageList"></div>
+      </section>
+
+      <section class="card" aria-labelledby="ov-src-title">
+        <div class="card-head">
+          <div class="card-head-txt">
+            <h2 class="card-title" id="ov-src-title">유입 경로</h2>
+            <p class="card-sub">방문자 수 · 두 사이트 합계</p>
+          </div>
+          <button type="button" class="card-link" data-gototab="web">사이트별 보기 →</button>
+        </div>
+        <div class="src-list" id="ovSourceList"></div>
+      </section>
+
       <nav class="quick" aria-label="빠른 링크">
         <a class="quick-link q-jeong" href="https://ipsihanip.github.io/jeongsi/" target="_blank" rel="noopener">
           <span class="qi" aria-hidden="true">🌐</span>
@@ -72,67 +129,64 @@
       </nav>
     </section>
 
-    <!-- KPI -->
-    <section class="kpis" aria-label="전체 요약">
-      <article class="kpi" data-status="live">
-        <div class="kpi-top"><span class="kpi-label">총 웹사이트 방문자</span><span class="badge badge-live">실측</span></div>
-        <div class="kpi-value" id="kpi-visitors">—</div>
-        <div class="kpi-sub" id="kpi-visitors-sub">두 사이트 합계 · GA4</div>
-      </article>
-      <article class="kpi" data-status="live">
-        <div class="kpi-top"><span class="kpi-label">총 페이지뷰</span><span class="badge badge-live">실측</span></div>
-        <div class="kpi-value" id="kpi-pageviews">—</div>
-        <div class="kpi-sub" id="kpi-pageviews-sub">두 사이트 합계 · GA4</div>
-      </article>
-      <article class="kpi kpi-live" data-status="live">
-        <div class="kpi-top"><span class="kpi-label">총 유튜브 조회수</span><span class="badge badge-live">실측</span></div>
-        <div class="kpi-value" id="kpi-ytviews">—</div>
-        <div class="kpi-sub" id="kpi-ytviews-sub">공개 영상 2편 조회수 합</div>
-      </article>
-      <article class="kpi kpi-live" data-status="live">
-        <div class="kpi-top"><span class="kpi-label">총 구독자 수</span><span class="badge badge-live">실측</span></div>
-        <div class="kpi-value" id="kpi-subs">—</div>
-        <div class="kpi-sub" id="kpi-subs-sub">YouTube 공개 구독자 · 두 채널 합</div>
-      </article>
+    <!-- 웹 -->
+    <section class="panel" role="tabpanel" id="panel-web" aria-labelledby="tab-web" data-panel="web" hidden>
+      <div class="panel-tools">
+        <span class="panel-tools-label" id="webToolsLabel">GA4 실측</span>
+        <div class="panel-tools-btns">
+          <button type="button" class="acc-tool" data-open-all>모두 펼치기</button>
+          <button type="button" class="acc-tool" data-close-all>모두 접기</button>
+        </div>
+      </div>
+      <div class="acc-list" id="webAcc"></div>
     </section>
 
-    <p class="status-note" id="statusNote">데이터를 불러오는 중입니다.</p>
-
-    <!-- YOUTUBE -->
-    <section class="section" aria-labelledby="yt-title">
-      <div class="section-head">
-        <h2 id="yt-title">유튜브 성과</h2>
-        <span class="section-tag tag-live">YouTube 공개 데이터 · 실측</span>
+    <!-- 유튜브 -->
+    <section class="panel" role="tabpanel" id="panel-yt" aria-labelledby="tab-yt" data-panel="yt" hidden>
+      <div class="panel-tools">
+        <span class="panel-tools-label" id="ytToolsLabel">YouTube 공개 데이터 실측</span>
+        <div class="panel-tools-btns">
+          <button type="button" class="acc-tool" data-open-all>모두 펼치기</button>
+          <button type="button" class="acc-tool" data-close-all>모두 접기</button>
+        </div>
       </div>
-      <div class="yt-grid" id="ytGrid"></div>
+      <div class="acc-list" id="ytAcc"></div>
     </section>
 
-    <!-- WEBSITE -->
-    <section class="section" aria-labelledby="web-title">
-      <div class="section-head">
-        <h2 id="web-title">웹사이트 방문 분석</h2>
-        <span class="section-tag tag-live" id="ga4Tag">GA4 실측</span>
+    <!-- 전체표 -->
+    <section class="panel" role="tabpanel" id="panel-all" aria-labelledby="tab-all" data-panel="all" hidden>
+      <div class="panel-tools">
+        <span class="panel-tools-label" id="allToolsLabel">전체 목록과 집계 기준</span>
+        <div class="panel-tools-btns">
+          <button type="button" class="acc-tool" data-open-all>모두 펼치기</button>
+          <button type="button" class="acc-tool" data-close-all>모두 접기</button>
+        </div>
       </div>
-      <div class="pending-banner">
-        <span class="pb-icon" aria-hidden="true">◔</span>
-        <p><b>Google Analytics 4 실측값입니다.</b> 정시한입(<code>G-MZ5B4J0HXY</code>)·수시한입(<code>G-S9MYLSQM1V</code>) 속성의 사이트 오픈일(2026-11-21)부터 조회일까지 기록을 옮겼습니다. GA4 표준 보고서는 하루 이틀 늦게 확정되므로 <b>당일 수치는 다음 집계 때 마감</b>됩니다.</p>
-      </div>
-      <div class="web-grid" id="webGrid"></div>
-    </section>
+      <div class="acc-list" id="allAcc">
+        <div class="acc-dynamic" id="allAccDynamic"></div>
 
-    <!-- NEXT -->
-    <section class="section" aria-labelledby="next-title">
-      <div class="section-head">
-        <h2 id="next-title">업로드 일정</h2>
-        <span class="section-tag tag-plan">계획</span>
+        <details class="acc" data-kind="info" id="accInfo">
+          <summary class="acc-sum">
+            <span class="acc-ico" aria-hidden="true">ⓘ</span>
+            <h2 class="acc-title">집계 기준 · 안내</h2>
+            <span class="acc-meta" id="infoMeta" title="집계 기준과 출처">기준 불러오는 중…</span>
+            <span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </summary>
+          <div class="acc-body info-body">
+            <div class="pending-banner">
+              <span class="pb-icon" aria-hidden="true">◔</span>
+              <p><b>Google Analytics 4 실측값입니다.</b> 정시한입(<code>G-MZ5B4J0HXY</code>)·수시한입(<code>G-S9MYLSQM1V</code>) 속성의 사이트 오픈일(2026-11-21)부터 조회일까지 기록을 옮겼습니다. GA4 표준 보고서는 하루 이틀 늦게 확정되므로 <b>당일 수치는 다음 집계 때 마감</b>됩니다.</p>
+            </div>
+            <p class="status-note" id="statusNote">데이터를 불러오는 중입니다.</p>
+            <p class="status-note" id="footSource">유튜브 수치는 공개 채널 페이지 실측, 웹사이트 수치는 GA4 연동 후 자동 집계됩니다.</p>
+          </div>
+        </details>
       </div>
-      <div class="schedule-grid" id="scheduleGrid"></div>
     </section>
 
     <footer class="foot">
       <div class="foot-left">
         <p><b>한입 스탯</b> · 정시한입 &amp; 수시한입 통합 통계</p>
-        <p id="footSource">유튜브 수치는 공개 채널 페이지 실측, 웹사이트 수치는 GA4 연동 후 자동 집계됩니다.</p>
       </div>
       <div class="foot-right">
         <a href="https://ipsihanip.github.io/jeongsi/" target="_blank" rel="noopener">정시한입 사이트</a>
@@ -145,6 +199,6 @@
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=20261125"></script>
+<script src="app.js?v=20270101"></script>
 </body>
 </html>
