@@ -28,6 +28,28 @@ SCRATCH = "/workspace/work/ai-counsel-test"
 os.makedirs(SCRATCH, exist_ok=True)
 
 
+def schedule_nums():
+    """jeongsi/data/universities.json에서 2027 정시 원서접수 일정 수치를 계산한다."""
+    unis = json.load(open(os.path.join(ROOT, "jeongsi/data/universities.json"), encoding="utf-8"))["universities"]
+    starts4 = starts5 = end6 = end7 = s4e7 = 0
+    for u in unis:
+        m = re.search(r"1\.\s*(\d{1,2})\.\s*\([^)]*\)\s*[0-9:]*\s*[~∼-]\s*1\.\s*(\d{1,2})\.", u.get("schedule", ""))
+        if not m:
+            continue
+        a, b = int(m.group(1)), int(m.group(2))
+        if a == 4:
+            starts4 += 1
+            if b == 7:
+                s4e7 += 1
+        elif a == 5:
+            starts5 += 1
+        if b == 6:
+            end6 += 1
+        elif b == 7:
+            end7 += 1
+    return starts4, starts5, end6, end7, s4e7
+
+
 def static_checks():
     print("\n[1] 정적 점검", flush=True)
     code = open(os.path.join(ROOT, "tools/apps-script/Code.gs"), encoding="utf-8").read()
@@ -57,20 +79,13 @@ def static_checks():
         h = open(os.path.join(ROOT, p), encoding="utf-8").read()
         V.check("페이지 %s: ai-counsel.css·js 로드" % p, "/ai-counsel.css" in h and "/ai-counsel.js" in h)
 
-    # 일정 데이터 수치 재확인(2027 정시 원서접수)
-    unis = json.load(open(os.path.join(ROOT, "jeongsi/data/universities.json"), encoding="utf-8"))["universities"]
-    starts4 = starts5 = end6 = end7 = 0
-    for u in unis:
-        m = re.search(r"1\.\s*(\d{1,2})\.\s*\([^)]*\)\s*[0-9:]*\s*[~∼-]\s*1\.\s*(\d{1,2})\.", u.get("schedule", ""))
-        if not m:
-            continue
-        a, b = int(m.group(1)), int(m.group(2))
-        if a == 4: starts4 += 1
-        elif a == 5: starts5 += 1
-        if b == 6: end6 += 1
-        elif b == 7: end7 += 1
-    V.check("정시 일정 데이터: 1/4 시작 183 · 1/6 마감 6 · 1/7 마감 186",
-            (starts4, starts5, end6, end7) == (183, 9, 6, 186), (starts4, starts5, end6, end7))
+    # 일정 데이터 수치 재확인(2027 정시 원서접수) — ai-counsel.js FACT_J가 데이터와 일치하는지
+    starts4, starts5, end6, end7, s4e7 = schedule_nums()
+    fact = re.search(r"var FACT_J = '([^']+)'", js).group(1)
+    V.check("정시 일정 데이터: 1/4 시작 %d · 1/5 시작 %d · 1/6 마감 %d · 1/7 마감 %d" % (starts4, starts5, end6, end7),
+            ("2027-01-04(월) 시작(%d개교)" % starts4) in fact and ("%d개교 01-07(목) 마감" % s4e7) in fact
+            and ("%d개교 01-06(수) 마감" % end6) in fact and ("01-05(화) 시작 %d개교" % starts5) in fact
+            and ("01-07(목) 마감 전체 %d개교" % end7) in fact, fact)
 
 
 def send_and_dump(pg, q, dump, model_bubbles, timeout=60000):
@@ -82,6 +97,7 @@ def send_and_dump(pg, q, dump, model_bubbles, timeout=60000):
 
 def grounding_checks(browser, base, dump):
     print("\n[2] 그라운딩 — 사용자 QA 질문 5개 (대문, FAKE 중계)", flush=True)
+    s4, s5, e6, e7, s4e7 = schedule_nums()
     ctx, pg, errs = V.new_page(browser, 390, 844, True)
     pg.goto(base + "/", wait_until="load")
     pg.wait_for_timeout(400)
@@ -114,9 +130,10 @@ def grounding_checks(browser, base, dump):
 
     dm = send_and_dump(pg, "정시 원서접수 언제 시작해?", dump, 5)
     c = dm["context"]
-    V.check("Q4: 1월 4일 시작 183개교", "2027-01-04(월) 시작(183개교)" in c)
-    V.check("Q4: 177개교 1/7 마감 · 6개교 1/6 마감", "177개교 01-07(목) 마감" in c and "6개교 01-06(수) 마감" in c)
-    V.check("Q4: 조기 마감 6곳 명단", all(n in c for n in ["연세대", "이화여대", "고려대", "단국대", "서울대", "서울시립대"]))
+    V.check("Q4: 1월 4일 시작 %d개교" % s4, ("2027-01-04(월) 시작(%d개교)" % s4) in c)
+    V.check("Q4: %d개교 1/7 마감 · %d개교 1/6 마감" % (s4e7, e6),
+            ("%d개교 01-07(목) 마감" % s4e7) in c and ("%d개교 01-06(수) 마감" % e6) in c)
+    V.check("Q4: 조기 마감 %d곳 명단" % e6, all(n in c for n in ["연세대", "이화여대", "고려대", "단국대", "서울대", "서울시립대", "GIST"]))
 
     dm = send_and_dump(pg, "한입대학교 갈 수 있어?", dump, 6)
     c = dm["context"]
@@ -236,6 +253,7 @@ def ux_checks(browser, base):
 
 def chips_checks(browser, base, dump):
     print("\n[5] 칩 잘림 0 (390×844 · 1440×900) + 일정 페이지 버튼", flush=True)
+    s4, s5, e6, e7, s4e7 = schedule_nums()
     for vw, vh, mobile in ((390, 844, True), (1440, 900, False)):
         ctx, pg, errs = V.new_page(browser, vw, vh, mobile)
         for path in ("/jeongsi/", "/susi/", "/transfer/", "/graduate/", "/jeongsi/schedule.html", "/susi/suneung.html"):
@@ -275,7 +293,7 @@ def chips_checks(browser, base, dump):
                 pg.screenshot(path=os.path.join(V.SHOT_DIR, "chips_%s_%d.png" % (path.strip("/").replace("/", "_"), vw)))
             if path == "/jeongsi/schedule.html":
                 dm = send_and_dump(pg, "정시 원서접수 언제 시작해?", dump, 2)
-                V.check("%d schedule.html: 1/4 시작·1/7 마감 사실 주입" % vw, "2027-01-04(월) 시작(183개교)" in dm["context"] and "177개교 01-07(목) 마감" in dm["context"])
+                V.check("%d schedule.html: 1/4 시작·1/7 마감 사실 주입" % vw, ("2027-01-04(월) 시작(%d개교)" % s4) in dm["context"] and ("%d개교 01-07(목) 마감" % s4e7) in dm["context"])
             if path == "/susi/suneung.html":
                 dm = send_and_dump(pg, "수능최저 기준 알려줘", dump, 2)
                 V.check("%d suneung.html: 수시 일정·수능최저 데이터 주입" % vw, "수시 원서접수 종료" in dm["context"] and "입시한입 실데이터" in dm["context"])

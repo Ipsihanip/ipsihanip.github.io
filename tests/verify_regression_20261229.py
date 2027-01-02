@@ -23,6 +23,7 @@ import socketserver
 import sys
 import threading
 import urllib.request
+import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -126,6 +127,9 @@ def main():
     _jd = json.loads(read("jeongsi/data/universities.json"))
     _jupd = _jd["updated"]
     _dotted = _jupd.replace("-", ".")
+    _dp = _jupd.split("-")
+    if len(_dp) == 3:  # 화면 표시는 2027.1.1처럼 앞자리 0을 뺀다(jeongsi/index.html stat-updated)
+        _dotted = "%s.%d.%d" % (_dp[0], int(_dp[1]), int(_dp[2]))
     import importlib.util as _ilu
     _spec = _ilu.spec_from_file_location("bhp", os.path.join(ROOT, "jeongsi", "tools", "build_hub_pages.py"))
     _bhp = _ilu.module_from_spec(_spec)
@@ -323,7 +327,10 @@ def main():
         ctx.close()
 
         # ── 8) 편입·대학원 마감 배지 ──
-        for path, n_closed, n_open in (("/transfer/", 27, 0), ("/graduate/", 20, 2)):
+        _today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat()  # 사이트 todayISO와 같은 KST 기준
+        for path, _hf in (("/transfer/", "transfer/index.html"), ("/graduate/", "graduate/index.html")):
+            _dues = re.findall(r'data-due="([0-9-]+)"', read(_hf))
+            n_closed, n_open = sum(1 for d in _dues if d < _today), sum(1 for d in _dues if d >= _today)
             ctx, pg, errs = new_page(390, 844, True)
             pg.goto(base + path, wait_until="networkidle")
             pg.wait_for_timeout(500)

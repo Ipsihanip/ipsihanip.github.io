@@ -158,6 +158,12 @@ def main():
                 print("  SKIP [%s] 한양대 에리카 — %s 데이터에 ERICA 캠퍼스 항목 없음" % (section, section))
             r = run(items, "SNU")
             check("[%s] SNU → 서울대학교" % section, r["n"] == 1 and r["top"][0]["name"] == "서울대학교", r["top"][:2])
+            r = run(items, "KENTECH")
+            if any("한국에너지공과" in it["name"] for it in items):
+                check("[%s] KENTECH → 한국에너지공과대학교" % section,
+                      r["n"] >= 1 and r["top"][0]["name"] == "한국에너지공과대학교", r["top"][:2])
+            else:
+                print("  SKIP [%s] KENTECH — 데이터에 한국에너지공과대학교 없음" % section)
             r = run(items, "서울 대학교")
             check("[%s] 서울 대학교 → 서울대학교 1위" % section,
                   r["top"][0]["name"] == "서울대학교" and all(x["name"] != "건국대학교" for x in r["top"][:1]), r["top"][:3])
@@ -294,6 +300,10 @@ def main():
             return pg.eval_on_selector_all("#list article.card:first-child .dept-name", "els => els.map(e => e.textContent)")
 
         check("수시 ?q=SNU → 서울대학교", susi_first() == "서울대학교", susi_first())
+        pg.fill("#q", "KENTECH")
+        pg.wait_for_timeout(400)
+        check("수시 ‘KENTECH’ → 한국에너지공과대학교 1곳", "총 1곳" in pg.inner_text("#count") and susi_first() == "한국에너지공과대학교",
+              (pg.inner_text("#count"), susi_first()))
         pg.fill("#q", "건대")
         pg.wait_for_timeout(400)
         check("수시 ‘건대’ → 건국대학교", susi_first() == "건국대학교", susi_first())
