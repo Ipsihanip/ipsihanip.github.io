@@ -138,12 +138,13 @@
    "campus": "포항 본원",
    "group": [],
    "quota": "2027 정시모집 미실시 — 수시 정원 내 320명",
-   "schedule": "",
+   "schedule": "정시 미실시 (수시 100% 선발)",
    "summary": "수시 학생부종합 단일계열(일반Ⅰ 220·일반Ⅱ 70·기회균형 40·반도체 40)로만 선발",
    "noticeUrl": "https://adm-u.postech.ac.kr/",
    "pdfUrl": "",
    "shortsUrl": "",
-   "region": "지방"
+   "region": "지방",
+   "updated": "2027-01-02"
   },
   {
    "id": "sogang",
@@ -490,11 +491,12 @@
     "군외"
    ],
    "quota": "",
-   "schedule": "",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 6.(수) 18:00",
    "summary": "과학기술원 군외 모집 | 2027학년도 입학전형 안내(모집요강)에서 전형별 인원·반영비율 확인",
    "noticeUrl": "https://www.gist.ac.kr/uadm/html/sub02/0205.html",
    "pdfUrl": "",
-   "shortsUrl": ""
+   "shortsUrl": "",
+   "updated": "2027-01-02"
   },
   {
    "id": "dgist",
@@ -520,11 +522,12 @@
     "군외"
    ],
    "quota": "",
-   "schedule": "",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 서류 제출 1. 8.(금) 18:00까지",
    "summary": "과학기술원 군외 모집 | 수능우수자전형 — 인원·반영비율은 입학처 정시 안내 확인",
    "noticeUrl": "https://adm-u.unist.ac.kr/admission/guide/regular-recruitment.do",
    "pdfUrl": "",
-   "shortsUrl": ""
+   "shortsUrl": "",
+   "updated": "2027-01-02"
   },
   {
    "id": "pusan",
@@ -1095,11 +1098,12 @@
     "가군"
    ],
    "quota": "",
-   "schedule": "",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
    "summary": "수능 100% 중심 | 정시모집요강 수정 공고(2026.11.11) | 전형별 인원은 요강 확인",
    "noticeUrl": "https://i.chosun.ac.kr/main/menu?bwrite_id=VU1kbW1XM8HJ&do=view&gc=1069DIBH",
    "pdfUrl": "",
-   "shortsUrl": ""
+   "shortsUrl": "",
+   "updated": "2027-01-02"
   },
   {
    "id": "wku",
@@ -2806,12 +2810,13 @@
    "campus": "전남 나주캠퍼스",
    "group": [],
    "quota": "정시 모집인원 0명 · 2027학년도 총 45명(수시 100% 선발)",
-   "schedule": "",
+   "schedule": "정시 미실시 (수시 100% 선발, 기본계획 기준)",
    "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 이월·추가모집 인원은 대학 공지 확인",
    "noticeUrl": "https://admission.gjc.ac.kr/",
    "pdfUrl": "",
    "shortsUrl": "",
-   "region": "지방"
+   "region": "지방",
+   "updated": "2027-01-02"
   },
   {
    "id": "gwangju",
@@ -2919,14 +2924,17 @@
    "id": "bsjangsin",
    "name": "부산장신대학교",
    "campus": "경남 김해캠퍼스",
-   "group": [],
+   "group": [
+    "가군"
+   ],
    "quota": "정시 모집인원 0명 · 2027학년도 총 36명(수시 100% 선발)",
-   "schedule": "",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 21:00",
    "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 이월·추가모집 인원은 대학 공지 확인",
    "noticeUrl": "http://ipsi.bpu.ac.kr",
    "pdfUrl": "",
    "shortsUrl": "",
-   "region": "지방"
+   "region": "지방",
+   "updated": "2027-01-02"
   },
   {
    "id": "seoulchristian",
@@ -3029,14 +3037,17 @@
    "id": "asin",
    "name": "아신대학교",
    "campus": "경기 양평캠퍼스",
-   "group": [],
+   "group": [
+    "나군"
+   ],
    "quota": "정시 모집인원 0명 · 2027학년도 총 139명(수시 100% 선발)",
-   "schedule": "",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
    "summary": "2027학년도 정시모집 미실시(수시 100% 선발) — 대교협 전형시행계획 기준 | 대학이 2027 정시 모집요강을 별도 공지하고 있어 정시 이월·추가모집 여부는 대학 공지 확인 필요",
    "noticeUrl": "http://admission.acts.ac.kr",
    "pdfUrl": "",
    "shortsUrl": "",
-   "region": "수도권"
+   "region": "수도권",
+   "updated": "2027-01-02"
   },
   {
    "id": "yswbu",

@@ -486,8 +486,13 @@ def build_schedule(unis):
         tc_bits.append("%s %d곳" % (t, n))
     tc_text = ", ".join(tc_bits) if tc_bits else "0곳"
 
+    not_run = [u for u in missing if "미실시" in (u.get("schedule") or "")]
+    missing = [u for u in missing if u not in not_run]
     missing_html = '<ul class="rows">' + "".join(
         '<li>%s <span class="meta">· %s</span></li>' % (uni_link(u), esc(u.get("region") or "")) for u in missing
+    ) + "</ul>"
+    not_run_html = '<ul class="rows">' + "".join(
+        '<li>%s <span class="meta">· %s</span></li>' % (uni_link(u), esc(u.get("schedule") or "")) for u in not_run
     ) + "</ul>"
 
     notime_html = '<ul class="rows">' + "".join(
@@ -575,7 +580,7 @@ def build_schedule(unis):
   <section class="card" id="end6">
     <h2>⚠️ 1월 6일(수)에 먼저 마감하는 {n_end6}곳</h2>
     {end6_html}
-    <p class="note">이 6곳은 다른 대학보다 하루 먼저 마감합니다. 마감 시각은 대학마다 다르니 꼭 확인하세요.</p>
+    <p class="note">이 {n_end6}곳은 다른 대학보다 하루 먼저 마감합니다. 마감 시각은 대학마다 다르니 꼭 확인하세요.</p>
   </section>
 
   <section class="card" id="start4">
@@ -599,6 +604,12 @@ def build_schedule(unis):
     <summary>원서접수 일정이 표기되지 않은 대학 ({n_missing}곳) 보기</summary>
     {missing_html}
     <p class="note">공개 데이터에 원서접수 일정이 표기되지 않은 대학입니다. 각 대학 입학처 모집요강에서 확인하세요.</p>
+  </details>
+
+  <details class="card" id="notrun">
+    <summary>정시모집을 실시하지 않는 대학 ({n_notrun}곳) 보기</summary>
+    {not_run_html}
+    <p class="note">수시로만 선발하는 대학입니다. 수시 미충원 이월·추가모집 여부는 각 대학 입학처 공지를 확인하세요.</p>
   </details>
 
   <section class="card" id="faq">
@@ -642,12 +653,12 @@ def build_schedule(unis):
            n_start4_end7=n_start4_end7, n_start4_end6=n_start4_end6, nuniv=len(unis),
            end6_html=end6_html, tbl_start4=sched_table(start4, "1월 4일(월) 시작 대학 %d곳 — 마감이 빠른 순 정렬 (1.6 마감 %d곳 · 1.7 마감 %d곳)" % (len(start4), n_start4_end6, n_start4_end7)),
            tbl_start5=sched_table(start5, "1월 5일(화) 시작 대학"),
-           notime_html=notime_html, n_notime=len(no_time), missing_html=missing_html, n_missing=len(missing),
+           notime_html=notime_html, n_notime=len(no_time), missing_html=missing_html, n_missing=len(missing), not_run_html=not_run_html, n_notrun=len(not_run),
            faq_html=faq_html, disc=esc(DISCLAIMER))
 
     title = "2027 정시 원서접수 일정·마감 시간 총정리 (1월 4일~7일) | 정시한입"
     desc = ("2027학년도 정시모집 원서접수는 %d곳이 1월 4일(월)에 시작합니다 — 이 중 %d곳은 1월 7일(목), %d곳은 1월 6일(수) 마감합니다. "
-            "1월 6일(수) 먼저 마감하는 %d곳(서울대·연세대·고려대·서울시립대·이화여대·단국대)과 대학별 마감 시각을 표로 정리했습니다."
+            "1월 6일(수) 먼저 마감하는 %d곳과 대학별 마감 시각을 표로 정리했습니다."
             % (len(start4), n_start4_end7, n_start4_end6, len(end6)))
     html = shell(title, desc, "schedule.html", body, [web_ld, crumb_ld, faq_ld, item_list], counsel=True)
     with open(os.path.join(ROOT, "schedule.html"), "w", encoding="utf-8") as f:
